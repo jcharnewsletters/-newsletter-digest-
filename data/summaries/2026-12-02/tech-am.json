@@ -1,0 +1,356 @@
+{
+  "batch": "tech-am",
+  "label": "Afternoon Tech",
+  "category": "tech",
+  "date": "2026-12-02",
+  "digest": {
+    "top_stories": [
+      {
+        "title": "Amazon launches Ergo, an open-weight AI coding model with custom Trainium chips",
+        "points": [
+          "Ergo is a 1.1 trillion-parameter open-weight model (parameter = a learned mathematical weight; open-weight means the model's internals can be downloaded and run privately) optimized for coding and AI agent work.",
+          "Delivers 400 tokens/second baseline and 2,200+ in turbo mode (a token ≈ 4 characters of text); completes standard software tasks in about 14 minutes for $1.41.",
+          "Priced at roughly $1 to $1.40 per million input tokens on Amazon Bedrock, positioned as a cheaper/faster alternative to Claude and GPT.",
+          "Runs on Amazon's specialized Trainium3 chips, co-designed with the model to cut inference costs; downloadable via SGLang or vLLM for private hosting.",
+          "300,000+ organizations already use Amazon Bedrock, making it AWS's fastest-growing multi-billion-dollar service."
+        ],
+        "covered_by": [
+          "TLDR (Tech)",
+          "The Code",
+          "Techpresso"
+        ],
+        "unique_angles": [
+          {
+            "newsletter": "TLDR (Tech)",
+            "point": "This is Amazon's first major AI model release under exec Peter DeSantis, emphasizing a hardware-software co-design strategy."
+          },
+          {
+            "newsletter": "The Code",
+            "point": "Launch coincided with two rival releases: OpenAI's GPT-6.2 Cyber (with $25M in AWS credits for eligible customers) and China's Z.ai GLM-5.4 API at $1.40 per million input tokens."
+          },
+          {
+            "newsletter": "Techpresso",
+            "point": "Avoids proprietary model makers' data retention practices since companies can self-host the downloaded weights."
+          }
+        ]
+      },
+      {
+        "title": "Insilico Medicine CEO self-tests AI-designed pain drug",
+        "points": [
+          "Insilico Medicine's AI identified a novel pain-related drug target by mining hundreds of millions of medical papers and patents, then designed a small-molecule inhibitor against it.",
+          "CEO Alex Zhavoronkov personally underwent painful stimuli—electric shocks, a chili-pepper (capsaicin) skin patch, and ice-water immersion—plus 32 blood draws in one week, with continuous brain monitoring, to generate early safety/efficacy data.",
+          "Despite AI speeding up early research, the drug still needs hundreds of human volunteers and extensive regulatory clearance before reaching the market."
+        ],
+        "covered_by": [
+          "TLDR (Tech)",
+          "Techpresso"
+        ],
+        "unique_angles": [
+          {
+            "newsletter": "TLDR (Tech)",
+            "point": "Framed as a case study in AI shortening early-stage drug research timelines while regulatory hurdles remain unchanged."
+          },
+          {
+            "newsletter": "Techpresso",
+            "point": "AI mined 564 million papers/patents to find 'Target Z,' a previously unknown pain protein, and the approach bypasses early animal testing, aiming for Phase 1 human trials in 2027."
+          }
+        ]
+      }
+    ],
+    "by_newsletter": [
+      {
+        "newsletter": "TLDR (Tech)",
+        "items": [
+          {
+            "title": "Nvidia's Kyber Galaxy space GPU system to launch with SpaceX",
+            "points": [
+              "Nvidia's Kyber Galaxy system packs 72 Rubin GPUs and 32 Vera CPUs, about one-third the size of its Earth-based counterpart, launching into orbit with SpaceX in 2027.",
+              "Orbital data centers would tap unlimited solar power and unconstrained scaling room to add inference capacity (the compute used to run trained AI models) beyond what's possible on Earth.",
+              "Marks a new frontier for AI infrastructure deployment beyond terrestrial power and space limits."
+            ]
+          },
+          {
+            "title": "Projections tool enables code review without reading code",
+            "points": [
+              "Projections extracts structured representations of codebases, compares versions, and renders interactive visualizations so developers can understand system changes without reading every line.",
+              "Available now as a locally runnable research prototype.",
+              "Signals a broader shift toward AI automating traditionally manual developer workflows like line-by-line code review."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "The Code",
+        "items": [
+          {
+            "title": "Tacit headphones let developers silently prompt AI via jaw movement",
+            "points": [
+              "Tacit headphones detect jaw movement to let developers silently prompt AI agents without speaking aloud.",
+              "Ships fall 2027 for $499, with a $99 deposit required now."
+            ]
+          },
+          {
+            "title": "Obvious launches AI code review tool backed by insurance",
+            "points": [
+              "Obvious's AI code review tool is backed by Corgi insurance, covering agent-approved pull requests for up to $1 million in liability."
+            ]
+          },
+          {
+            "title": "DoorDash cut LLM search costs by 98%",
+            "points": [
+              "DoorDash previously paid $7.90 per 1,000 queries using its model provider's built-in search API, with no transparency or control over provider choice.",
+              "Decoupled search from the LLM, routing it through a shared MCP gateway (Model Context Protocol — a standardized way for different AI tools to communicate) accessible to all agents.",
+              "Used four tactics: routed to cheaper providers like Serper with automatic fallback, checked exact/semantic caches before paying for new searches, shared cached results across agents, and cut retrieved results from ten to six with no accuracy loss.",
+              "Result: search costs dropped to 11 cents per 1,000 queries while accuracy improved slightly from 93.4% to 93.9%."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "Techpresso",
+        "items": [
+          {
+            "title": "Meta launches $299 Muse Charm AI wearable",
+            "points": [
+              "Muse Charm is a $299 wearable device launching tomorrow, extending Meta's Muse AI assistant (already over 10 million monthly users) into hardware form.",
+              "Features customizable cartoon personas for personalized interaction."
+            ]
+          },
+          {
+            "title": "China's tech giants pivot chip spending away from Nvidia",
+            "points": [
+              "Tencent had budgeted over 30 billion yuan (~€3.7B) for Nvidia chips in 2027 but may now redirect about half to domestic suppliers like Huawei and Enflame.",
+              "Alibaba and ByteDance are increasingly relying on their own internal chip divisions (Alibaba's Qwen chips, ByteDance's self-developed silicon).",
+              "New US Commerce Department rules from December 2026 closed a workaround that let Chinese firms remotely rent Nvidia GPUs via overseas data centers.",
+              "Chinese cloud providers expect overall AI spending growth to slow as access to cutting-edge foreign GPUs shrinks."
+            ]
+          },
+          {
+            "title": "Google DeepMind open-sources CellGemma for cancer research",
+            "points": [
+              "CellGemma is a lightweight AI model trained on 564 million cell states that predicts how cells respond to treatments, running on a single GPU instead of expensive cloud clusters.",
+              "Captures 50% more biological signal than statistical baselines and was used to screen 15,000 drugs across 1 million simulations, identifying compounds that boost GPNMB for CAR T cell therapy (engineered immune cells designed to target tumors).",
+              "Demonstrated success extending CAR T effectiveness to thyroid cancer cells, a solid tumor type previously resistant to this treatment.",
+              "Open-source release lets resource-limited research institutions participate in drug discovery without cloud costs or licensing fees."
+            ]
+          },
+          {
+            "title": "Meta's IRL app targets Gen Z in-person events",
+            "points": [
+              "App Store listing shows an April 27, 2027 launch date for an app resembling Facebook Events but aimed at younger users seeking offline meetups.",
+              "Helps users discover nearby concerts, markets, festivals, and trivia nights, and coordinate attendance with friends via Meta's social graph.",
+              "Positions Meta to compete with Partiful and Eventbrite by blending social discovery with local event planning."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    {
+      "newsletter": "TLDR (Tech)",
+      "subject": "Amazon's open model 🤖, Nvidia space GPUs🛰️, reviews without code👨‍💻",
+      "date": "2026-12-02T11:46:07+00:00",
+      "summary": {
+        "headlines": [
+          "Amazon launches Ergo, an open-weight AI model for coding and agent work, alongside specialized Trainium chips designed to reduce inference costs and improve efficiency.",
+          "Nvidia's Kyber Galaxy space GPU system with 72 Rubin GPUs will launch into orbit with SpaceX next year, creating orbital data centers with unlimited solar power to supplement Earth-based inference capacity.",
+          "Projections tool enables code review without reading code, using structured representations and interactive visualizations to help developers understand system changes.",
+          "Biotech company Insilico Medicine used AI to design a novel pain drug, with the CEO personally testing it through electric shocks and ice water trials to accelerate development."
+        ],
+        "sections": [
+          {
+            "title": "Amazon's AI Hardware-Software Strategy",
+            "points": [
+              "Ergo is Amazon's first major AI model release under Peter DeSantis, optimized for coding and professional work with fastest task completion and lowest cost per task.",
+              "Amazon developed specialized Trainium AI chips to work alongside Ergo, enabling efficiency gains and reduced inference costs by co-designing both hardware and software.",
+              "300,000+ organizations now use Amazon Bedrock for inference, making it AWS's fastest-growing multi-billion-dollar service."
+            ]
+          },
+          {
+            "title": "Space Infrastructure and AI Deployment",
+            "points": [
+              "Nvidia's Kyber Galaxy system (72 Rubin GPUs, 32 Vera CPUs) will launch into orbit with SpaceX in 2027, roughly one-third the size of Earth-based Kyber racks.",
+              "Orbital data centers offer unlimited solar power and infinite scaling room, designed to add inference capacity to meet Earth-based demand.",
+              "This represents a new frontier in AI infrastructure deployment beyond terrestrial constraints."
+            ]
+          },
+          {
+            "title": "Code Review and Developer Tools Evolution",
+            "points": [
+              "Projections extracts structured representations of codebases, compares versions, and renders results as interactive visualizations—enabling developers to understand system changes without reading every line of code.",
+              "Available as a research prototype runnable locally, demonstrating a shift away from traditional line-by-line code review processes.",
+              "Reflects broader trend of AI tools automating manual developer workflows."
+            ]
+          },
+          {
+            "title": "AI in Drug Development",
+            "points": [
+              "Insilico Medicine used AI to design a novel pain drug, reducing early-stage research timelines.",
+              "CEO underwent extreme testing including electric shocks, chili-pepper skin patches, hand immersion in ice water, and 32 blood draws in one week to test drug efficacy and side effects.",
+              "Despite AI acceleration of research phases, drug development still requires hundreds of human volunteers and thousands of hours for regulatory clearance."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Amazon's New AI Recipe: Open-Weight Models and Chips Made to Run Them",
+            "url": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f"
+          },
+          {
+            "label": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+            "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
+          },
+          {
+            "label": "Projections: Code Review Without Reading Code",
+            "url": "https://githubnext.com/projects/projections/"
+          },
+          {
+            "label": "This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It",
+            "url": "https://www.wsj.com/tech/biotech/this-biotech-used-ai-to-make-a-new-pain-drugand-its-ceo-decided-to-try-it-e0517088"
+          },
+          {
+            "label": "State of Physical AI 2026",
+            "url": "https://read.corematter.com/p/state-of-physical-ai-2026"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "The Code",
+      "subject": "👀 Headphones that can read your lips",
+      "date": "2026-12-02T12:03:02+00:00",
+      "summary": {
+        "headlines": [
+          "Tacit headphones let developers prompt AI agents silently using jaw movement detection, shipping fall 2027 for $499 with a $99 deposit.",
+          "Obvious launches AI code review tool with Corgi insurance backing agent-approved pull requests up to $1 million in liability coverage.",
+          "DoorDash cut LLM search costs 98% by decoupling search from their model and routing queries through a shared gateway with caching and multiple providers."
+        ],
+        "sections": [
+          {
+            "title": "Three Major Model Releases for Developers",
+            "points": [
+              "Amazon released Ergo, an open-weights 1.1 trillion parameter coding model that completes standard software tasks in 14 minutes for $1.41 using Amazon Bedrock at $1 per million input tokens.",
+              "OpenAI announced GPT-6.2 Cyber and is offering $25 million in AWS credits to eligible customers ($50,000 each).",
+              "China's Z.ai unveiled GLM-5.4 API at $1.40 per million input tokens, claiming performance rivaling models twice its size."
+            ]
+          },
+          {
+            "title": "How DoorDash Slashed Search Costs by 98%",
+            "points": [
+              "Previously relied on model provider's built-in search API costing $7.90 per 1,000 queries with no transparency or control over provider selection.",
+              "Decoupled search from the LLM and placed it behind a shared MCP gateway (a standardized protocol allowing different AI tools to communicate) accessible to all agents.",
+              "Implemented four cost-reduction tactics: routing to cheaper providers like Serper with automatic fallback, checking exact and semantic caches before triggering paid searches, sharing cached results across agents, and reducing retrieval size (six results delivered nearly identical accuracy to ten).",
+              "Final result: search now costs 11 cents per 1,000 queries with improved accuracy at 93.9% (up from 93.4%)."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Tacit headphones product page",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.AtRzLqL3EQmRcf6rV4Xquhka4UTEntC0DL-Xz5Hqo4tcRcfpn_xoNdwldpTRM4wV2uyUPMtyO5oh3eiHqJH96RskAQ23mSJQZaMEMUG8s12TnBuvgaLQLrhAn72FLibjYt5PdImz0z_Zzcduvky26oZRzRuFbgIh3jfqS_6x3m2RHlZ_oVvDjG11QqY4EtLq-rvqeBiKt1btFJa3A0agY0u1Y__gyKZKrzIJoGIw6QZbGSx2r8EfDIo8Ciq4_mKTXrAxIWJwG6wRlWZVtxYRgoMBtZC5W_WHlO8YJVmmzzKHATYL2UqkcrnUdglhd2oO/4w8/eEXaf4EjRSC57x9CusoRnQ/h3/h001.2fycRA3yLxIBRkqs9HXydvj_uWlYduPnXJZKDqTeBMU"
+          },
+          {
+            "label": "Obvious software factory tool",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.NH9KF4GoWlrG6bVA-B2EJc5HI2THLgeYmsOoM5E0hcFVFaFgpbtNJMotBIcfD3N3YYqLnwBGzWmQ6gV39tmKdDw3bX5xLaGDEVOFNx4ZqjhzO9hgRTV9mnhRopFxhptm5uIW1HTyT8vx-BHDKtoOzrh50w9DlW8dnY3-lPXORbtJCJL_atIVIcfMxcG32F12l6p3GttGkTFtJJ16RY39q2SHN5IGTtqIu2hbk91oEEK3T3F_uE850IW9xn3Lt0UlmA-CxQrkJPWib4VYttd6zLmKCKbCYzqdJfaL56hDzVYkaB6-SOA8hifjX9UaqxRg/4w8/eEXaf4EjRSC57x9CusoRnQ/h5/h001.dsBEN3Px3FnG3vGs-9YxIx0dByM2FlNjBj7cGHblzVs"
+          },
+          {
+            "label": "DoorDash search optimization repository",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.yBywWjiZ7oCsTrXLmaNhkqws43rAVFmXUmBUAPavmLDJor-XW45kHom3KdiYbICT4jd98OwVJNwQTkUOmGMSHkacJFUGFpMOzGQBNjQgX3rRFoTuqecLGEJN7MCksuu0UH5sfBfBx5qN4Q8f5CptSasH-qunehoRBotuI7QQ4FiHh84c-eIrEBlrBdxIueb81i5Ow9V1_IDTftKJVV7Vjk0dNBfYLWp6oRtH38chDro5vDie6KwdkaXZnGOmQr-4Oq7V3ln1Qqgw16CiH_2v2o0JxEHdCZfgJ3CUPgLcmlarZ3YiBu4Y-5vdrdGC9SMg/4w8/eEXaf4EjRSC57x9CusoRnQ/h17/h001.IZCZGrADGm7SlpsM4xAKdjs2k817QJVxvEDPodaPYmM"
+          },
+          {
+            "label": "Model pricing breakdown comparison",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.wZN1XY49ssmkxVgHdsx183J3RVXN_20_ospdRzFd9_8lfEFCHhMjjphXDuPaq_b5bq5doK04NGDCySCPOoTgCBQmXTE3zXT_levdNjsSL8dgRSJWfJ8OQwG4v4Z91cl41n97zjNIsEAznJEbPKBmytyy_MIdxsf0FwwAs1-m6AsNYfabofMqluCNtOFtULl56x4fzGpWzoUS7bJyfCec-qbUW0QZhkeETW1lUNjNmCiI8LQt5ZXqYoFn-IQY957bxEH9txoW6uqgGhvpAJwiRKeTjJETTBVRDhh-qKTMDYA/4w8/eEXaf4EjRSC57x9CusoRnQ/h10/h001.KavMg4FSijWAGdW0p-Wwt4ni-54NVJ1zNOe-8cA9rew"
+          },
+          {
+            "label": "5 tactics for reviewing AI code in a software factory",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.AtRzLqL3EQmRcf6rV4XqurfUThgThGIbYFq2GU1iJjxDwP12SNoOASnCa-MiO9KgRcQswbO0f4YOIN-cWSiTLa4NN6wHKeJqK2k9HF9BpqqfjDyLUYpJLkEoua7NPQ2x2YQkZTID-a-3nynhF63b4Cv0bQlW3_4sfPzkLQsmJvEE2wwRZx7al5y6MITxtBvPf4XlmpdYdBFQyHh21YLUu0XhTXHFACjSfIUO2b5suSD_dCWKMR1UaUrUgunNvpM8Oxg5yvCxjLBzzqbufQGxhuJqH_2Crqd190PTzu13shg/4w8/eEXaf4EjRSC57x9CusoRnQ/h28/h001.LwRjWLvnzJLYhufH7INncEXe0MvN0aALulvgbeoWwiI"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "Techpresso",
+      "subject": "☕️ CEO tests his AI-designed pain drug on himself",
+      "date": "2026-12-02T17:55:04+00:00",
+      "summary": {
+        "headlines": [
+          "Meta launches $299 Muse Charm AI device starting tomorrow, expanding its Muse assistant (10M+ monthly users) into wearable form with customizable cartoon personas",
+          "Amazon releases Ergo, its first open-weight AI model with 1.1 trillion parameters, delivering 400–2,200 tokens per second (throughput measure) as a cheaper/faster alternative to Claude and GPT",
+          "Insilico Medicine CEO Alex Zhavoronkov self-tested his AI-designed pain drug by subjecting himself to painful stimuli—electric shocks, chili-patch burns, ice-water immersion—to accelerate clinical trials",
+          "Google DeepMind open-sources CellGemma, a lightweight AI model predicting cell responses to treatments, running on a single GPU to screen thousands of drugs for cancer research at a fraction of cloud costs",
+          "China's Tencent, Alibaba, and ByteDance redirect chip budgets from Nvidia toward domestic suppliers after US Commerce rules tighten access to advanced AI hardware through overseas data centers"
+        ],
+        "sections": [
+          {
+            "title": "1. Amazon's Ergo Model Challenges Cloud AI Incumbents",
+            "points": [
+              "1.1 trillion-parameter model (a parameter is a mathematical weight the AI learns during training) designed for long-horizon tasks like coding and AI agent work",
+              "Runs on Amazon Bedrock infrastructure and Trainium3 chip; produces 400 tokens/second baseline, 2,200+ in turbo mode (a token roughly equals 4 characters of text)",
+              "Downloadable via SGLang or vLLM, allowing companies to run it privately on their own hardware, avoiding proprietary model makers' data retention practices",
+              "Directly competes with Anthropic's Claude and OpenAI's GPT by offering speed/cost tradeoffs"
+            ]
+          },
+          {
+            "title": "2. Biotech Self-Experimentation Accelerates Drug Development",
+            "points": [
+              "Insilico's AI mined 564M medical papers and patents to identify 'Target Z'—a previously unknown pain protein—then designed a novel small-molecule inhibitor",
+              "CEO submitted to controlled pain tests (electrical shocks, capsaicin patch, ice-water immersion) with continuous brain monitoring and 32 blood draws to generate human safety/efficacy data",
+              "Method bypasses early-stage animal models, compressing timeline toward Phase 1 human trials launching in 2027",
+              "Demonstrates AI-guided drug discovery reducing wet-lab iteration cycles"
+            ]
+          },
+          {
+            "title": "3. China's Chip Pivot Away from US Semiconductors",
+            "points": [
+              "Tencent budgeted ≥30 billion yuan (~€3.7B) for Nvidia in 2027; now may divert 50% to Huawei, Enflame, and other domestic suppliers",
+              "Alibaba and ByteDance lean on internal chip divisions (Alibaba's Qwen chips, ByteDance's self-developed silicon)",
+              "US Commerce Department's December 2026 rules blocked a workaround: remote rental of Nvidia GPUs via overseas data centers, forcing local alternatives",
+              "China's cloud providers expect overall AI spending to slow as access to cutting-edge foreign GPUs shrinks"
+            ]
+          },
+          {
+            "title": "4. Google DeepMind's Open Cancer Research Model Cuts Compute Costs",
+            "points": [
+              "CellGemma trained on 564M cell states, runs on single-GPU workstations (avoiding expensive cloud clusters), captures 50% more biological signal than statistical baselines",
+              "Used to screen 15,000 drugs and run 1M simulations identifying GPNMB-boosting compounds for CAR T cell therapy (engineered immune cells targeting solid tumors)",
+              "Open-source release enables researchers at resource-limited institutions to participate in drug discovery without cloud costs or proprietary licensing",
+              "Demonstrated on thyroid cancer cells, extending CAR T effectiveness to solid tumors previously resistant to treatment"
+            ]
+          },
+          {
+            "title": "5. Meta's IRL App Targets Gen Z In-Person Events",
+            "points": [
+              "App Store listing shows April 27, 2027 launch date; functions similar to Facebook Events but designed for younger demographics seeking offline meetups",
+              "Discovers nearby concerts, markets, festivals, trivia nights; users mark interest, share with friends, coordinate attendance",
+              "Competes with Partiful and Eventbrite by integrating social discovery (leveraging Meta's social graph) into local event planning",
+              "Reflects meta's broader strategy to blend digital coordination with offline social experiences"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Meta launches $299 Muse Charm",
+            "url": "https://elink640.dupple.com/ss/c/u001.i8ligEAMODugkGN-qAs51SbZzRJ8tGH9gL0xIzVsPuDdpMMDvtvu_tKFtfHyjltD-cO9Vw2AajkPPlgHUc2tZTnOFFyf6y5DyaKiooC21DWVDiXA-0Wkx-NLX0o-ukR_NPoS9MKMalZRL7J6zm8FXKmwrnf7b58BZMyOdTGCOMdmy00Inmbwpw5Z54T7Y_DU/4w8/_rJZ63YuRWq2ViwP2GinHg/h8/h001.mGVOptEbtNjkiuUTctPP41xbtfKyTJ168Xm6GymIl2Y"
+          },
+          {
+            "label": "Amazon releases Ergo open-weight model",
+            "url": "https://elink640.dupple.com/ss/c/u001.i8ligEAMODugkGN-qAs51SbZzRJ8tGH9gL0xIzVsPuAaD0_gMHj_c_iAjMZeuEMutFv8bVSbN5MKV59HuKuGhw0Ebyx49Fk1DVnHKEnzxeID_AarowmkYOfIxAcSfktMI_JOOiJg-nTv6jHz5e5EEG2x30a_pCaMjIwxakchn6prTU9CAVCEs3lKob_YtWZ6a0KxktXtIFD9lN1ZEbXlncF6ry7jtVkfP13DIUtmvrQ/4w8/_rJZ63YuRWq2ViwP2GinHg/h9/h001.bfe7f3O8SnO3h1D3DYfvRDEqGXyvklMGsVIueQcyTUQ"
+          },
+          {
+            "label": "Biotech CEO tests AI-designed pain drug on himself",
+            "url": "https://elink640.dupple.com/ss/c/u001.QT9-cN0mZn-HYCKnMP3yhcgVBJAjHghBdrIcrZ5lOdHrMx6nrmY-q1P5FSYqm2Cs8FE4CiQ6Br6FVvbK7sM-dVC-dVtVCIfxk_BTMHxJV2o0PfZK7vrZZSIVU3DOcNlf7qTqBofXPWqCmyv4-wMbOubAoVUUQlf7eQqZvrIRmThkloRHXrAP8iC_p1nAuWfaeG6f4f0YL7Y7TCDvAA_B14ke6JO94VZBBCy-KR4QVk3JloKBFrnv0GjktpfTvdU_hym5tuuSGPJ2tsGhdJSrGHZGhFouz5HyimGVaQOZXPI/4w8/_rJZ63YuRWq2ViwP2GinHg/h11/h001.N1Pso-FDYKmCh_D0AU6ovR0bheAVjqzlVevLk72uTFk"
+          },
+          {
+            "label": "Google releases CellGemma for cancer research",
+            "url": "https://elink640.dupple.com/ss/c/u001.QT9-cN0mZn-HYCKnMP3yhVSw5dj3MyxN2GdKTp_TibrAGqAiSV5cdWFqhDki_utke4NehN4EzaU__PGzk6VV3a5I6J3HrtptxUrOW3xpIttU-OBrp2n3NB96ooKy5Z95jVkxCu5rxlalex0F2gWF90mJFtNXg5xco35tuYQyvT5e7j_sPlP6_5Gb3XE5muYU/4w8/_rJZ63YuRWq2ViwP2GinHg/h13/h001.i30vZjJcFv5kOn-0ObqxouUh1w7nIsKjWJKI35HIn0Y"
+          },
+          {
+            "label": "China's tech giants may shift to local chips",
+            "url": "https://elink640.dupple.com/ss/c/u001.i8ligEAMODugkGN-qAs51U7LnZ46HWNWz0NtbIJBiLVE--ksAaXvu6M0htimH8CKFlrHNclHrQriLIwh6jC-ijg0Av6ubFesAqeV0BiWWQMMfZFyNd2v7RMiCJjUdChXEguE170WCxhK_gsJea9varP9MHqM7depjUsXq2U1kqFJ9m2YuO22IRLrwlsa6GZj/4w8/_rJZ63YuRWq2ViwP2GinHg/h12/h001.TSywCwol2WKUP4rXduBpmHY_1g_1juf0BfP9YZqqycI"
+          }
+        ]
+      }
+    }
+  ]
+}
