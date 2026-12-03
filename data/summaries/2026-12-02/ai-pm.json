@@ -1,0 +1,384 @@
+{
+  "batch": "ai-pm",
+  "label": "Evening AI",
+  "category": "ai",
+  "date": "2026-12-02",
+  "digest": {
+    "top_stories": [
+      {
+        "title": "Amazon releases Ergo, its first open-weight AI model",
+        "points": [
+          "Ergo is a 1.1 trillion-parameter open-weight model (publicly released model weights that developers can download, modify, and fine-tune) built for enterprise coding and agent work, priced at $1 per million input tokens.",
+          "Enterprises can customize Ergo, deploy it on their own hardware, or run it via AWS Bedrock, avoiding proprietary AI vendors and keeping sensitive data in-house.",
+          "Jeff Bezos personally promoted the model, signaling its strategic importance after Amazon rebuilt its model pipeline following the shutdown of its AGI lab; open models are seen as a key 2027 battleground against OpenAI and Anthropic."
+        ],
+        "covered_by": [
+          "ultrathink",
+          "AI Daily Brief"
+        ],
+        "unique_angles": [
+          {
+            "newsletter": "AI Daily Brief",
+            "point": "Amazon is positioning Ergo as a way for cost-conscious enterprises to escape subscription fees by fine-tuning cheaper open base models instead."
+          }
+        ]
+      }
+    ],
+    "by_newsletter": [
+      {
+        "newsletter": "ultrathink",
+        "items": [
+          {
+            "title": "AI models drift toward identical conclusions in multi-agent conversations",
+            "points": [
+              "When AI models converse for 1,000+ rounds with no new external input, vocabulary grows 36x more varied but actual idea diversity narrows, a pattern called semantic collapse; retraining and prompt rewriting failed to fix it reliably.",
+              "In tests, groups of 25 AI agents debating contentious topics ended up with narrower opinion ranges in 98 of 108 runs, and in about half of runs every agent that took a position adopted the same one.",
+              "MIT research found people often underestimate how much knowledge they already share with AI, then mistake the AI's agreement as independent confirmation—a problem that worsens as AI gets more capable because its endorsement carries more weight.",
+              "Training AI to fill knowledge gaps rather than reinforce existing knowledge helps: accounts supplying diverse material or introducing new content when posts got repetitive produced more original output."
+            ]
+          },
+          {
+            "title": "Claude's encryption discovery spurs regulatory alarm",
+            "points": [
+              "Anthropic's Claude found a mathematical shortcut applicable to newer encryption standards; independent cryptographers say it poses no practical threat to current systems but shows AI's potential to find novel attack vectors.",
+              "US lawmakers requested classified briefings, and Britain's banking regulator warned financial institutions about encryption risk from AI breakthroughs.",
+              "Separately, Microsoft-highlighted research found that methods meant to make AI models 'forget' information still allowed data extraction in 73-84% of attempts (88% for untreated models), tested on small models with fictional biographies."
+            ]
+          },
+          {
+            "title": "Testing AI agent fixes requires 'freezing the world'",
+            "points": [
+              "Rerunning old tests against current production data can't prove a fix worked, since external systems (like a manually issued refund) may have changed and masked the original bug.",
+              "Solution: replace databases and services with small stand-ins containing only data from the original failure; recording tool outputs alone isn't enough since fixed agents may use tools differently.",
+              "None of the major eval platforms (LangSmith, Langfuse, Braintrust, Arize) automatically recreate system state, requiring a four-step manual process to build a trustworthy test."
+            ]
+          },
+          {
+            "title": "Character.AI data auction faces legal pushback",
+            "points": [
+              "Character.AI's dataset of 21+ million accounts (2.1 million belonging to minors) was scheduled for auction; 42 attorneys general challenged the sale.",
+              "35 states plus DC demanded sworn testimony on whether personal information can be reproduced by the models and removed before sale."
+            ]
+          },
+          {
+            "title": "AWS and OpenAI push deeper enterprise integration",
+            "points": [
+              "AWS introduced Greenlight, which converts company rules into mathematical logic to verify agent actions, and Context, a data-mapping tool that boosted one bank's agent accuracy from 54% to 97%.",
+              "OpenAI and AWS announced a joint program embedding engineers from both companies inside customer organizations; Deloitte is adding AWS-trained engineers to client teams.",
+              "Zendesk reports AI resolves 80-90% of support interactions at advanced customers, even as hiring increases for forward-deployed engineers and AI strategists."
+            ]
+          },
+          {
+            "title": "Google separates Search and AI training consent",
+            "points": [
+              "Google is separating Search history retention from generative AI training consent; a new setting rolling out over coming months gives users independent control over each permission."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "There's An AI For That (TAAFT)",
+        "items": [
+          {
+            "title": "Gemini's SVG trick fixes AI image text errors",
+            "points": [
+              "SVG files store images as code instructions ('draw circle here, place text there') rather than pixels, so Gemini can render real fonts instead of drawing garbled text.",
+              "Gemini can look up accurate real-world data on its own, as shown when it correctly sourced kakapo bird population numbers for a conservation poster.",
+              "Unlike pixel-based image AI, the SVG approach lets users edit single elements without shifting the rest of the design."
+            ]
+          },
+          {
+            "title": "Nvidia and SpaceX plan to launch AI data centers into orbit",
+            "points": [
+              "72 Nvidia AI chips in a single orbital rack deliver full data-center computing power in one-third the ground footprint, hardened against space radiation.",
+              "On-orbit cooling uses liquid loops that dump heat directly into space via radiator panels, removing the need for ground-based cooling infrastructure.",
+              "The computers ride on SpaceX solar-powered satellites to analyze satellite imagery in real time for disaster response and climate monitoring, cutting the bandwidth needed to send raw data to Earth.",
+              "Elon Musk predicts space will become 'the most economically compelling place to put compute' as terrestrial power grids become constrained."
+            ]
+          },
+          {
+            "title": "AI identifies compounds to mimic alcohol's taste in non-alcoholic beer",
+            "points": [
+              "Researchers trained tasters on 174 beers across 80+ attributes, then used AI to analyze 224 chemical compounds to isolate what creates alcohol's taste signature.",
+              "The AI identified four compounds: glycerol and dextrin add body, while vitamin B3 and black pepper's piperine (the compound causing pepper's bite) produce warmth.",
+              "No single ingredient worked alone, and overdoing any one made the drink taste off, requiring carefully balanced ratios unique to each beverage.",
+              "Testers couldn't distinguish alcohol-free gin and tonics from the real thing after treatment; results for beer were close but not yet perfect."
+            ]
+          },
+          {
+            "title": "Familiar robot pet nudges owners to stay active",
+            "points": [
+              "The four-legged robot from the Roomba inventor learns a user's routine and fitness goals, tapping their leg when they've been sedentary too long.",
+              "It reads facial expressions and voice tone to gauge emotional state, responding with animal sounds rather than speech, and develops personality over time.",
+              "All user data stays stored locally on the device by default, addressing privacy concerns."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "AI Daily Brief",
+        "items": [
+          {
+            "title": "Meta's Muse Charm launches as first major-brand standalone AI device",
+            "points": [
+              "The $299 device has a small screen, dual cameras, a microphone, and 12 months of free Verizon coverage; orders are placed via voice commands to Muse itself.",
+              "Early reviewers including Mark Gurman and iJustine report positive first impressions; search interest peaked at 77% of Google Pixel Fold levels.",
+              "Meta gains a first-mover advantage since OpenAI's competing device, designed with Jony Ive, remains unreleased."
+            ]
+          },
+          {
+            "title": "OpenAI's cash burn crisis threatens its fundraise",
+            "points": [
+              "Expected cash burn is projected to hit $45B in 2026 (up from a $25B forecast), with another $40B in losses projected for 2027 despite revenue forecast tripling to $35B annually.",
+              "OpenAI is now trying to close a $20B raise at a $1.25T valuation, down from a $30B target at $1.4T, as investors cite Anthropic's IPO and capital constraints at backers like SoftBank and Nvidia.",
+              "OpenAI's 1 billion free users are now seen as a cost center rather than a growth asset, while competitors like Anthropic have captured paying customer segments."
+            ]
+          },
+          {
+            "title": "Google plans to transform Search into a proactive personal agent",
+            "points": [
+              "A multi-year roadmap from Search chief Liz Reid aims to turn the search engine into a proactive agent with deep access to users' apps, data, and preferences.",
+              "Search volume fell at a 40% annualized rate in October, and existing tools like Preferred Sources (giving publishers priority placement) are seen as insufficient against AI agent competition.",
+              "The redesign carries brand and monopoly risks, but inaction risks accelerating the loss of search dominance to AI alternatives."
+            ]
+          },
+          {
+            "title": "Jensen Huang faces intensifying congressional scrutiny",
+            "points": [
+              "A 12-hour closed-door House testimony featured heavily lawyered remarks and frequent 'I don't know' answers; Huang denied sharing sensitive info with a suspected Chinese spy but acknowledged some chips were diverted to China.",
+              "Lawmakers accused Huang of 'willful blindness'; reports show $800M in H200 chip shipments to Megaspeed after it was on Nvidia's exclusion list, plus an allegation that an administration official sought a $25M donation before export approval.",
+              "Nvidia's general counsel testifies Wednesday and a public Senate Banking hearing is set for Thursday, with more follow-up sessions planned as the investigation accelerates."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    {
+      "newsletter": "ultrathink",
+      "subject": "Are you even making choices anymore?",
+      "date": "2026-12-02T13:04:59+00:00",
+      "summary": {
+        "headlines": [
+          "AI models drift toward identical conclusions when discussing topics together, narrowing idea diversity even as vocabulary expands—a phenomenon called semantic collapse that persists despite 13 attempted fixes.",
+          "When AI agrees with you or other AI systems agree with each other, that consensus can be misleading if you underestimate how much shared knowledge informed both analyses, potentially making human-AI pairs perform worse than either alone.",
+          "Anthropic's Claude found a mathematical shortcut in encryption standards that experts say poses no current practical threat, but regulators and lawmakers are concerned about AI discovering ways to break previously secure encryption.",
+          "Amazon released Ergo, its first open-weight AI model for coding and agent work, priced at $1 per million input tokens; Character.AI user data from 21+ million accounts faces legal challenges before scheduled auction including 2.1 million minor accounts.",
+          "AWS introduced Greenlight, which converts company rules into mathematical logic to verify agent actions outside the agent's control, and Context, a data mapping tool that boosted one bank's agent accuracy from 54% to 97%."
+        ],
+        "sections": [
+          {
+            "title": "How AI Agreement Can Mislead You",
+            "points": [
+              "When separate AI models converse for 1,000+ rounds with no new external input, their vocabulary becomes 36x more varied but their range of actual ideas narrows (semantic collapse); retraining and prompt rewriting failed to reliably reverse the pattern.",
+              "Groups of 25 AI agents debating contentious topics ended up with narrower opinion ranges in 98 of 108 test runs; in roughly 50% of runs, every agent that took a position adopted the same one.",
+              "MIT researchers found that people often underestimate how much knowledge they already share with AI systems, then mistake the AI's agreement as independent confirmation—a problem that worsens with more capable AI because its endorsement carries more weight.",
+              "Training AI to fill knowledge gaps rather than reinforce existing knowledge can help: analysis of a social network for AI agents showed accounts with owners supplying diverse, distinctive material and introducing new material when posts became repetitive produced more original output."
+            ]
+          },
+          {
+            "title": "Encryption Discovery Triggers Government Scrutiny",
+            "points": [
+              "Anthropic published research showing Claude identified a mathematical shortcut applicable to newer encryption standards; independent cryptographers say it poses no practical threat to current systems but highlights AI's potential to discover novel attack vectors.",
+              "US lawmakers requested classified briefings on the discovery; Britain's banking regulator warned financial institutions of encryption risk from AI breakthroughs.",
+              "Separate Microsoft-highlighted research found that four methods designed to make AI models 'forget' information still allowed extraction in 73-84% of attack attempts (88% for models never subjected to the removal process), tested on small models with fictional biographies."
+            ]
+          },
+          {
+            "title": "Testing AI Agent Fixes Without Stale Data",
+            "points": [
+              "Simply rerunning old tests against current production data cannot prove whether an agent fix worked, because external systems may have changed—e.g., a human manually issued a refund that now masks the original bug.",
+              "Solution: 'freeze the world' by replacing databases and services with small working stand-ins containing only the relevant data from the original failure; recording tool outputs isn't sufficient because fixed agents use tools differently.",
+              "None of major eval platforms (LangSmith, Langfuse, Braintrust, Arize) automatically recreate system state; requires four-step process to convert production failure into trustworthy test months later."
+            ]
+          },
+          {
+            "title": "Governance and Privacy Challenges Mount",
+            "points": [
+              "Character.AI's 21+ million account dataset (2.1 million registered to minors) was scheduled for auction Tuesday; 42 attorneys general challenged the sale, and 35 states plus DC demanded sworn testimony on whether personal information can be reproduced by models and removed before sale.",
+              "OpenAI and AWS announced joint program embedding engineers from both companies inside customer organizations; Deloitte adding AWS-trained engineers to client teams; Zendesk reports AI resolves 80-90% of support interactions at advanced customers despite simultaneous hiring increases for forward deployed engineers and AI strategists.",
+              "Google separating Search history retention from generative AI training consent; new setting rolling out over coming months gives users independent control over each permission."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Research on semantic collapse in AI model conversations",
+            "url": "https://link.mail.beehiiv.com/v2/c/7776bb59d6ba6ce0593dc1ca368c3f77a54defda4212196b61aa432d2df3a08e7dc43c761b0927d0391a7dcb06df74a1c9352b7ca2e26ab14af56a50822ccbe8c55ad7549b64d768a3cf0f7794e2fed831bc214517182aa03acaff4acd10a98c4ca5c1a811407e77f015c1834f422feee79fc72a401ca6627ea6e3a1f163ba069611fd5e4c792d089c1f95b1b40bea2bfc444ea0aed303cd5be30d9247d88a2a/f0595c0df7e50df0"
+          },
+          {
+            "label": "MIT study on AI-human knowledge overlap and misleading agreement",
+            "url": "https://link.mail.beehiiv.com/v2/c/55ae5bc71df900593275ee24844d0b1de15faeaf205778a6f343fe2c215b6042b9b35db0f3bbf5b66f4a0f0b3058aa8cc7d1dec645666876423b3e35881aaf4a88e1e2e7b471118cd2786f27969926b4eedb936871a76725d1d572ae45953e6612c734f7a367add1a75a02522778d36f56bc7effff029c29969fb41977921122668d27f56872c7ce3fd42b470061f58f6739a863a98facad8673e1a95e6e8ffe/c05981aaf1227038"
+          },
+          {
+            "label": "Eval-driven development part 2: freezing the world for reliable agent testing",
+            "url": "https://link.mail.beehiiv.com/v2/c/304e2a09f431e60e18bd95859cb356c0cbb10d95f117f7f9196291c425a44fc87f729f6dfdd4324726e509fca2ad3b083db255cb5b28bc91f4cb1a8f4d70531b3737203b62042b5c37d7d4c4bc200ab84040a90d2195dfc980395dc6d63cccd8ce6608f3ae47b4a69f4a7f7ebcf43454e477aacb3b3db631ad90728b01b68cc786bbf105f038bd665dfa15e1e034b0bc5497d1bd687522920e497d248bdad6a5/cc00e0d9e051e165"
+          },
+          {
+            "label": "Anthropic encryption research showing mathematical shortcut in modern standards",
+            "url": "https://link.mail.beehiiv.com/v2/c/53e6d7b9300669be9d856dc5229e7f15e1f2f3b79d398c3133d8b23ec3e14e906f6d3330d53625099fdc0d5f57cbb838af5a76be12b1d9f1ebf2e92e29e928f7cd0631086f8cf16099c919f899c5ca084fe05bc78a9e9e925b4e46d652f276fdfb32b7a2e8eb7ffdc180389176bf864e248f9393a287509cdc1a2812e6631047df77ba242a8422f1061245742805b1146f173b4ef18e4c094c677271ed546ef2/0d6f74d27e4aad13"
+          },
+          {
+            "label": "AWS Greenlight: converting business rules to mathematical logic for agent verification",
+            "url": "https://link.mail.beehiiv.com/v2/c/fe75cd78b373f768beab3813f8936554b3ef189eec374198039c71a002935f82223017c87504167b6409da58eed697b5bdf935682a735d21033be358c464ac61f0d92d9ad6dd0032248908a84a052bc82eae26521c61332b685a5f0e9bd1447dceb4337704a507c5d4d0e3b15bb5ca754fda9b1ac8ff9713905f1a7685b8479be924518be89bfb76a746aecbcc7666e121e846f25a63f10227d960b99dee8c1e/b4c066b8f84a1bb3"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "There's An AI For That (TAAFT)",
+      "subject": "🧑‍🎨 Gemini Draws Better in Code",
+      "date": "2026-12-02T20:33:19+00:00",
+      "summary": {
+        "headlines": [
+          "Gemini generates text-heavy images perfectly by writing SVG code instead of drawing pixels, eliminating typos that plague traditional AI image generators",
+          "Nvidia and SpaceX are launching AI computing clusters into orbit to access unlimited solar power and space's natural cooling, reducing strain on Earth's power grid",
+          "AI identified five chemical compounds that together replicate alcohol's taste and warmth in non-alcoholic beer, though no single ingredient works alone",
+          "Robot pet Familiar from the Roomba inventor learns your routine and nudges you to move when sedentary, keeping data local to the device by default"
+        ],
+        "sections": [
+          {
+            "title": "Gemini's SVG Image Trick Solves the Typo Problem",
+            "points": [
+              "SVG files store images as code instructions ('draw circle here, place text there') rather than pixel data, so text renders in real fonts instead of being drawn",
+              "When asked to generate an SVG instead of an image, Gemini writes clean code that places elements precisely without shifting when edited",
+              "A user tested this for a kakapo conservation poster and found Gemini successfully looked up accurate bird population numbers on its own",
+              "Unlike traditional image AI, SVG approach lets you change single elements without the whole design moving around"
+            ]
+          },
+          {
+            "title": "Nvidia Sends AI Computers to Space to Solve Earth's Power Crisis",
+            "points": [
+              "72 Nvidia AI chips in a single orbital rack deliver full data center computing power in one-third the ground footprint, hardened against space radiation",
+              "On-orbit cooling works via liquid loops that dump heat directly into space through radiator panels, eliminating need for ground-based cooling infrastructure",
+              "Computers ride on SpaceX solar-powered satellites to analyze satellite photos in real-time for disaster response and climate monitoring, reducing bandwidth needed to send raw data to Earth",
+              "Elon Musk predicts 'the most economically compelling place to put compute will be space' as terrestrial power grids become constrained"
+            ]
+          },
+          {
+            "title": "AI Identifies Recipe for Alcohol-Free Drinks That Taste Like the Real Thing",
+            "points": [
+              "Researchers trained tasters on 174 beers rated across 80+ attributes, then AI analyzed 224 chemical compounds to find what creates alcohol's taste signature",
+              "The AI revealed four replacement compounds: glycerol and dextrin add body, vitamin B3 and black pepper (piperine—the compound that creates pepper's bite) produce warmth",
+              "No single ingredient worked alone; overdoing any one made the drink taste off, requiring carefully balanced ratios unique to each beverage type",
+              "Human testers couldn't distinguish alcohol-free gin and tonics from regular ones after treatment; beer testers sometimes mixed them up, though the solution isn't yet perfect"
+            ]
+          },
+          {
+            "title": "Familiar Robot Pet Nudges You Off the Couch Using AI",
+            "points": [
+              "Four-legged robot from Roomba inventor learns your routine and fitness goals, tapping your leg when you've been sedentary too long",
+              "AI reads your facial expressions and voice tone to gauge your emotional state without speaking—it makes animal sounds instead and develops personality over time",
+              "All data about you stays stored locally on the robot unless you explicitly choose to share it, addressing privacy concerns"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Simon Willison's SVG technique article",
+            "url": "https://simonwillison.net"
+          },
+          {
+            "label": "Nvidia orbital AI computing announcement",
+            "url": "https://www.nvidia.com"
+          },
+          {
+            "label": "Nature Communications alcohol taste study",
+            "url": "https://www.nature.com/articles/ncomms"
+          },
+          {
+            "label": "Familiar robot pet from Roomba creator",
+            "url": "https://www.familiar.ai"
+          },
+          {
+            "label": "Nature Wallpaper Generator free tool",
+            "url": "https://naturewallpapergenerator.com"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "AI Daily Brief",
+      "subject": "Bezos Is Back With America's Best Open Model",
+      "date": "2026-12-03T00:33:05+00:00",
+      "summary": {
+        "headlines": [
+          "Meta's Muse Charm launches at $299 as first standalone AI device from major tech company, with positive early reviews but uncertain market viability amid OpenAI's delayed device.",
+          "OpenAI's cash burn surges to $45B annually, forcing them to slash fundraising goals from $30B to $20B as major backers face constraints and free users become an expensive liability.",
+          "Google plans radical Search overhaul to become a proactive personal agent with app integration, responding to 40% annualized search volume decline and AI competition.",
+          "Amazon's Bezos backs surprise return of Ergo, an open-weight foundation model (1.1 trillion parameters—tuneable components) designed for enterprise customers to avoid proprietary AI vendors.",
+          "Jensen Huang faces intensifying congressional scrutiny over export controls and alleged Chinese chip smuggling, with testimony showing knowledge gaps and $800M in disputed shipments."
+        ],
+        "sections": [
+          {
+            "title": "Meta's Muse Charm: First Real Consumer AI Device",
+            "points": [
+              "$299 device with small screen, dual cameras, microphone, and 12 months free Verizon coverage ships this week; orders placed through voice commands to Muse itself.",
+              "Early reviewers including Mark Gurman and iJustine report positive first impressions, with potential to displace smartphones; search volume peaked at 77% of Google Pixel Fold levels.",
+              "Success depends on market appetite for standalone AI hardware; OpenAI's forthcoming device (designed with Jony Ive) remains unreleased, giving Meta first-mover advantage."
+            ]
+          },
+          {
+            "title": "OpenAI's Burn Rate Crisis Threatens Fundraise",
+            "points": [
+              "Expected cash burn of $45B in 2026, up from $25B forecast, with another $40B in losses projected for 2027 despite revenue forecast tripling to $35B annually.",
+              "Fundraise shrinking: attempting to close $20B at $1.25T valuation, down from $30B at $1.4T target; investors cite Anthropic's IPO and capital constraints at major backers like SoftBank and NVIDIA.",
+              "Free user base of 1 billion now classified as cost center rather than growth asset; competitors like Anthropic have already captured paying customer segments."
+            ]
+          },
+          {
+            "title": "Google Search Transformation: From Finding to Doing",
+            "points": [
+              "Multi-year roadmap from Search chief Liz Reid aims to turn search engine into proactive personal agent with deep access to user apps, data, and preferences via Google's ecosystem.",
+              "Search volume fell at 40% annualized rate in October; existing tools like Preferred Sources (allowing publishers priority placement) insufficient against AI agent competition.",
+              "Fundamental product redesign carries brand and monopoly risks but inaction accelerates loss of search dominance to AI alternatives."
+            ]
+          },
+          {
+            "title": "Jensen Huang's Congressional Ordeal Intensifies",
+            "points": [
+              "12-hour closed-door House testimony yielded heavily lawyered remarks with frequent 'I don't know' responses; Huang denied sharing sensitive info with suspected Chinese spy Alice Huang but acknowledged some chips diverted to China.",
+              "Lawmakers accused him of 'willful blindness'; reports show $800M in H200 shipments to Megaspeed after it was on NVIDIA's exclusion list, plus allegation that an administration official sought $25M donation before export approval.",
+              "General counsel Tim Teter (named as export compliance decision-maker) testifies Wednesday; public Senate Banking hearing Thursday; multiple follow-up sessions planned as investigation accelerates."
+            ]
+          },
+          {
+            "title": "Amazon's Ergo: Bezos Bets on Enterprise Open Models",
+            "points": [
+              "Ergo is 1.1 trillion-parameter open-weight model (publicly released model weights available for modification and fine-tuning) that enterprises can customize, deploy on own hardware, or run via Bedrock (AWS managed service).",
+              "Addresses enterprise reluctance to ship proprietary data to closed AI labs and cost pressures from subscription fees; fine-tuning open base models is cheaper alternative path.",
+              "Bezos personally promoted model on social media, signaling strategic importance; Amazon rebuilt model pipeline after shuttering AGI lab, positioning open models as 2027 competitive battleground against OpenAI and Anthropic."
+            ]
+          },
+          {
+            "title": "Key Links",
+            "points": []
+          }
+        ],
+        "links": [
+          {
+            "label": "Amazon Launches Open-Weight AI Model",
+            "url": "https://link.mail.beehiiv.com/v2/c/acffd7f5f3e4dc922ca187d3f949ae73dc2b3560ac24bc3a5a6803ca73d37d1d18a523e9de3e6d1ccc31a3c507b08e7688650ac0e428f90373c74916ba3db8b3cc6128bfa297b0f0c0d86f4165489f2eb1447cb20b027fcc5eaa98ab9aa79e8527ab11ffc6b80160ec204592f0a7f681636675884c254191e65456596722ba029794eedb4e8191c5eb383987fde5c0c9a6a052d04577007f44cb49ec11d0cb00/9dd9732daac73a62"
+          },
+          {
+            "label": "OpenAI Expects Cash Burn to Surge to $45 Billion This Year",
+            "url": "https://link.mail.beehiiv.com/v2/c/0ee2feedcc66f808c7e064511c3daf75aa2c80f710437c2df5d4dc828b24280ec2b9f68e3d48d3464bc235210d914536b40643baad600d5f16a79ba23f23f6a90c31e37488f8b8cac214b54bb249dcd28b099f7f39afa5a8e942849dd3a7341d065d52ca8d9e49b014e9b70365b5c7d76c173e44d4aa162eddf6ccf0a6c321392b90b8b3d7e4900fbda7d3f072a1515b8d4e6f6720bc1fa974cefc37b2959e72/14794b6c7a1a78e9"
+          },
+          {
+            "label": "Inside Google's plan to turn Search into a 'personal knowledge agent'",
+            "url": "https://link.mail.beehiiv.com/v2/c/0dd1a8744cf97adf2137cd22f11ef452715591f42d6d3fabe6f886ceb39b66f0f9747e0b90bb996a856e4d1b8be07b15a113c59221ea0a9919fe7408b0214acdf8904ed8aedc8a30e2ac47035cd7ae145be5d81f5685c51acf71f9d2083550e14453efaec69bb45efb79cfb72ccddee6476b58eab5f9f5fd865c09ffff39766052417c0e254f0cea3f996e6827a77e9e3658f2a2b54badc89aa674d0664cb7b2/9e872e1affba5e09"
+          },
+          {
+            "label": "Read Jensen Huang's opening remarks to Congress",
+            "url": "https://link.mail.beehiiv.com/v2/c/e9a73fbfe99e03a847f6cc37df2458a8319b88da63cef13253549cc0beca7747d25a7a7058928c05d6bcb230dda85b65c6a610518b7b72ec0d25acf03dfa90ae3a835e968737b6040f15173eae6756e4621612b1dae6dc1c340cb1d1c2032f95a52d55c328c6778075199e78b15953c5ce930d1e01c4ffead21ca575fab59f555e4b422e9f613c5ea2d8f3c2856e883fb882fa45c7d4c57741c4567dc1f2bebf/5ff455466fd18d7c"
+          },
+          {
+            "label": "Muse Charm launches this week, and it's going on sale today",
+            "url": "https://link.mail.beehiiv.com/v2/c/6dbb4fa4e7a463efec6f68eeed413f97147ce9ae0044b7ba4c4bbe253546c56c998cc09e8f1b454b03c09270bac2b56e1095a742a8db30b5be76638f7aa96bd062df4e96bcf54aee535c1c65c5ff1e06f936613ac3f83b5fd5dbb9669f7b41730c5056c6f38fa52b12e3919af5cc549abca4920066ac8cc6a46f28e93d73623e445a1bf6e1e27b254291f1f08aa1e7c499c5821e1516d4b5b086ecd5e9cd5768/425e7581d1ee6cf4"
+          }
+        ]
+      }
+    }
+  ]
+}
