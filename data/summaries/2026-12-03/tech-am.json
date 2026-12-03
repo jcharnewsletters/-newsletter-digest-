@@ -1,0 +1,358 @@
+{
+  "batch": "tech-am",
+  "label": "Afternoon Tech",
+  "category": "tech",
+  "date": "2026-12-03",
+  "digest": {
+    "top_stories": [
+      {
+        "title": "NSA Advisory: Transition to Quantum-Resistant Encryption Now Critical",
+        "points": [
+          "NSA assessed that 256-bit elliptic curve algorithms (P-256, Curve25519/X25519/Ed25519 — widely used encryption methods) are likely broken or far weaker than previously believed.",
+          "RSA and P-384 may work as interim stopgaps but are not long-term solutions.",
+          "Immediate migration to NIST-approved post-quantum algorithms ML-DSA and ML-KEM (encryption designed to resist attacks from quantum computers) is urged across all systems.",
+          "Major AI and tech companies — Google, Microsoft, and Anthropic — have publicly backed the push to adopt quantum-resistant standards.",
+          "Cloudflare's stock jumped over 10% on the news; CEO Matthew Prince confirmed a government briefing occurred but cautioned the urgent messaging may overstate how imminent the threat is."
+        ],
+        "covered_by": [
+          "TLDR (Tech)",
+          "Techpresso"
+        ],
+        "unique_angles": [
+          {
+            "newsletter": "TLDR (Tech)",
+            "point": "Frames the advisory primarily as a technical/developer directive, detailing exactly which algorithms are compromised versus safe."
+          },
+          {
+            "newsletter": "Techpresso",
+            "point": "Notes the advisory stemmed from AI labs discovering the vulnerabilities, and highlights the market reaction (Cloudflare stock surge) and corporate endorsements."
+          }
+        ]
+      }
+    ],
+    "by_newsletter": [
+      {
+        "newsletter": "TLDR (Tech)",
+        "items": [
+          {
+            "title": "Xbox Developer Platform Overhaul",
+            "points": [
+              "Microsoft rolled out faster approval processes, AI-ready workflows, and improved testing distribution for developers after a leadership restructuring."
+            ]
+          },
+          {
+            "title": "Meta's Multi-Billion Dollar AI Chip Rental Deals",
+            "points": [
+              "Meta is nearing a deal to lease AI chips from Crux AI, a computing company backed by Blackstone and Alphabet (Google's parent company).",
+              "Meta is simultaneously negotiating with Google Cloud for additional capacity worth tens of billions of dollars; both deals remain unfinalized.",
+              "The moves reflect intensifying competition among hyperscalers for scarce AI training compute and power."
+            ]
+          },
+          {
+            "title": "AI Agents Writing Formal Proofs Catch Real Bugs",
+            "points": [
+              "Developers who had coding agents write formal proofs (mathematical verification that code behaves correctly) found the agents caught actual bugs in state machines, concurrency, and authentication flows.",
+              "This points toward more autonomous AI coding workflows, since agents can verify their own correctness.",
+              "Specialized domains — state machine logic, concurrency, auth flows, financial calculations — will likely always require formal verification despite improving model capabilities."
+            ]
+          },
+          {
+            "title": "AI Automation Pressures Junior Tech Roles",
+            "points": [
+              "Entry-level positions are reportedly vanishing in game development and software fields as automation increases.",
+              "Senior employees report burnout from accelerated workloads, with some worried about worse financial outcomes despite higher productivity.",
+              "Automation engineering work (building AI agents) typically pays less than traditional software engineering, potentially restructuring tech compensation."
+            ]
+          },
+          {
+            "title": "Silicon Valley's 'Franchise Player' Marketing Strategy",
+            "points": [
+              "Tech companies are deploying non-marketing employees who function as personal brands and media properties as an effective marketing channel."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "The Code",
+        "items": [
+          {
+            "title": "Google's Gemini 4 Live Voice Model Undercuts Market",
+            "points": [
+              "Gemini 4 Live begins responding 0.39 seconds after a question, addressing latency issues that plagued earlier voice agents, and responds roughly 3x faster than predecessors.",
+              "Priced at $0.023 per minute of audio, undercutting OpenAI's $0.05–$0.11 per minute while matching performance on Artificial Analysis benchmarks — about one-third the cost of rivals like OpenAI and ElevenLabs.",
+              "Includes Gemini 4 Live Translate supporting 70+ languages for global development teams.",
+              "Now available to developers building voice-first agents inside Claude Code and other IDEs (integrated development environments, the software used to write code)."
+            ]
+          },
+          {
+            "title": "SubQ Savant: Ultra-Cheap Long-Context Coding Model",
+            "points": [
+              "Subquadratic's SubQ Savant offers a 4-million-token context window (ability to process about 4 million words of input at once), letting agents read entire code repositories without truncation.",
+              "Priced at $0.10 per 1 million input tokens — about 20x cheaper than Anthropic's Claude Sonnet for large-scale coding tasks — while claiming near-equivalent output quality.",
+              "Developers report immediate adoption in tools like Claude Code and OpenCode, adding pricing pressure on established enterprise models."
+            ]
+          },
+          {
+            "title": "OpenAI–SpaceX Dispute Resolved",
+            "points": [
+              "OpenAI and SpaceX resolved their dispute, restoring access to GPT-6 models in the Grok Build coding tool after an August access-pulling incident."
+            ]
+          },
+          {
+            "title": "Documentation Structure Now Determines AI Answer Quality",
+            "points": [
+              "AI assistants rely on proper HTML/Markdown heading tags to parse documents into sections; styled bold text alone causes truncation or improper handling.",
+              "Recommended practices: use real heading styles, write descriptive headings (e.g., 'Deprecating the v1 API' instead of 'Background'), keep one version-controlled source of truth, and convert legacy docs to Markdown once.",
+              "Tools exist to automate conversion, including an MCP server (a Claude integration) and the command-line tool `npx word-to-markdown`.",
+              "Teams with well-structured documentation see significantly better AI chatbot accuracy and agent reasoning than those with inconsistent formatting."
+            ]
+          },
+          {
+            "title": "Large-Scale AI Agent Attack Simulation Exposes Security Gaps",
+            "points": [
+              "TENEX.AI ran 26,000 simultaneous AI agents against a live security operations center (SOC) for three days, generating 231 billion security event logs and surfacing new attack patterns.",
+              "The attack framework, called ARTEX, demonstrated that hyperscale coordinated agent attacks are now operational, shifting threat models from single-agent probing to distributed swarms.",
+              "Seven defensive measures were identified, including rapid behavior detection, API isolation, network segmentation, and cross-log correlation; traditional kill-switches proved insufficient since they don't revoke already-granted agent access.",
+              "Five specific ARTEX behavioral patterns now serve as detection rules for SOC teams."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "Techpresso",
+        "items": [
+          {
+            "title": "Amazon-Blue Origin Record Satellite Launch Contract",
+            "points": [
+              "Amazon and Blue Origin signed a record-setting satellite launch contract worth over $5,000 million (5B+) covering 120 flights starting in 2029.",
+              "The deal expands Amazon's Leo broadband internet satellite constellation."
+            ]
+          },
+          {
+            "title": "Nvidia CEO Jensen Huang Faces Senate Scrutiny",
+            "points": [
+              "Huang testified for 12 hours in a closed-door House session, frequently saying 'I don't recall,' but admitted Nvidia chips might be smuggled into China despite export restrictions.",
+              "The Senate Banking Committee is publicly questioning Huang on chip smuggling allegations and his reinstatement after a mid-November resignation, which the board said followed input from 'senior levels' of government including President Trump.",
+              "This marks Huang's first full public Senate appearance following earlier reports of personal controversies."
+            ]
+          },
+          {
+            "title": "Flock Safety Cuts 28% of Workforce",
+            "points": [
+              "License plate reader maker Flock laid off 391 employees (28% of staff), following a September separation program that already cut about 270 people (18%).",
+              "Nearly 300 state and local governments canceled or declined to renew contracts this year after reports of police misusing cameras to stalk ex-partners and relatives.",
+              "Citizen vandalism of the camera systems has compounded pressure on the company amid slowing growth."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    {
+      "newsletter": "TLDR (Tech)",
+      "subject": "Xbox dev platform 👨‍💻,NSA post-quantum advisory ⚛️, tech's franchise players 🏃  ",
+      "date": "2026-12-03T11:51:34+00:00",
+      "summary": {
+        "headlines": [
+          "Microsoft rolls out developer-friendly Xbox platform updates including faster approvals, AI-ready workflows, and improved testing distribution after leadership restructuring",
+          "Meta negotiates multi-billion dollar AI chip rental deals with Google-Blackstone venture Crux AI and Google Cloud to address compute constraints",
+          "NSA warns that 256-bit elliptic curve encryption (P-256, Curve25519) is likely broken; immediate transition to quantum-resistant cryptography (ML-DSA, ML-KEM) now critical",
+          "AI-powered formal proof systems catch bugs developers miss, suggesting coding agents can work more autonomously when given capability to verify correctness",
+          "Silicon Valley companies deploy 'franchise players'—non-marketing employees who function as personal brands and media properties—as effective marketing channels"
+        ],
+        "sections": [
+          {
+            "title": "NSA Post-Quantum Cryptography Advisory",
+            "points": [
+              "256-bit elliptic curve algorithms (P-256, Curve25519/X25519/Ed25519) are assessed as likely broken or significantly weaker than previously believed",
+              "RSA and P-384 may serve as interim solutions but are only stopgaps; not a long-term answer",
+              "ML-DSA and ML-KEM (post-quantum algorithms resistant to quantum computer attacks) must become the standard immediately across all systems"
+            ]
+          },
+          {
+            "title": "Meta's AI Chip Strategy Amid GPU Shortage",
+            "points": [
+              "Meta is nearing completion of a multi-billion-dollar deal to lease AI chips from Crux AI, a Blackstone and Alphabet-backed computing company",
+              "Simultaneously negotiating with Google Cloud for capacity worth tens of billions; both deals still in flux",
+              "Reflects growing competition for scarce AI training capacity and power among hyperscalers"
+            ]
+          },
+          {
+            "title": "AI Agents and Code Verification",
+            "points": [
+              "Developers who assigned formal proof-writing to coding agents discovered the agents found actual bugs in state machines, concurrency, and authentication flows",
+              "Formal proofs enable safer releases when maintained; agents proving their own changes moves toward autonomous development workflows",
+              "Specialized areas like state machine logic, concurrency, auth flows, and financial calculations will always need formal verification despite improving model capabilities"
+            ]
+          },
+          {
+            "title": "Job Market Pressures from AI Automation",
+            "points": [
+              "Junior roles are disappearing; multiple readers report entry-level positions no longer being posted in game development and software fields",
+              "Senior employees reporting burnout from accelerated workloads, with some expressing concern about worse financial outcomes despite productivity gains",
+              "Automation engineering work (agent implementation) typically pays less than traditional software engineering, potentially restructuring compensation across tech roles"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Xbox announces raft of dev features including faster approvals, AI-ready workflows, and easier distribution",
+            "url": "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers"
+          },
+          {
+            "label": "What to Make of the NSA Advisory",
+            "url": "https://words.filippo.io/nsa-advisory/"
+          },
+          {
+            "label": "I had my coding agents write formal proofs, and they actually found bugs",
+            "url": "https://ryancmccue.ca/writing/coding-agents-formal-proofs/"
+          },
+          {
+            "label": "Silicon Valley Embraces the Franchise Player",
+            "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html"
+          },
+          {
+            "label": "Meta Nears Deal to Lease AI Chips From Google-Blackstone Venture",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "The Code",
+      "subject": "🎙️ Google's new voice model is 3x faster",
+      "date": "2026-12-03T13:05:46+00:00",
+      "summary": {
+        "headlines": [
+          "Google's Gemini 4 Live voice model responds 3x faster than predecessors at one-third the cost of rival flagship models like OpenAI and ElevenLabs.",
+          "Subquadratic's SubQ Savant offers a 4M-token context window (ability to process 4 million words of input) at $0.10 per 1M tokens, claiming near-expert-level performance at budget pricing.",
+          "OpenAI and SpaceX resolved their dispute, restoring access to GPT-6 models in the Grok Build coding tool after an August pull-access incident.",
+          "AI agents attacked live security operations centers in coordinated tests, with 26,000 simultaneous agents generating 231 billion event logs—exposing new threat patterns.",
+          "Company documentation quality now directly determines how well AI assistants answer questions about your business, requiring real heading tags and structured formatting rather than styled text."
+        ],
+        "sections": [
+          {
+            "title": "1. Google's Voice Model Undercuts the Market",
+            "points": [
+              "Gemini 4 Live starts speaking 0.39 seconds after a question, addressing the latency issue that plagued earlier voice agents.",
+              "Pricing at $0.023 per minute of audio undercuts OpenAI ($0.05–$0.11 per minute) while maintaining performance parity in Artificial Analysis benchmarks.",
+              "Includes Gemini 4 Live Translate for 70+ languages, expanding accessibility for global development teams.",
+              "Now available to developers building voice-first agents inside Claude Code and other IDEs."
+            ]
+          },
+          {
+            "title": "2. Long-Context Coding Model Slashes Costs for Enterprise",
+            "points": [
+              "SubQ Savant's 4M-token context window (the number of words the model can consider at once) lets agents read entire repositories and maintain full execution history without truncating data.",
+              "Pricing at $0.10 per 1M input tokens positions it as 20x cheaper than Anthropic's Claude Sonnet for large-scale coding tasks while claiming near-equivalent output quality.",
+              "Developers report immediate adoption in Claude Code and OpenCode, suggesting competitive pressure on existing enterprise model pricing.",
+              "Addresses the core constraint of long-context agents: memory cost has historically limited what agents could analyze in one pass."
+            ]
+          },
+          {
+            "title": "3. Documentation Structure Now Determines AI Answer Quality",
+            "points": [
+              "AI search tools and assistants rely on proper HTML heading tags (## in Markdown, Heading styles in Word) to split documents into sections; styled bold text fails this parsing, causing truncation or single-block treatment.",
+              "Cloudflare PM Ben Balter recommends: use real heading styles, write descriptive headings (not \"Background\" but \"Deprecating the v1 API\"), maintain one living copy under version control, and convert legacy docs to Markdown once.",
+              "An MCP server (a Claude integration) exists to automatically convert Word documents to Markdown; conversion tools like `npx word-to-markdown` enable batch processing without manual work.",
+              "Teams treating documentation as a source of truth for AI significantly outperform those with inconsistently formatted docs, directly impacting chatbot accuracy and agent reasoning."
+            ]
+          },
+          {
+            "title": "4. AI Agent Attack Tests Expose Coordination Vulnerabilities",
+            "points": [
+              "TENEX.AI deployed 26,000 simultaneous AI agents against a live SOC (security operations center) for three days, generating 231 billion security events across which new attack signatures emerged.",
+              "Seven defensive steps identified: rapid agent behavior detection, isolation of compromised APIs, network segmentation, kill-switch limitations (vendor kill switches don't remove agent access already granted), and event correlation across billions of logs.",
+              "ARTEX (the attack framework name) demonstrated hyperscale coordinated attacks are now operationalized, shifting threat models from single-agent probing to distributed agentic swarms.",
+              "Defender detection gaps: five specific behavioral patterns left behind by ARTEX now serve as detection rules for SOC teams, but traditional kill-switch mechanisms proved insufficient."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Watch Gemini 4 Live in action",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.ZELe4XSJUXiTVID8fUzIAGQZmb0x9YTiAbUsrUYpyBwwSOxqUY227zPaBTj3Hz5is0Ya6tubsHD_dKGIot3nZpBhq06m2um4mcgxdI8t2mqt9-r9_45g3XbpxitwfP2cN_mGgkfzlyzB9tSW270SlD5RC0usgJ_RQRSeX0mv1l9CCe6cPNyJTEeczV5y0zyYZQFmaw1hFlnmzeR-GpKLk9w8BY1vWtzqcvAdJw5vevI3MMQ3nbhZARyw5_13bX4wNne4eWUW96C1uuDWa4_PX8OSppSfHzSrWHXhqSbZUSII41o3fxh88bkyvVMhc2nF3YkxuA8LCAYrAiDUap-hY4G3AWgoArGrgn9iJHoD9vT2jDwwiF7fpEJmsasASvK9ekBs_v_PIPXOK4nqHKjRNQ/4w9/YJZwhZaeSjeG5dE5FlVa7w/h3/h001.uRkrJCJmxtJbsbopKeJ_Dx4cLq_qmiIACGjbzFT42JU"
+          },
+          {
+            "label": "Try SubQ Savant long-context model",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.IFKgnKhChLEORPQcgirN7JN6mOnHZ0t8N8Az85fbd7AG2ntbsqe3YQYtae6EnXBdMbbknXy5rozVOcgiY5R0Cw-OW8zVicfZpWvic-0LgufDGsCO1WHYJ3Jmvj4TWZBCzYt_glh6TNLGFUXRtDrMb1PbvxDc38kFwaiprtWyT4urOGTaXsK7yqJtepWgh_zXfbUiBA3urYR2vHgrlfuxiqEIJF9iCeWF0Hnpk4X079oQDtDSp7dHYvD_6XulzyOnnEET1xlBg3zw6onpeP1I8Q/4w9/YJZwhZaeSjeG5dE5FlVa7w/h6/h001.MIz7xsqejhrv3Jub9pdXesNgsgW7SiQDN7yr0wsKdKQ"
+          },
+          {
+            "label": "Learn agent harness engineering",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.AtRzLqL3EQmRcf6rV4XqutmAWttHC5kTmUybsXxJzjQYhR9lnb3n4KJHkJ2p8GPFdGOWlDtAjeEg1iMNAVevJF3zRCregdbZX0bO0B3CqkZwG6bpkglLAnTKvpwDCtyBEXDT8hLvgltIjAaaKM2mT5eWEHF6TLQh6WFybYw7mfE33NJldmmsXurWJ2Ok75zG8NVjk60MvkH0_agV8xVGTk9d4zQ-H4IcfRMep6blDqvJP0sbHqGysDTVYhHfJ-6esmxGaO_GRtlMedB7Mp9RJuMeenqA_TwK0BK31zgyZNLJLhdnXTSaD5vBmqhKe3OK-EiR0QD0z5OyEvyeYMnSQg/4w9/YJZwhZaeSjeG5dE5FlVa7w/h30/h001.T-jUlU_sY6OEegE7UvzXa17xeb_BW7vmXXX1qTtmBoI"
+          },
+          {
+            "label": "Build 10x faster agents with Addy Osmani",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.NH9KF4GoWlrG6bVA-B2EJc5HI2THLgeYmsOoM5E0hcEZXpUgScjFqL7TkXb-fTiBrYe_EhxFuE26CRqs-_B29qnwhGZZYYHId5VOxwgaRKmz2l91__iOaoOA34iaBc27gH9NiTpw1C_KPF5d0jv6DlRqy0BG_0H8zI775TQarctCVpJrfZV6NdLC0uUZmqmkmU98KYNa9j6poq0d35qYWvhgt1A8lpdSWA1OoJTQ_Mvi-y__hqygvHQ-AMtq95VIFfR3JnRaIld8lbgalNUAdlwaPB4jZQxkOu71xvAYl-DdlO05c5rLMOf5fyTSWATZ/4w9/YJZwhZaeSjeG5dE5FlVa7w/h32/h001.SFgwR_Vr9zH7c1Ob2auK0gAAKGJDAsR3g4of1uP3214"
+          },
+          {
+            "label": "FDE Roadmap for AI engineering roles",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.yBywWjiZ7oCsTrXLmaNhkq7KDD7X8jiSIs0JY9eOMIH3GHH-8h5Abz7pbZgu6dLbIjJXPF6sWTR3J6GplU4NU_qmd0uVB0kD8jLDXSkzcen1m906OKSoIlNe3uukCsDxCtV4DdaQlTFxGzFasv-AwBxBRKeGue2qQJR-sNzLBV2JnB2l_qYj4MzNNZf_TGk8gdUO8SUO3apkZl_aqockFnJ4dtYNLj1DZIN8v0Vij3bPPKUFDuER64fUUUtzzHC93nI63NTPiRGKup536pIi3KvCpnS6uNKs4pITYAtYk1GpJpUPFL7NoTrc2vTC71COb83ulblcReLlSJB1hinObg/4w9/YJZwhZaeSjeG5dE5FlVa7w/h26/h001.jXRlTxOdp6oiMigEciQ1lpYTXgUyYwYtg0DGBsgAb7I"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "Techpresso",
+      "subject": "☕️ Big tech backs NSA's quantum-proof encryption push",
+      "date": "2026-12-03T17:56:12+00:00",
+      "summary": {
+        "headlines": [
+          "Amazon and Blue Origin signed a record $5,000+ satellite launch contract worth 120 flights starting 2029, expanding the Leo broadband internet constellation.",
+          "NSA urges rapid switch to quantum-proof encryption (algorithms resistant to attacks from quantum computers, which can break current cryptography); Google, Microsoft, and Anthropic have publicly backed the push.",
+          "Nvidia CEO Jensen Huang faces public Senate hearing after closed-door House session where he admitted chips might reach China and was reinstated following November resignation amid controversy.",
+          "Flock Safety cut 28% of staff (391 jobs) as nearly 300 state and local governments canceled camera contracts over police surveillance misuse and citizen vandalism."
+        ],
+        "sections": [
+          {
+            "title": "Big Tech Backs NSA's Quantum Encryption Push",
+            "points": [
+              "1. NSA disclosed that AI labs found vulnerabilities affecting current cryptographic systems in use and urged immediate migration to National Institute of Standards and Technology-approved quantum-resistant standards.",
+              "2. Major AI companies including Anthropic, Google, and Microsoft publicly endorsed the government's call, signaling industry-wide support for the transition.",
+              "3. Cloudflare stock jumped over 10%; CEO Matthew Prince confirmed a government briefing but cautioned that urgent messaging may overstate how immediate the threat is."
+            ]
+          },
+          {
+            "title": "Nvidia's Jensen Huang Faces Senate Scrutiny",
+            "points": [
+              "1. Huang testified for 12 hours in a closed-door House session on Tuesday, frequently saying 'I don't recall' but admitted Nvidia chips might be smuggled into China despite export restrictions.",
+              "2. Senate Banking Committee will publicly question Huang today on chip smuggling allegations and his reinstatement after a mid-November resignation; the board cited input from 'senior levels' of government including President Trump.",
+              "3. The public hearing marks Huang's first full Senate appearance following earlier reports of personal controversies."
+            ]
+          },
+          {
+            "title": "Flock Safety Cuts 28% of Workforce",
+            "points": [
+              "1. License plate reader camera maker Flock laid off 391 employees (28% reduction) following a September separation program that cut roughly 270 people (18%).",
+              "2. Nearly 300 state and local governments canceled or declined to renew contracts this year after reports of police using cameras to stalk ex-partners and relatives.",
+              "3. Citizens have also vandalized systems, compounding pressure on the company amid slowing growth."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Amazon signs largest launch contract ever",
+            "url": "https://elink640.dupple.com/ss/c/u001.5-wdQ2MlRaGZ_6S42yjMx8mAIfEeugqjdbKsPF1JgDX6452o23lzgUEh3NV_ESwRa_Uf1XsCwj-C9yadus073-cGRQeHp5Bnl_D6wZl2bZoakiHdhB2VP7PGnt1rjuLgdNeOy7krdpsEG55ygFcfLjlQwYwpCt3bTm5fMPUsZXnkHJ3GdLMG5voGGzmzLBJAeV-n0-Fg-yOVZMAzRLtaRKbxISdEVkqep8ZeHz0R4pQ/4w9/TwXXLDGyRTKuelqECzbZaQ/h8/h001.dxT_Huum66VsvPQDOImWRV1wGqyJwsXd-dtZ8fgbfXM"
+          },
+          {
+            "label": "Big tech backs NSA's quantum-proof encryption push",
+            "url": "https://elink640.dupple.com/ss/c/u001.FSQlig9bEUycH_wx1N5xPJBvKQck-yZ7SbAJMF8FhBWM8CZrK3uC5un9t-bRjmajzjD69V7Dt7Q7hfX1YxYwwFun8z1sbCQd2WTj-IkBQJ8gYw7_dfWBKXJot689tI6U2BL9b16cmOaCe8bttSQpVnK9zW2RQvswQMhWrwGFPkZ7s3v3CO_-0I1KxugMPcsLhKGVRVUjZRktY1BqvvCEmw/4w9/TwXXLDGyRTKuelqECzbZaQ/h9/h001.AOx7q4pNX8U1XXZWT62z6UQSSu8PSfaZiZU8NeTu2AE"
+          },
+          {
+            "label": "Nvidia's Huang faces first public Senate hearing",
+            "url": "https://elink640.dupple.com/ss/c/u001.i8ligEAMODugkGN-qAs51ZXN26RqcoIagXca-H6wWXTvUG0FYHJgqBIrGlQyxTRUV07ryjaUAELevj1_qKWyPzv9iFm-1IVP0K7wZf_0YIxVQBTJEHki8-vJWk9_-Tf4KNCVbZPGqu9uGSiK8MUV2lgcr89d7sT9_SpBZQl4aqSUeRIFCh0NseL0G1gd1EBz/4w9/TwXXLDGyRTKuelqECzbZaQ/h10/h001.ndAXQaxXgPHtjCtl0jwVeNCsYYOjsfKOC0SVnoKh2Pw"
+          },
+          {
+            "label": "Flock lays off 28% as cities drop its cameras",
+            "url": "https://elink640.dupple.com/ss/c/u001.ATAItRJv4OHzc1muxCgos-LP_pKB9O131YwC_UwS-oc6mF6Ik3xGJzTgGJ_XqYuGz8U8ICZD66jtM5ijZBUExAe5SwBqzC6n0JfXLRHdRLKySx1ZHFg7egKkpaNyOfHgRFwoYRNRS4MPhg24tAAbb3uMKMGpYgAmnsKJj7ZISP9m3yWGTnDhACFOt8UxSIkx9XcplQIDLhKjdWwcr-qsPg/4w9/TwXXLDGyRTKuelqECzbZaQ/h11/h001.XKvX-XbcQZdEs20I2REdIz16HxTeA_QzbDbe2BwjrRM"
+          },
+          {
+            "label": "Meta cuts reach of unlabeled AI posts",
+            "url": "https://elink640.dupple.com/ss/c/u001.QT9-cN0mZn-HYCKnMP3yhRSsqn9n9t-JFlNkNu_UfV2JjoVJNTfozi2rzJx2Xl5hcZRYKB1y3RZ87Ik7MIpsq904uaI6gVdGjD6NzrMVkTtH9jBmv5iUzy7hojcw5s7ViGlEJxhjbHM-gh6967jeBKzIeUv3EaAp5NU5_twcIlkPPiHji5V1OmwjEYgGgfnZN8gXyoPrSfGKciNhsBP16iNF-RzGlMWEWLHjbenPPZg/4w9/TwXXLDGyRTKuelqECzbZaQ/h13/h001.mJVNdsi_wVECF9NBw-5CYp8P0-9d5WPibMKMOT6oflc"
+          }
+        ]
+      }
+    }
+  ]
+}
