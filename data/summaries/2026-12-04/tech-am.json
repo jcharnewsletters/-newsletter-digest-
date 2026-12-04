@@ -1,0 +1,458 @@
+{
+  "batch": "tech-am",
+  "label": "Afternoon Tech",
+  "category": "tech",
+  "date": "2026-12-04",
+  "digest": {
+    "top_stories": [
+      {
+        "title": "OpenAI's Revenue Growth Stalls, Missing Internal Targets",
+        "points": [
+          "OpenAI's annualized revenue flatlined at $50 billion through November, about 20% below its internal fourth-quarter target.",
+          "The stagnation follows weak reception of its newest GPT-6.2 model, after GPT-6 had driven sales gains in September.",
+          "OpenAI is launching customized models for specific markets like cybersecurity and expanding ChatGPT advertising, which currently generates $3 billion in annualized revenue.",
+          "The company trails Anthropic while losing significantly more money, and has committed to $750 billion in computing spending through decade-end.",
+          "A planned 2026 public listing is now complicated by the revenue stagnation and intensifying competition in the AI market."
+        ],
+        "covered_by": [
+          "TLDR (Tech)",
+          "Techpresso"
+        ],
+        "unique_angles": []
+      },
+      {
+        "title": "Meta Explores Phone-Like Device in AI Hardware 'Constellation'",
+        "points": [
+          "Meta is considering a smartphone-like device as part of a broader lineup of AI-powered hardware built around its Muse AI assistant technology.",
+          "The $299 Muse Charm pocket device launched this week with early sales exceeding expectations, prompting Meta to already explore a redesigned version.",
+          "CTO Andrew Bosworth is considering a larger handheld device with a screen, reviving previously shelved smartwatch efforts that never shipped due to lack of differentiation."
+        ],
+        "covered_by": [
+          "TLDR (Tech)",
+          "Techpresso"
+        ],
+        "unique_angles": []
+      },
+      {
+        "title": "Amazon and Blue Origin Sign Record Satellite Launch Deal",
+        "points": [
+          "Amazon and Blue Origin signed a deal exceeding $10 billion for 120 New Glenn rocket launches to deploy 5,000+ next-generation broadband satellites, starting in 2029.",
+          "The satellites will support Amazon's Leo internet service, aiming to compete with SpaceX's Starlink, which already has 11,000+ satellites in orbit versus Amazon's roughly 400.",
+          "This is the largest launch contract in Amazon's history, including 50 launches on the smaller New Glenn and 70 on a larger 9x4 variant still in development.",
+          "The deal adds a dedicated Cape Canaveral launch pad, expanded rocket manufacturing, and more recovery vessels; Amazon's program has already suffered setbacks including a rocket failure that destroyed 40 satellites."
+        ],
+        "covered_by": [
+          "TLDR (Tech)",
+          "The Rundown Tech"
+        ],
+        "unique_angles": []
+      },
+      {
+        "title": "AI Breakthrough in Cryptography Triggers Urgent Industry Response",
+        "points": [
+          "Frontier AI labs briefed the U.S. government on AI-discovered cryptographic vulnerabilities affecting currently deployed RSA and elliptic curve encryption (widely used methods for securing online data).",
+          "The NSA directed an immediate industry-wide shift to post-quantum cryptography (encryption designed to resist attacks from future quantum computers).",
+          "Cloudflare accelerated its migration deadline by two years; Amazon, Apple, Microsoft, and others signed the NSA advisory, signaling broad consensus on the threat.",
+          "Unconfirmed reports suggest Anthropic made the underlying discovery; the news triggered a 15% drop in Bitcoin price amid fears for cryptocurrency security.",
+          "No immediate attacks have been reported, but organizations are urged to use available tools to check their post-quantum readiness."
+        ],
+        "covered_by": [
+          "TLDR (Tech)",
+          "The Code"
+        ],
+        "unique_angles": []
+      }
+    ],
+    "by_newsletter": [
+      {
+        "newsletter": "TLDR (Tech)",
+        "items": [
+          {
+            "title": "Chip Architecture Innovation: Nanowires Beat Copper",
+            "points": [
+              "Researchers developed nanowire materials that become better electrical conductors as they shrink, the opposite of copper, which degrades at smaller scales.",
+              "This addresses a major industry bottleneck: as transistors shrink below current technology nodes, copper interconnects generate excessive resistance and heat, limiting further miniaturization.",
+              "The technology shows promise for durability but remains far from production deployment."
+            ]
+          },
+          {
+            "title": "Amazon's AI-Driven Document Culture Under Threat",
+            "points": [
+              "Amazon's historically strong internal writing culture, which drove thoughtful decision-making at all levels, is deteriorating as AI generates decision-making documents.",
+              "AI-generated documents show quality issues, leading to sloppy decisions, loss of colleague trust, and outsourced thinking rather than rigorous analysis.",
+              "The shift highlights a broader risk: automating knowledge work without human scrutiny can degrade institutional decision-making despite efficiency gains."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "The Code",
+        "items": [
+          {
+            "title": "VisionPsy2: Offline On-Device Vision Model",
+            "points": [
+              "VisionPsy2 is a vision model that runs locally on phones offline, beating competitors five times its size while using just 1.2 GB of memory.",
+              "It enables image-processing features without sending data to the cloud."
+            ]
+          },
+          {
+            "title": "How Developers Learn When AI Writes Code",
+            "points": [
+              "Pierre Zemb (Clever Cloud senior staff engineer) argues typing code was never the real learning mechanism — production failures like a hung network call or a double-charge bug teach more than writing from scratch.",
+              "Real education comes from on-call shifts where systems break; offloading glue code to LLMs (large language models) frees time to study system guarantees, failure modes, and testing.",
+              "Property-based testing (automatically generating hundreds of varied test inputs to catch unexpected bugs) combined with AI coding tools like Claude Code becomes the high-value skill as AI handles routine coding."
+            ]
+          },
+          {
+            "title": "Low-Cost Long-Context Models Enable Larger AI Workloads",
+            "points": [
+              "Chinese labs released memory-efficient models — MiniMax M4 and Alibaba's Qwen4-35B-A3B — that offload cache to SSDs to support 1-million-token context windows (the amount of text a model can read at once) at $0.80 per million input tokens.",
+              "MiniMax M4 runs on constrained Huawei chips; Qwen4-35B-A3B uses lighter attention layers (mathematical operations that reduce computational load) to fit on a single quantized (compressed) GPU.",
+              "The large context lets coding agents process entire large codebases in a single request, as tight global chip supplies push labs toward memory efficiency over raw model size."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "The Rundown Tech",
+        "items": [
+          {
+            "title": "Banks' Hidden Data Pipeline to Ad Platforms",
+            "points": [
+              "Eight U.S. banks and credit unions fed hashed personal data — including Social Security numbers, email addresses, phone numbers, driver's licenses, and passport numbers — to ad platforms like Reddit and X as customers typed application information.",
+              "Pennsylvania's Northwest Bank shared applicants' personal identifiers and banking details with Reddit during an eight-week ad campaign, violating Reddit's own ad policies.",
+              "Hashing (converting data into a scrambled code) doesn't prevent identification: the FTC has warned hashed data remains linkable to individuals, and SSN hashes can be reversed.",
+              "This contradicts banks' role as trusted data custodians, turning account applications into ad-tech pipelines that expose people to internet-wide tracking."
+            ]
+          },
+          {
+            "title": "Meta's Third Attempt at Event Discovery",
+            "points": [
+              "Meta's new IRL app targets Gen Z users who never adopted Facebook, helping them discover local events like concerts, markets, and trivia nights with filters for date, category, price, and built-in maps.",
+              "Meta's previous standalone event apps (Events in 2016, Facebook Local by 2021) drew minimal adoption, with Events reaching only about 100K downloads despite 100M+ daily Facebook events users.",
+              "The Apple App Store lists IRL with an April 27, 2027 release date and already allows pre-orders.",
+              "Rivals include single-purpose event planners like Partiful and Eventbrite; Meta is also launching Forum for groups and Seller for Marketplace as part of a broader standalone-app strategy."
+            ]
+          },
+          {
+            "title": "De-Extinction Progress and Controversy",
+            "points": [
+              "Colossal Biosciences cloned two more male dire wolves — Baer (born Sept. 18) and Ghost (born Oct. 30) — from edited gray wolf cells using prehistoric DNA as a blueprint, bringing its pack to five.",
+              "Scientists modified modern gray wolf cells with dire wolf DNA sequences, cloned them, and implanted embryos into dog surrogates, demonstrating reproducible success across two donor lines.",
+              "Colossal calls the animals dire wolves, but outside researchers argue they are genetically modified gray wolves with added prehistoric traits.",
+              "Critics say the $10M+ invested could better serve endangered species conservation; Colossal counters that developing fertile females for natural reproduction shows practical conservation value."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "Techpresso",
+        "items": [
+          {
+            "title": "Senate Challenges Nvidia on Chip Diversion to China",
+            "points": [
+              "CEO Jensen Huang testified before the Senate Banking Committee on how chips restricted from export to China ended up there anyway.",
+              "Megaspeed, a Singapore cloud provider, purchased $4.6 billion in Nvidia chips before being added to a 'no sell' list; an employee named Alice Huang was linked to banned Blackwell chips found in 28 servers.",
+              "The New York Times reported the banned chips appeared tied to Alice Huang's family connections; Nvidia has since made its Fleet Intelligence monitoring tool mandatory for non-U.S. cloud customers.",
+              "Huang denied knowing of intentional customer diversion despite evidence suggesting systematic loopholes."
+            ]
+          },
+          {
+            "title": "Chrome to Block Sites Using Outdated Encryption",
+            "points": [
+              "Chrome will block access to websites using outdated ECDSA P-256 encryption (a method for securing web connections) after March 15, 2027.",
+              "Site owners will be forced to upgrade to the stronger P-384 encryption standard."
+            ]
+          },
+          {
+            "title": "DoorDash Security Breach Exposes Customer Data",
+            "points": [
+              "Attackers used automated AI tools to gain system access in November and remained undetected for over a month before DoorDash discovered the breach.",
+              "Exposed data included customer names, emails, phone numbers, delivery addresses, delivery counts, and referral bonus figures for Dashers.",
+              "Bank accounts, payment cards, government IDs, and passwords were not compromised.",
+              "The breach affected users in the US, Australia, Canada, and New Zealand; DoorDash notified law enforcement without disclosing a victim count."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    {
+      "newsletter": "TLDR (Tech)",
+      "subject": "Meta considers phone 📱, OpenAI revenue flatlines 📉, systems research👨‍💻",
+      "date": "2026-12-04T11:46:12+00:00",
+      "summary": {
+        "headlines": [
+          "Meta is exploring a smartphone-like device as part of a broader 'constellation' of AI-powered hardware products built around its Muse technology, moving beyond single flagship devices.",
+          "OpenAI's fourth-quarter revenue is tracking 20% below internal targets at $50 billion annualized run rate, as the company struggles with sales momentum and prepares new market-specific models and ChatGPT advertising expansion.",
+          "Amazon and Blue Origin signed a deal exceeding $10 billion for 120 New Glenn rocket launches carrying 5,000+ next-generation broadband satellites starting in 2029 for Amazon's Leo internet service.",
+          "Researchers created nanoscale wires using materials with lower electrical resistance as they narrow—potentially solving a critical bottleneck as copper interconnects degrade at smaller transistor sizes.",
+          "NSA warning about unnamed AI cryptography breakthroughs triggered Bitcoin to drop 15%, with unconfirmed reports suggesting Anthropic discovered encryption flaws affecting major cryptocurrencies."
+        ],
+        "sections": [
+          {
+            "title": "OpenAI Revenue Shortfall Amid Competitive Pressure",
+            "points": [
+              "OpenAI ended November at $50 billion annualized revenue, nearly 20% below its internal fourth-quarter outlook, signaling slower-than-expected sales growth.",
+              "The company is launching customized models for specific markets like cybersecurity and rolling out ChatGPT advertising more widely—which currently generates $3 billion in annualized revenue.",
+              "This revenue miss reflects intensifying competition in the AI market as multiple providers compete for enterprise and consumer customers."
+            ]
+          },
+          {
+            "title": "Amazon's Record Satellite Launch Deal",
+            "points": [
+              "Amazon and Blue Origin agreed to 120 launches on the New Glenn rocket to deploy 5,000+ next-generation broadband satellites, with deal value estimated above $10 billion.",
+              "Launches begin in 2029 and will support Leo, Amazon's direct-to-device internet and mobility service providing global broadband coverage.",
+              "This represents the largest launch contract in Amazon's history and signals major infrastructure investment in satellite internet as a core business."
+            ]
+          },
+          {
+            "title": "Chip Architecture Innovation: Beyond Copper",
+            "points": [
+              "Researchers developed nanowire materials that become better electrical conductors as they shrink—the opposite of copper, which degrades at smaller scales.",
+              "This breakthrough addresses a major industry bottleneck: as transistors shrink below current technology nodes, copper interconnects generate excessive resistance and heat, limiting further miniaturization.",
+              "The technology shows promise in durability but remains far from production deployment, representing early-stage materials science research."
+            ]
+          },
+          {
+            "title": "Amazon's AI-Driven Document Culture Under Threat",
+            "points": [
+              "Amazon's historically strong writing culture—which created a 'thinking culture' driving thoughtful decisions at all organizational levels—is deteriorating as AI generates decision-making documents.",
+              "AI-generated documents are showing quality issues, leading to sloppy decision-making, loss of colleague trust, and outsourced thinking rather than rigorous internal analysis.",
+              "The shift highlights a broader organizational risk: when AI automates knowledge work without human scrutiny, institutional decision-making quality can suffer despite efficiency gains."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Meta Considers Phone-Like Device in Hardware 'Constellation'",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse"
+          },
+          {
+            "label": "OpenAI Trails Internal Targets in Year-End Revenue Push",
+            "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
+          },
+          {
+            "label": "Amazon's $10 Billion Satellite Launch Deal with Blue Origin",
+            "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/"
+          },
+          {
+            "label": "New Materials Beat Copper for Chip Wiring",
+            "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/"
+          },
+          {
+            "label": "In-Browser LLM Router Without API Key Exposure",
+            "url": "https://aifoc.us/in-browser-ai-router/"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "The Code",
+      "subject": "📱 This AI runs offline on your phone",
+      "date": "2026-12-04T14:05:58+00:00",
+      "summary": {
+        "headlines": [
+          "VisionPsy2 vision model runs locally on phones offline and beats competitors 5x its size using just 1.2 GB of memory, enabling image features without cloud data transfer",
+          "NSA and major tech companies (Amazon, Apple, Microsoft, Cloudflare) urgently shift to post-quantum cryptography (encryption resistant to quantum computing attacks) after AI discoveries threaten current RSA and elliptic curve encryption standards",
+          "Chinese AI labs release memory-efficient models—MiniMax M4 and Alibaba's Qwen4-35B-A3B—that offload cache to SSDs to support 1M-token context windows (the full text a model can read at once) at $0.80 per million input tokens, enabling larger code bases in agents"
+        ],
+        "sections": [
+          {
+            "title": "Encryption Crisis Forces Immediate Industry Action",
+            "points": [
+              "Frontier AI labs briefed U.S. government on cryptographic vulnerabilities affecting currently-deployed encryption, with NSA directing migration to post-quantum standards immediately",
+              "Cloudflake accelerated its deadline by two years; Amazon, Apple, Microsoft, and five others signed NSA advisory, indicating widespread industry consensus on the threat",
+              "While no immediate attacks reported, RSA and elliptic curve keys need exit strategies; check post-quantum readiness with available test tools"
+            ]
+          },
+          {
+            "title": "How Developers Learn When AI Writes Code",
+            "points": [
+              "Pierre Zemb (Clever Cloud senior staff engineer) argues typing code was never the learning mechanism—production failures are: a hung network call or double-charge bug teaches more than writing from scratch",
+              "Real education comes from on-call shifts where systems break; glue code offloaded to LLMs frees time to study system guarantees, failure modes, and testing",
+              "Property-based testing (randomly generating hundreds of test inputs to catch unexpected bugs) with Claude Code becomes the high-value skill as AI handles routine coding"
+            ]
+          },
+          {
+            "title": "Low-Cost Long-Context Models Enable Larger AI Workloads",
+            "points": [
+              "MiniMax M4 uses SSD cache offloading to run on constrained Huawei chips at $0.80/million input tokens; Alibaba's Qwen4-35B-A3B uses lighter attention layers (mathematical operations reducing computational load) to fit single quantized GPU (compressed model on specialized hardware)",
+              "Both support 1M-token context, letting coding agents process entire large codebases in a single request",
+              "Tight global chip supplies drive labs toward memory-efficient architectures rather than scaling model size"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "VisionPsy2 open-weight vision model",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.VUuH6R6zI0G5BkbXvz91_GuVpnDV1_z0c1z-_jE5Ge2cRc3tuYWOdA-fkC0D9e1MRW-eKK2PxNdGAX1tfzepnMPSSao-jve5hHL15UiEW3myXuTXf0CwuA4u-0k_dyQ5pf7-CBvQTXlJqPlLGsLR700QScjUuSHT1XRA3FU3D7YzUNNZn4dz8l3PMeCwmAxSwRT059IpH3rx-84XY8X3TmJ6U5y_-1NHxbDe0KQPVgZipdM9pAT7CLXRVGutIn7xRBmiNOUyXAvTnCMkWEY0p2wkFSnlYf2FOSXKZRP6fTQ/4wa/8Weka5QyTK6n1QbxwoCynA/h3/h001.yR_cXuz-a1EuOGVMu9rEsyFfypFGyaCFzZ9BCxoFjco"
+          },
+          {
+            "label": "Post-quantum readiness checker",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.QiVMRb-9Qg5zq-ajQkrjihNfzEt8G3O1FLkpTOyNCKDWbVjEQBSEu-V9QhmXfnwo_I5ZtVnoWmpmNlMqSo7fHS1TgHX4B7Ge3b58Fy7p2LI8v5uFncbj4xBv0-PVWQEbbtYtiBMN4jsQkVzd7S0Ff7xvH-Z3tvzxItPKhvqAzP2KxOoqisS44LoyHpsSxe-XkGA7EAwdVDrbWH6XAOdFNqiC4-UfWRRALOXypaw7_sICChnXGOBl0cX9K6LRn7JtCDHOxLqDhPE3AFWa9Kx61zEl2gajQeMibSpZUSsTLNw/4wa/8Weka5QyTK6n1QbxwoCynA/h8/h001.Hwn4hRLxNDh2kVCR71t8O-ExP5cmQK3rN_59dbYhmNnzFrto"
+          },
+          {
+            "label": "Pierre Zemb essay on learning with AI-written code",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.y8XueU-stBfRyqUeoBxfLmOwNlJh5_zy4vzK3oweYAskmWPFsrk7dfHVfDNNLThWgY5sY8j2Z8e8HMLpaJ4_bpDuEnbLNKb_BC3Tyatg_PpqhWgO3yV0vNG_JAkUFCN8TGmBD2PJf3vz8zfEolzjRJse55oevDNSYXXQwCrE7gsEAaIuB-7GrJuN4pSJ0M8MFm0KSbj5MKTaTAZjOJvYxUSzYDqdiX6pEbel1vbNxQKhiXEeZT4On4pFih_XWxcgSevCxPMX-bL_qjy2M5m_3Qn6rg_8kG5BkReKBUAZt9r5FM-6msQoT_YZ9--SqG8e/4wa/8Weka5QyTK6n1QbxwoCynA/h18/h001.skwqwSoKzUlzg-0OmZzrTZIEVCAVhswQ5pG14uvZuAo"
+          },
+          {
+            "label": "How to review 9,000-line agent PRs and stay an engineer",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.9gcMOkjOtNYGV3uudiXU2OTU5Vtf-k1adEqgA2ALYEVpHAwaWKVjOJ6FpQvBl6Mvsz54AcS36mxBzkebKTKDUCH6rRgNUFQdlt6SC8dubS_Eto5iCPleaBghDG0runSI9z21_YKsk8f1VBVlYRBlWfzaIMnmazQvi0SQLqhIx6_BQKQmMEQuIum4Po6Ddassm0D9bnXa3p2Axl3IO9pkyTMLUaxn-_mHHbDZfF1xUVXZjr3xgQhn8wx_Kry-nd25gPizBCaBXe7C69nDlE2tx6C0mHUb51UG-xV8PtmfVrSMZRZnB_JVLU5IEgr55BCF1TOdBrd9Kesc3vemLs_iXCZRwlbSNDp-KE6sR0iXM-IeO46yT-a2o_M6bZibtSjy/4wa/8Weka5QyTK6n1QbxwoCynA/h35/h001.q09ITFbKyCXC0SHawKiXHyFFVg8NgsKoWMCvoi9Z78A"
+          },
+          {
+            "label": "agento11y: Open-source CLI to log and track coding agent actions",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.yBywWjiZ7oCsTrXLmaNhkt8r0JI-NT7dxQ23kg6YV3HYLNkHKRcCki_YZ9kZ_GxALUJdoFffAPOUjCUKqC4oUdxMGKS8kqtEQLISryNgz0ARRgBMKn6k4UGQGao4mG6YHxdOBPpji__-OyMli0JleFYLD8_zZz1hrh8KytTT3fpaNcs15TiV0bw-Ny0rGfZy4amgK0euCHeM30TZ8VQryF4nYcbSeDDASZr0oM2rbc9wEcj8MrJ2VWfib3pNpCBQ4XvB1UQGARZjN8ZWmTXsTm2g0ok59DQU0_ahMKd5gzHcMa74sof5BQFCBJrD6_54ES2_KRSfQi3dpePpVvq8efJjh1xPEeciBwixjfUrJqt-9gPWH2obXXCVsbc_C54HKTjFbInHGEFvwdf12AokRA/4wa/8Weka5QyTK6n1QbxwoCynA/h34/h001.-vU1oKnuSm4gVf1Uz0sOja7zWPgMhz-ylmKA-akqZjQ"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "The Rundown Tech",
+      "subject": "🏦 Banks have a dirty little data-sharing secret",
+      "date": "2026-12-04T15:31:14+00:00",
+      "summary": {
+        "headlines": [
+          "Eight U.S. banks secretly shared account applicants' hashed Social Security numbers, email addresses, and other personal data with ad platforms like Reddit and X during signup, violating their own privacy standards and Reddit's ad policies.",
+          "Meta is launching IRL, a new app designed to help Gen Z discover and attend local events like concerts and markets, after its previous standalone events apps failed to gain traction.",
+          "Amazon signed a $10 billion-plus deal with Blue Origin for 120 rocket launches starting in 2029 to deploy 5,000+ satellites for its Leo internet network to compete with Starlink.",
+          "Colossal Biosciences introduced two more cloned dire wolves (Baer and Ghost) created from edited gray wolf cells using prehistoric DNA, expanding its pack to five as de-extinction efforts face criticism."
+        ],
+        "sections": [
+          {
+            "title": "Banks' Hidden Data Pipeline to Ad Platforms",
+            "points": [
+              "Eight U.S. banks and credit unions fed hashed personal data—including Social Security numbers, email addresses, phone numbers, driver's licenses, and passport numbers—to ad platforms as customers typed application information.",
+              "Pennsylvania's Northwest Bank shared applicants' personal identifiers and banking details with Reddit during an eight-week customer acquisition campaign.",
+              "Hashing (converting data into an encrypted code) doesn't prevent identification: the FTC has warned hashed data remains linkable to individuals, and SSN hashes can be reversed, making re-identification feasible.",
+              "This contradicts banks' role as trusted custodians of personal data, turning account applications into ad-tech pipelines that expose people to tracking across the internet."
+            ]
+          },
+          {
+            "title": "Amazon's Massive Satellite Internet Push Against Starlink",
+            "points": [
+              "$10 billion-plus contract covers 120 Blue Origin rocket launches beginning 2029, with 50 launches on the smaller New Glenn and 70 on the larger 9×4 variant still in development.",
+              "Deal includes a dedicated Cape Canaveral launch pad, expanded rocket manufacturing, and additional recovery vessels to support the deployment of 5,000+ Amazon Leo satellites.",
+              "Amazon currently has just over 400 satellites in orbit; Starlink has 11,000+, meaning the gap requires sustained, successful launches at scale to close.",
+              "Amazon's program has suffered setbacks including a recent rocket failure that destroyed 40 satellites, making execution on this deal critical to its satellite broadband ambitions."
+            ]
+          },
+          {
+            "title": "Meta's Third Attempt at Event Discovery",
+            "points": [
+              "IRL app targets Gen Z users who never adopted Facebook, focusing on small local events—live music, markets, festivals, trivia—with filters for date, category, price, and built-in maps.",
+              "Meta's previous standalone event apps (Events in 2016, Facebook Local by 2021) drew minimal adoption, with Events reaching only ~100K downloads despite 100M+ daily Facebook events users.",
+              "Apple App Store shows IRL with an April 27, 2027 release date and already allows pre-orders, signaling Meta's commitment despite past failures.",
+              "Rivals include single-purpose event planners like Partiful and Eventbrite; Meta is betting that standalone apps (also launching Forum for groups and Seller for Marketplace) will succeed where integrated features haven't."
+            ]
+          },
+          {
+            "title": "De-Extinction Progress and Controversy",
+            "points": [
+              "Colossal Biosciences cloned two male dire wolves—Baer (born Sept. 18) and Ghost (born Oct. 30)—from edited gray wolf cells using prehistoric DNA as a blueprint, joining three previously revealed wolves.",
+              "Scientists modified modern gray wolf cells with dire wolf DNA sequences, cloned the edited cells, and implanted embryos into dog surrogates, demonstrating reproducible gene-editing success across two donor lines.",
+              "Colossal calls the animals dire wolves, but outside researchers argue they are genetically modified gray wolves with added prehistoric traits—a semantic distinction reflecting disagreement on what constitutes de-extinction.",
+              "Critics say the $10M+ invested in de-extinction could better serve conservation of endangered species; Colossal counters that developing fertile females for natural reproduction shows practical conservation tools."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "TechCrunch report on bank data sharing",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.iYaEL_hul6BTHS1Xop-c5n2rRYxzXnqBInasO0kQBmnVf2E6R_8u6BBcXoidpLlyFKL-zYbIUvJVLZ5Ae96PcO7ane_w5SeibZ36kTAaytrVOyF5u7YfgMIeonyWfyhUamtIVGFY4ouQEDDvGCz5F-WMm-NtRfDYOLuI5CwksFU_fa5iJr-uZjOZW7co4FIdakeQTBn4tdTeKHPcoiHzL_Ig-Jm5ZL8bJo2LtqEQ1fNy-px6u5aD3y_qUvmVieVShnzV984pNqu0iKe2dgiSWXdMQgwEnaZEdIG6vkRdI3bAH9MX_rREJ9OrqsJMMBiTS8plrDIcVO1HGNUiYvL2PQqD5H4pYVuUUTEIgFEknkXTkRuEs2BtxW-1sJhlewOY/4wa/DI21riycRl2vQoUQNlzI3A/h7/h001.Io_mjVV3HJ9bZuR5wIn6jd0Keac3aLex603zf_eNCtk"
+          },
+          {
+            "label": "Meta IRL app details",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.L60pePfQHq_u-_vOkKwFH5KohRhzrqcAWJCzSz1pbOWW0DYUfkXGJ0_8rp-oJJkhZawYJ2o1ritq03YOXEXb7a3Km5KgBnXrkEogQwkAxPgeZU8DKoUfbKCImElJ9FJPMI4py4e2G3siixA1vh9oj_O9DDpQQ8ScyHQWeaYH_REBQoUBnTTI9P4eYZ_M1EyCnZwJDFSFazkq7PSchSEJI4LrcWuWXZHhnfRqqzAvhPgjusoz7haBUtDi_s2EJnDPpv_bpK8Y4kU5_kPZ8m73fcQw7WebV7PNaNHwXakMoDt3mpykd-PdqqwqIZzrbwU5SAWtkj-f4n5Vj0NM1TpyHCmVFNEwWziImuv3EvvJmw0/4wa/DI21riycRl2vQoUQNlzI3A/h13/h001.lSLxP2M34Efqj-VfFi2Lfum1QleWxHCFCbQ7xU4MhDU"
+          },
+          {
+            "label": "Amazon Blue Origin satellite deal",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.DL04T5Gzv1AMR80B-C5NanvdoK5L8iC_k8Nd6tETkJPeEmTwcjqrf79MSk3eYohMKMJLmQXlaKZ0rGy8yEQKZ8GDypze2VpX6tC2NzzAftVoa1wPhuLPsky3hNBjQfON-quzmI5Tb2_1xGp_hY1GPz77qAuG61t8kKEmgiNXKNzvhdrEznXhZpT3nMYi8wLBsv94OG9xkFYO3QCZLg4x8rMDZKMefZrWPdF63xSi7nHChyCOgbVQ2MVHxlHWClPSx01YpCDKOvvpWZLzHoDLKcMVot47uPKTV6K3B-25g_UuF9xwKNsQNd8BGsDXsOlBIpK9O7mHngVMTbs88HVQIM7YMyMuAq0kJ1s-udvgSEo/4wa/DI21riycRl2vQoUQNlzI3A/h17/h001.L-yYurdMQbuSGjXt_MhDmLBpIuobdx24sEmPNISgdQE"
+          },
+          {
+            "label": "Colossal dire wolf cloning update",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.iYaEL_hul6BTHS1Xop-c5n2rRYxzXnqBInasO0kQBmlyeRj0T-zMRx9cgM6gvfutQCBOM6fQBUOiAuPjqaKNO7WJv2kWONoJL-YDWEOZREsCRjrFYK5KFRjQAiBAdYlbUHlJczu4rf7spvRcOnIfXPToJRY2DyMToKKI94Dpekm_JjBcdKNQfUgJW1IzMl1EzXvHWDMc-EpSg4h3PSnZeXblEoD-PvNvRH9YV0Gy7KXyTgLkA3VQ3rXclk4SfSeB9lqHyBNrUiAmwBFgoqNUdtEweksuiB0osRcTXRn3EHkg1SZetr_misGBFcw-mvQ8uAwBhPQ0Lnn3zrjZBH0NRI45ow6gemhPrKpZf0JZg_2dWkj8P2U1rVe3gnJOV4Egj9nLMgJSPJ1k0OxlS7YRWQ/4wa/DI21riycRl2vQoUQNlzI3A/h23/h001.MfN0DvEAVAbDps6UXq_WCG4PI74B6PUiX7ToVSxgkoM"
+          },
+          {
+            "label": "FTC warning on hashed data privacy",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.DL04T5Gzv1AMR80B-C5NavOQF_efpWBvdLzQeFOpM28UURkcAGk51-Kic1QY8PfdFUOFq5kHlBBSoB3Uk3OIV-MFYz7QU7wIMqqQG51jaOUU5-od5dvDh6CB7bcABE4UnvC-3MCYHsxzAYE2lPWGUyR9spTXsT-f3B7OWmjm8BbAGpUZr6FusHYhL5HFwjO3NGXaWtSpC2S9hAgxohO1HuVar4dX4TS-_QWsOqdUX-9vd4F3QMDyDalYZKV-zMU4lZfTcNEjmtkZ5esmxIWXyRcQRJsSS26ACRD8TwnwfwAQ_bFgbM9tQtYCZmBRIqQVFbI47gmc4Ix9ayz65LlnVpHOMq8ZV0Qkq20hiqHt9TWnbkE3VyCiygsoPfJSEMah/4wa/DI21riycRl2vQoUQNlzI3A/h9/h001.oI0Aqubo6IP6wYVhn09bniY-QOHgpDzJZzxnp1E-FGg"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "Techpresso",
+      "subject": "☕️ Senators grill Huang over Nvidia chips in China",
+      "date": "2026-12-04T17:43:52+00:00",
+      "summary": {
+        "headlines": [
+          "OpenAI's November revenue stalled at $50 billion annualized, missing internal targets by 20% due to weak reception of GPT-6.2 model, complicating public listing plans.",
+          "Meta is exploring a smartphone rival to iPhone as part of its AI agent 'Muse' strategy, following strong early sales of its $299 Muse Charm pocket device.",
+          "Chrome will block access to websites using outdated ECDSA P-256 encryption after March 15, 2027, forcing site owners to upgrade to stronger P-384 standards.",
+          "Nvidia CEO Jensen Huang faced Senate scrutiny over how restricted chips ended up in China despite export bans, with allegations involving a Singapore cloud firm and suspected Chinese spy.",
+          "DoorDash breach exposed customer names, emails, and addresses after attackers used AI tools to access systems for over a month undetected."
+        ],
+        "sections": [
+          {
+            "title": "OpenAI Revenue Miss and Strategic Challenges",
+            "points": [
+              "November annualized revenue: $50 billion, unchanged from two months prior and 20% below internal fourth-quarter target.",
+              "GPT-6.2 model underperformed after GPT-6 drove sales gains in September, indicating weakening user demand for newest releases.",
+              "Company trailing Anthropic while losing significantly more money and committed to $750 billion in computing spending through decade-end.",
+              "Public listing planned for 2026 now complicated by revenue stagnation and competitive pressure."
+            ]
+          },
+          {
+            "title": "Meta's Hardware Pivot Around AI Assistant Muse",
+            "points": [
+              "Muse Charm pocket device priced at $299 launched this week with early sales exceeding expectations; company already exploring redesigned version.",
+              "Chief Technology Officer Andrew Bosworth considering larger handheld device with screen as part of Muse 'constellation' of hardware built around AI agent.",
+              "Project revives previously shelved smartwatch efforts that never shipped due to lack of differentiation versus existing market products."
+            ]
+          },
+          {
+            "title": "Senate Challenges Nvidia on Chip Diversion to China",
+            "points": [
+              "CEO Jensen Huang testified before Senate Banking Committee on how restricted chips bypassed export controls and reached China.",
+              "Megaspeed, a Singapore cloud provider, purchased $4.6 billion in Nvidia chips before being added to 'no sell' list; employee Alice Huang linked to banned Blackwell chips in 28 servers.",
+              "New York Times reported banned Blackwell chips appeared tied to Alice Huang's family connections; Nvidia made Fleet Intelligence monitoring mandatory for non-U.S. cloud customers.",
+              "Huang denied knowing of intentional customer diversion despite evidence suggesting systematic loopholes."
+            ]
+          },
+          {
+            "title": "DoorDash Security Breach Details",
+            "points": [
+              "Attackers used automated AI tools to gain system access in November; company discovered breach after intruders had month-plus presence.",
+              "Exposed data: customer names, emails, phone numbers, delivery addresses, delivery counts, and referral bonus figures for Dashers.",
+              "Protected data not compromised: bank accounts, payment cards, government IDs, passwords remained secure.",
+              "Breach affected users in US, Australia, Canada, and New Zealand; company notified law enforcement without disclosing victim count."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "OpenAI revenue stalls",
+            "url": "https://elink640.dupple.com/ss/c/u001.QT9-cN0mZn-HYCKnMP3yhcgVBJAjHghBdrIcrZ5lOdHRak01LAjVltUXPRYcWp162zPZlVcsY_VOyP84fmnbmjjx4-MGk4ySGXR5HEHIkhd9Ng8TGkxAyVQ5w5LLn-hHDuNP7ymCq81tr0mGA0su6dpLCjEjFP5oF752KtSLJjagKGJYIYf2AOg4YQT8xHtJVYzxMZ3AThlRmpuTIAdmFX8YKY9vPvdDjxRr3eCwpc8/4wa/9wGzPN_nRl2fNM98eCXaJg/h8/h001.yMCbMHEeOAf9CR8vM3OFP9glr0_q32DjgWuDiAhDE8w"
+          },
+          {
+            "label": "Meta may build an iPhone rival",
+            "url": "https://elink640.dupple.com/ss/c/u001.FSQlig9bEUycH_wx1N5xPOyz-VB5U9GHGwYRvzZsvxalzqra38O1DqEtdPdqirgWs2LzRQGUzoA_qbJbpqJ3TiieK7t7W2Zl7EMYXDybqgrzp_sl4DQsWkoVVuXruYGBz-L-pc6CBH8AiTB9_SczV5I1xoIxgt1b1LWaoXSe_vYD6KXXCTIbdNCZk925VoshqCH2FgWpakP7niA3Dr5PrkVY6wSV-AaXIH5I4LVPlLa6l1w9XDAvDfm5QBLl8znR/4wa/9wGzPN_nRl2fNM98eCXaJg/h9/h001.MAyx_mwneIrUIaxwKrEgZiy2uQTHIkan_5X2Jh4jNSA"
+          },
+          {
+            "label": "Senators grill Huang over Nvidia chips in China",
+            "url": "https://elink640.dupple.com/ss/c/u001.i8ligEAMODugkGN-qAs51SbZzRJ8tGH9gL0xIzVsPuDPMuVN4_IOD6v-wArtB3xKiQzVSqNSwm-S7Qw0-83XokGJ3h810aSMI88j3CWhTd9hipdSmxXRrWW1vnrsIhQO4bh8krlDMw48z0XUM1gFZgGJWEgJ3o54xoyioInRa5E6uuirrZMGvM72TD3q_JkwT93fP5bEGSsu781A_NBm868A18I26xIKsYQ_X_hSiek/4wa/9wGzPN_nRl2fNM98eCXaJg/h11/h001.9t8z_ADgBILeeARFB51rAW52fTTCsjQemwjppFIKRyY"
+          },
+          {
+            "label": "Chrome will warn of outdated site encryption",
+            "url": "https://elink640.dupple.com/ss/c/u001.QT9-cN0mZn-HYCKnMP3yhQ0WY-7JYj8rH9JQHbTqzuqmYSpg9kmFO0rQ0guhuprjhreU1cE4hFcyMCiva1wk6tY_36Z7_sNTqjNRRrnMjpf3CoczuDaaZGFoEJ_98U2f7bLweo3yluZiKcbMUrWxBQdwdtyRoWX8S9XV9C6C98I/4wa/9wGzPN_nRl2fNM98eCXaJg/h10/h001.TzMmE5nmuqBI6Vn0lEfYAVMgyQzOzz2mWSkHjV0BIxs"
+          },
+          {
+            "label": "DoorDash breach exposes customer details",
+            "url": "https://elink640.dupple.com/ss/c/u001.QT9-cN0mZn-HYCKnMP3yhfmj0HbC7Qe7RvY48ytizTRUwToRZKL1oLmo12BAZZbZ7rCT2Zw_t881JaJsgpLJVGVnHFIanZ20abnkHFY2cM-JLncNAAx_PvSFndS1hYRPN8kAD09Y5flmyunQJiVfXwPaYsd_m2E3KBtqdBYH_jazcFiZ_q5e0WBX901R3e8ZM2zUY735eSi7txm4Z7mASg/4wa/9wGzPN_nRl2fNM98eCXaJg/h13/h001.XSb2fvMyE84BD0fyS6ra1plDHcL-Dr8VBWYCsjGxFwA"
+          }
+        ]
+      }
+    }
+  ]
+}
