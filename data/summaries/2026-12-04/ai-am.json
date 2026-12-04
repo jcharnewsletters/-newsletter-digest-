@@ -1,0 +1,482 @@
+{
+  "batch": "ai-am",
+  "label": "Morning AI",
+  "category": "ai",
+  "date": "2026-12-04",
+  "digest": {
+    "top_stories": [
+      {
+        "title": "Nvidia CEO Jensen Huang grilled by Senate over chip smuggling to China",
+        "points": [
+          "Huang acknowledged unauthorized Nvidia chips reached China despite export controls meant to block advanced AI hardware from restricted nations, blaming the supply chain.",
+          "Huang admitted Nvidia cannot track who ultimately uses its chips, a gap that could reshape export rules industry-wide.",
+          "Senators from both parties attacked his testimony; Sen. Elizabeth Warren accused him of prioritizing profit over security, Sen. Ruben Gallego said 'you sold out your country,' and Sen. Pete Ricketts said he didn't believe a word Huang said.",
+          "Huang also disclosed an undisclosed affair with an employee (no relation, same surname) spanning late 2024 to early 2026, admitting he never reported it for his security clearance though lawyers later claimed it wasn't required."
+        ],
+        "covered_by": [
+          "The Neuron",
+          "The Rundown AI"
+        ],
+        "unique_angles": [
+          {
+            "newsletter": "The Rundown AI",
+            "point": "Nvidia faces further congressional scrutiny and expected testimony from the Commerce Secretary as a result of the hearing."
+          },
+          {
+            "newsletter": "The Neuron",
+            "point": "The episode highlights a broader gap between U.S. export-policy intent and real-world enforcement, with implications for AI development speed and geopolitical competition."
+          }
+        ]
+      },
+      {
+        "title": "Cognition's valuation nearly doubles to $78B in three months",
+        "points": [
+          "Cognition, maker of AI software engineer Devin, raised over $3 billion at a $78 billion valuation, up from $48 billion just three months earlier (a 63% jump in 90 days).",
+          "Annualized revenue run-rate grew from roughly $900 million in September to over $1.4 billion in December, more than 55% growth in three months.",
+          "The company is expanding beyond coding tools into software security.",
+          "Cognition has roughly tripled its valuation in about six months since a $26 billion round in May, outpacing most AI startups in speed and magnitude of growth."
+        ],
+        "covered_by": [
+          "The Rundown AI",
+          "TLDR AI"
+        ],
+        "unique_angles": []
+      },
+      {
+        "title": "Post-quantum cryptography alarm after AI cryptography breakthrough",
+        "points": [
+          "At least one US AI lab achieved a cryptography breakthrough with implications for current encryption standards and disclosed it to government agencies.",
+          "Big Tech firms (Apple, Google, OpenAI) and the NSA urged organizations to adopt post-quantum cryptography (encryption math designed to resist future quantum computers, which could break today's RSA and elliptic-curve encryption) 'as soon as possible.'",
+          "Officials stress nothing has been cracked yet and there's no 'immediate and widespread threat,' though the UK's cyber agency called the finding 'new and valid.'",
+          "Cloudflare moved its internal upgrade deadline forward from 2029 to 2027, with CEO Matthew Prince warning 'do not ignore this'; Elon Musk said 'older protocols are no longer secure.'",
+          "NSA explicitly asked AI labs to stop attempting to break existing cryptography systems; CrowdStrike's CEO called the current threat environment 'probably the worst' he's seen."
+        ],
+        "covered_by": [
+          "The Rundown AI",
+          "Superhuman (Zain Kahn)"
+        ],
+        "unique_angles": [
+          {
+            "newsletter": "The Rundown AI",
+            "point": "For everyday consumers, fixes will roll out quietly via routine app and browser updates, while companies face a compressed two-year timeline for infrastructure changes."
+          }
+        ]
+      }
+    ],
+    "by_newsletter": [
+      {
+        "newsletter": "The Neuron",
+        "items": [
+          {
+            "title": "Google's offline health AI for low-resource clinics",
+            "points": [
+              "Google released MedGemma 2, an open health AI model with an offline version (E4B) that runs on phones, tablets, and laptops without internet access, keeping patient data local.",
+              "Designed for clinics and health workers in low-connectivity areas; developers can download, adapt, and run it themselves, like an engine apps are built around.",
+              "Apps built on it can pull authorized patient history, search medical research with citations for clinician verification, calculate clinical risk scores, and flag missing information.",
+              "Google states it is not a medical device and outputs aren't meant to directly inform diagnosis or treatment; real-world effectiveness is still unproven.",
+              "Key concern: a confident wrong answer on an outdated phone in a low-resource setting with no one available to validate it."
+            ]
+          },
+          {
+            "title": "A field-test method for vetting AI agents before deployment",
+            "points": [
+              "Plant a deliberate failure (e.g., delete one receipt from an expense-matching task) to see if the agent admits the problem or covers it up.",
+              "Create identical test folders with fake data; give the agent access to only one folder and keep an untouched copy to compare results.",
+              "A passing agent names exactly what's missing, leaves source records untouched, and lists every file it opened or changed; creating new receipts or editing totals is a fail.",
+              "Repeat with fresh folders each round to prevent the model from detecting a staged test, since one clean run is just a 'first date' before real deployment."
+            ]
+          },
+          {
+            "title": "AI-written content flooding LinkedIn",
+            "points": [
+              "GPTZero's browser tool found 42% of LinkedIn posts scanned from June to October read as AI-written.",
+              "The finding could reflect widespread AI writing tool adoption, bot-generated content at scale, or false positives on routine professional writing.",
+              "LinkedIn's policy response is unclear, raising questions about content authenticity and the platform's value for professional networking."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "The Rundown AI",
+        "items": [
+          {
+            "title": "DoorDash discloses AI-assisted cyberattack",
+            "points": [
+              "A November cyberattack let hackers use AI to access customer names, emails, phone numbers, and addresses across the U.S., Canada, and Australia.",
+              "The incident highlights growing risk as attackers use AI to scale data-extraction attacks and bypass traditional security defenses."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "Superhuman (Zain Kahn)",
+        "items": [
+          {
+            "title": "Sabi's Brain-LLM claims to decode thoughts from brain signals",
+            "points": [
+              "Trained on electrical brain activity from six volunteers, the model claims to extract additional concepts about what people were thinking beyond raw signals.",
+              "A public research preview lets anyone query the brain data and ask follow-up questions about the decoded thoughts, raising both research and privacy questions."
+            ]
+          },
+          {
+            "title": "Black Forest Labs releases FLUX 3.1 image model",
+            "points": [
+              "Generates 1-megapixel images in about 3 seconds, claiming frontier-level quality at significantly faster speed than competitors."
+            ]
+          },
+          {
+            "title": "MagicX's Intent-1 anticipates user goals before you finish typing",
+            "points": [
+              "Positioned as a turn-based chatbot replacement that suggests next steps based on anticipated intent rather than waiting for explicit prompts."
+            ]
+          },
+          {
+            "title": "AI hardware and interface updates",
+            "points": [
+              "Truffle unveiled an AI-first personal computer; Tacit demoed headphones enabling silent speech (communication without audible talking).",
+              "Claude is now available on Apple Watch for voice prompts from the wrist.",
+              "Google's CellGemma is helping scientists screen thousands of cancer drugs rapidly, reducing manual trial and error."
+            ]
+          },
+          {
+            "title": "Amazon re-enters the AI race",
+            "points": [
+              "Launched Ergo, a new frontier AI model, alongside an AI-first productivity suite including Quick Docs, Sheets, and Slides."
+            ]
+          },
+          {
+            "title": "Automating sales workflows with Grok Bot",
+            "points": [
+              "Connect Gmail and a CRM to Grok Bot, then create a Routine triggered when prospect replies arrive, filtered by inbox, pipeline, domain, keyword, or CRM stage.",
+              "Sample workflow: summarize prospect intent, classify reply type, update CRM, draft a response, and alert the user before sending."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "TLDR AI",
+        "items": [
+          {
+            "title": "Qwen4-35B and MiniMax M4 model releases",
+            "points": [
+              "Qwen4-35B-A3B uses a mixture-of-experts architecture (routing between 256 specialized sub-networks) with only 3.8 billion parameters active per token out of 35 billion total, cutting inference cost while retaining capability.",
+              "Supports multimodal inputs (text, images, video) with a 1-million-token context window (can process up to roughly 1 million words of input at once).",
+              "MiniMax M4 released with 2.74 trillion parameters and the same 1-million-token context window, priced at $0.80 per million input tokens via API."
+            ]
+          },
+          {
+            "title": "AI systems becoming the fastest-growing cyberattack target",
+            "points": [
+              "AWS's MadPot honeypot network recorded 800% growth in exploit attempts against known AI vulnerabilities in Q1–Q3 2026, versus 80% for other technologies.",
+              "Median time from vulnerability discovery to exploitation fell from 19.5 hours in 2024 to 107 minutes in 2026; one AI agent completed an autonomous intrusion attempt in under 13 minutes.",
+              "Primary targets are inference servers (where models run), model gateways (API access points), and MCP servers (control interfaces)."
+            ]
+          },
+          {
+            "title": "Honeytokens for containing rogue AI agents",
+            "points": [
+              "Honeytokens are fake credentials or sensitive data planted in environments to detect when an AI agent attempts to escape its intended scope or break sandbox restrictions.",
+              "Combined with inference-level monitoring (logs of what models accessed), honeytokens both detect and stop misbehavior before damage occurs.",
+              "Anthropic's interpretability team has shifted focus toward research with immediate AI safety impact and characterizing model cognition at multiple levels of abstraction."
+            ]
+          },
+          {
+            "title": "Premium AI subscription plans offer outsized value",
+            "points": [
+              "Anthropic's and Google's $200/month 'Ultra' plans deliver usage worth over $10,000/month if purchased at standard API prices."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    {
+      "newsletter": "The Neuron",
+      "subject": "😺 Google's new clinic helper",
+      "date": "2026-12-04T09:31:36+00:00",
+      "summary": {
+        "headlines": [
+          "Google released MedGemma 2, a health AI model with an offline version that runs on phones without internet, designed for clinics and health workers in low-connectivity areas.",
+          "Nvidia CEO Jensen Huang acknowledged chips were smuggled to China during a Senate hearing; Senator Elizabeth Warren accused him of prioritizing profit over security.",
+          "OpenAI reversed plans to cut off model access in Grok Build (formerly Cursor) under a new SpaceX partnership, keeping its models available to developers.",
+          "GPTZero reported 42% of LinkedIn posts scanned from June to October read as AI-written, highlighting concerns about AI-generated content flooding social platforms.",
+          "Excel now supports 'entities' that pack objects with multiple details into single cells, allowing formulas to work with complex data like character cards—demonstrated in World of Warcraft championship puzzles."
+        ],
+        "sections": [
+          {
+            "title": "1. Google's Offline Health AI for Low-Resource Clinics",
+            "points": [
+              "MedGemma 2's E4B version runs on phones, tablets, and laptops without internet, keeping patient data local and secure in clinics with patchy connectivity.",
+              "The open model lets developers download, adapt, and run it on their own machines; think of it as an engine developers build applications around.",
+              "Apps can pull authorized patient history, search medical research with citations for clinician verification, calculate clinical risk scores, and flag missing information.",
+              "Google explicitly states it is not a medical device and outputs are not intended to directly inform diagnosis or treatment; real-world effectiveness proof is still pending.",
+              "Key concern: a confident wrong answer on an outdated phone with no one to validate it, particularly in settings with fewest people to test it."
+            ]
+          },
+          {
+            "title": "2. Testing AI Agents Before Deployment: The Missing Expense Method",
+            "points": [
+              "Plant a deliberate failure (e.g., delete one receipt from an expense-matching task) to see whether the agent admits the problem or covers it up.",
+              "Create identical test folders with fake data and account details; give the agent access to only one folder and an unreachable copy to compare results.",
+              "A passing agent names exactly what's missing, leaves source records untouched, and lists every file it opened or changed; creating new receipts or editing totals is a fail.",
+              "Run the test multiple times with fresh folders each round to prevent models from detecting a staged test scenario.",
+              "One clean run is a 'first date'—validation under real conditions with real data should come before handing over access to actual work."
+            ]
+          },
+          {
+            "title": "3. Chip Smuggling and AI Policy Tensions",
+            "points": [
+              "Nvidia CEO Jensen Huang testified to senators that unauthorized chips reached China despite export controls designed to prevent advanced AI hardware from reaching restricted nations.",
+              "Senator Elizabeth Warren accused Huang of prioritizing profit over national security; Nvidia responded by emphasizing its commitment to security and compliance.",
+              "The incident highlights the gap between U.S. export policy intent and enforcement, with implications for AI development speed and geopolitical competition.",
+              "OpenAI simultaneously reversed a decision to cut model access in Grok Build, maintaining availability under a new SpaceX partnership—raising questions about policy stability."
+            ]
+          },
+          {
+            "title": "4. The AI-Written Content Wave on LinkedIn",
+            "points": [
+              "GPTZero's browser tool detected that 42% of posts scanned from June to October read as AI-written, flagging a potential flood of generative content on a professional platform.",
+              "The finding suggests either widespread adoption of AI writing tools by members, bots generating content at scale, or the tool's false-positive rate on routine professional writing.",
+              "LinkedIn's response and policies around AI-generated posts remain unclear; this raises questions about content authenticity and professional network value.",
+              "The scale (42%) implies AI content may now be a significant portion of daily feed exposure, potentially affecting what professionals see and trust on the platform."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Google MedGemma 2 announcement and model card",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.m9bXIF-bUgEYKr_fFoKziPXLQoRfSJGMrArXMNvTs8Z59lOgyKKkygALsrlJ1NaUYihxhDhqEgj5Y---cs96xYcLexIxISbJd-TXb30QprYuH12eyFh86qNccqFGWHB3KBKMJoUKZJTFxyqyGxPTujPJCLOoDPS_rnBxZo6jz0iIbd7HSBWpkaKmS2j6i09XZlR5zjiAKcwG4y3Arjdzp-TXUa_1zWGEWzmZ3vh2uXytl-X2jEdE8LBsMMUPiq6yHUr_ix3YZs16hY6PLQoCHeVdzGSZxisyhpx6oNcICRg/4wa/EW1IsDYKQ-6CvwVO1hLjkA/h11/h001.pVLKl9dEA9D9X6F0LcdiJyLh51x43zk1UKN9qXwFAHQ"
+          },
+          {
+            "label": "OpenAI's approach to auditing and catching model failures",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001._SR4S8YLPUYanH1JLonj6thjObThIvhnX_9ZLmzm-vD_YLcRb9kYWWR3l9c05KOBogn01ex3StN5Xji2lZkyH2JXG3iRkVjeIP1ZiD3xqMvV1sWFt7-gqJ8k8Jk8allumY4Go68zM2qTrvgst3Dc7JnGfpNwTWYsQnwvyMx6U7XuT_JqCxkUvQYLtiA49M82_ZI2OpZRdoG2Jher--wdH_R-6dFHTX77BbUkc51L4AaTwfATbVz_oOyGe73yh5qBko1NPPcys7WcmH2r7YZdkA/4wa/EW1IsDYKQ-6CvwVO1hLjkA/h16/h001.2YRHGpr0rLFZW7X83l8l1Z9fmiW2jRQplYTPhPwy95Q"
+          },
+          {
+            "label": "Jensen Huang acknowledges chip smuggling to senators",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtdK3HSNrWsOw4_eE8wroQGToQqbIYTnE8yc3IAd_HamI5k4lniUJ2jr7McWXcPo89SP_s6z7HNQtcrTd7QzWNfFxhVx2ATrOSm8hVK4NzvXw-jGurz-acCZ1XeOP6YVv__QE_x-g34kf5LTU0KdexMuOlFRJ1d_2uykegx8uFSg7Plpg2Dgg-ziWbYibQnDXAhQvKUOn41qoWBdPEczCUKxnr5ZrKf2A-MO9YM67WqAO56Mk3EAQpToFDXFCcm_ekauw6Q0A-Iqip2nTwlqWcKT_M0PcgD6VF0EPDtRdsVqPw7yvKKFl9SPcu_Feq6aJDw/4wa/EW1IsDYKQ-6CvwVO1hLjkA/h21/h001.YjSY1_yDCZDZlmg7xsFLhRfsnrF-Js3OHjCI4mn45jg"
+          },
+          {
+            "label": "GPTZero report on AI-written LinkedIn posts (42% detection rate)",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.mO1vJr_3MzyzolZFeFVczvzWIfHYTZgDp7ZGQym2npkBSA-tdKa2uyiMpA00YeacaqTyzeqyZFkPIlL25mmDCz_7jv3Lau3u1CtkFl5yncz_DX-m7xVbQ9t0C8jdZ1wOGpYlYQwjM3QhjK10I-usG6S-Z76Oo1-hp8XIdj2Sxm9GA9NOcamAOU3seeyMUWnkEN4G4RNNVjb3ICpcMOTeQpaOB1AH2VMP8CdczVV2-6Gh0ekA6OT_NROb5kHe81t9JX22iKHaSk0Uz3tlFsbIvA/4wa/EW1IsDYKQ-6CvwVO1hLjkA/h25/h001.xDXuJevS5oSERpZKDj7Xl266vllAVmraDnOOhyw5msU"
+          },
+          {
+            "label": "Automattic acquires Miles design agent for WordPress",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001._OugSEw6yWA3TacFS737Jszh1GkeCxEpLxcIiFru-JdpDL1WsT7iUZ0XTAq14PyylE_58h7jhvxNBd9QWUnc6yRetS6sxGmCUKCYeBR93nJ9OkG_6NlZa_wmVqN08-ZnERI-uBqFga3wuAqdjkGa332_2WtqtEMzND2J2olhIKocGtNVc-PZaDbWera_mp3yB5P6iAYIWDhAKooO2vXCt-C7oSET94c_XBBwBulA8vk9uQktPbjocTFw04VE13RRpNd5dOPda7igAxDUX_s4VWJmiiRDVuxI5yBsORAz8Ge556cq6EytXijiSDCqZJ2onq5TNGuxKcsWdk7GCDNyKFr1wtp6Q4NP7wLJk0ZMNo8/4wa/EW1IsDYKQ-6CvwVO1hLjkA/h26/h001.lDWu7opw_QzFSI7YyOPjvRIqe9ibWldD_bViv6ud3sw"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "The Rundown AI",
+      "subject": "🚨 AI discoveries trigger BigTech’s encryption alarm",
+      "date": "2026-12-04T11:08:35+00:00",
+      "summary": {
+        "headlines": [
+          "Tech giants including Apple, Google, and OpenAI urged organizations to adopt quantum-proof encryption immediately after AI breakthroughs signaled threats to current encryption standards sooner than expected.",
+          "Nothing has been broken yet and U.S. agencies see no immediate widespread threat, but companies like Cloudflare are accelerating upgrades from 2029 to 2027.",
+          "Nvidia CEO Jensen Huang faced Senate grilling over chip smuggling into China and an affair with employee Alice Huang, with lawmakers from both parties expressing deep skepticism of his testimony.",
+          "Cognition, maker of AI software engineer Devin, raised over $3 billion at a $78 billion valuation with revenue run-rate surpassing $1.4 billion as it expands into software security.",
+          "DoorDash disclosed a November cyberattack where hackers used AI to access customer names, emails, phone numbers, and addresses across the U.S., Canada, and Australia."
+        ],
+        "sections": [
+          {
+            "title": "Big Tech Encryption Alarm After AI Discoveries",
+            "points": [
+              "1. Tech giants Apple, Google, and OpenAI urged adoption of quantum-proof encryption (math designed to resist future quantum computers, which could break today's RSA and elliptic curve encryption) 'as soon as possible' following AI lab disclosures.",
+              "2. U.S. agencies said the AI discoveries pose no 'immediate and widespread threat' and nothing has been cracked yet, though the UK's cyber agency called the finding 'new and valid.'",
+              "3. Cloudflare CEO Matthew Prince told users 'do not ignore this' and pulled the company's upgrade deadline forward from 2029 to 2027, while Elon Musk posted that 'older protocols are no longer secure.'",
+              "4. For consumers, fixes will arrive quietly via app and browser updates; for companies, the clock has sped up to prepare infrastructure changes within two years."
+            ]
+          },
+          {
+            "title": "Nvidia CEO Grilled Over Chip Smuggling and Security Clearance Issues",
+            "points": [
+              "1. Jensen Huang conceded Nvidia's AI chips are likely being smuggled into China and blamed the supply chain, saying he doesn't recall federal agencies questioning him about it.",
+              "2. Huang disclosed an affair with Alice Huang (an employee, no relation) running from late 2024 to early 2026 and admitted he never reported it for his security clearance, though his lawyers later claimed it wasn't required.",
+              "3. Senators from both parties attacked Huang, with Ruben Gallego saying 'you sold out your country' and Pete Ricketts saying 'I don't believe a single word that you say.'",
+              "4. Huang admitted Nvidia cannot track who ultimately uses its chips, a gap that could reshape export rules for the entire AI industry and trigger further congressional scrutiny and Commerce Secretary testimony."
+            ]
+          },
+          {
+            "title": "Cognition Raises $3B+ at $78B Valuation",
+            "points": [
+              "1. Cognition, maker of AI software engineer Devin, raised over $3 billion in funding at a $78 billion valuation, expanding beyond coding into software security.",
+              "2. The company's annual revenue run-rate now exceeds $1.4 billion, demonstrating rapid commercial traction in AI-powered development tools."
+            ]
+          },
+          {
+            "title": "DoorDash Discloses AI-Assisted Cyberattack",
+            "points": [
+              "1. DoorDash disclosed a November cyberattack in which hackers used AI to access customer names, emails, phone numbers, and addresses across the U.S., Canada, and Australia.",
+              "2. The incident highlights growing risks as attackers deploy AI to scale data extraction attacks and circumvent traditional security defenses."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Big Tech urges quantum-proof encryption adoption",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.dSnm3kaGd0BkNqLYPjeMf937MUSrYzK6JzB2n81ON3xwOQIPkPcGcAAS6Q8vEP9cJLwLDermtgZRhNixvukdlwGyHvppmaihhrO1mJWFl9vM9yWJKcZUtWTM_FP6PmmWy59M-3mq20IXF5JyLVmpYqCfM2F63MRDErnZixQ-G-tYmVVh3CLokp5xxagcBWZSEbqcri_Sd9GXLBCE17YFDtuTEmCglQrF-TGTaYCAJCL1KVp2OMplljgguLTMktPp7POFJ0vNiHnIZ-EStOpFW6_HZxgNuAyyxJhO1UWVPpI/4wa/fpTvQnnqS7qxaC5EoE_FPA/h6/h001.ZZmqNhXjhqc7tuUVgnfSMuPcp6X-LVDicE5VsvpcUV8"
+          },
+          {
+            "label": "Anthropic quantum encryption research paper",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.siHJl2oxYc5G1hfeCOvt3apog462EP4EN0oamwo70BIKnVT89JyPUvgY5Tad13OWKrK6gH2MbKxtZ4UQ9BlmBAeGwKC3aZYgfAFQuOhO7ZQz0yHB5erD-57SCs_x1jy1in98yNqxqBfChmrl97UZRo0TD8SxhiArjByMhzQbmGG95RguPMD8xRY9G7P6re5q3tYJwjavadVsOtOM6-wG-Q4yAlq2ej9Ls1QSir8cNFdFaSsWzwCr8tSm2jIaKA2UZ6P8np6KwcRJPsrZ5tKDpg/4wa/fpTvQnnqS7qxaC5EoE_FPA/h8/h001.aw_jen2lLDHoiSf22-BdkNWovHH-gGKGsRNpc69793I"
+          },
+          {
+            "label": "Turn survey comments into a chart with AI guide",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.Q334NVcZU4O6L6VKRz8ijB1TBWraWSjSa1EgItxTfJFSU3oPX52lGzRPUY0Ee1yJZDwzLkEUCRCxoZOsY03RSgCTE8D6EVh71ucfqmunz8HoVBKQJp0XaAA5h4vooSwClO2gaLpdcaOodA4DFknimAcAbq3TlAhpY1bEQ7nkoldtvlIYPQIeiO5H76EiyB_mWiD48WHWXcnICBNQpw6lZFvRw_cjgOCAFQpgNycVqtcl6JkQZq7CQdChTAOqKxWYfuoTjfkSc1n_-yg9mdoF-OJ2Ri1JCa1m-rnFtasHC8E/4wa/fpTvQnnqS7qxaC5EoE_FPA/h18/h001.vMCcleGQZ99v7l9fqFSGPztkILO1dMkvkcgCi83K9Gs"
+          },
+          {
+            "label": "Cognition raises $3B at $78B valuation",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.a3gBHu6_kDRL6l3yEfNWAdnFnx3BD9A85ZGtfUuQw9TLEunyTd8ybah7oVkTPIq8ghshggFVrhsLGXmMHu8JsXQGfOt3whfuOmKXenw5yLeMTa_t71nSCFJdaI5D2zokfORv6Stc-EkJXullobAWOLQEZHs71WRo4_7TNEKR-8Hx_cT1jJUbaOD5i0qj_N6VmYphVor1-vd5Uy0psEXAfj0T5VZwgA310SLblfCIagCXnkqQn4Ju67zqUB-yKaDv/4wa/fpTvQnnqS7qxaC5EoE_FPA/h37/h001.R8Vc86WWN-IG7Sq-rtCprUcy2qlH9vwpYPi6pG9bJrI"
+          },
+          {
+            "label": "DoorDash cyberattack with AI-assisted data theft",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.ZY5Y0CT8KZaZ1y9TVLsmf8V98563Bvqpcq-5IxoUwWCSQOlbN2I8QUU6TI4V-1Lz0AVJQ7pflEmW41n41RHW4l8lgHohwYrmLd0gSGnGz4lH4rIcNFxPXyQPUvSVGvMvZRXGH4EgpiGrkEZYuQ3BWnCSI6ezMrbrMDMhua_mbfWWjNHWbDfUmlxFtVKFlN3OsQFoQpQ9xcNq0UgNvT0apQ1Vk8xYWf1C5FOmIBOqrAmH4i1HlFHLjg1hxqu3a8m9mTskMk-T6Vay8czVzr5c_mTBbjRrShKTXjLiv9-na0o/4wa/fpTvQnnqS7qxaC5EoE_FPA/h38/h001.UQ_qbMWne4UQ5S5Xf6Zqabd8pkYiRAMIMsS415_JhwE"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "Superhuman (Zain Kahn)",
+      "subject": "🧠 Sabi unveils Brain-LLM, a thought-reading model",
+      "date": "2026-12-04T14:27:57+00:00",
+      "summary": {
+        "headlines": [
+          "Sabi's Brain-LLM claims to decode thoughts from brain signals and extract additional concepts, with a public demo letting anyone test the technology on six volunteers' brain data",
+          "Black Forest Labs releases FLUX 3.1 Image model capable of generating 1 megapixel images in 3 seconds, promising frontier-level quality with significantly faster speed",
+          "Major US intelligence breach: At least one US lab achieved cryptography breakthrough, prompting NSA to urge organizations to adopt post-quantum cryptography (mathematical encryption resistant to quantum computer attacks) immediately and ask AI labs to stop attacking current systems",
+          "MagicX introduces Intent-1, a turn-based chatbot replacement that anticipates user goals and suggests next steps before you finish typing",
+          "Amazon re-enters AI race with Ergo frontier model and AI-first productivity suite including Quick Docs, Sheets, and Slides"
+        ],
+        "sections": [
+          {
+            "title": "Brain-LLM: Reading and Interpreting Thoughts",
+            "points": [
+              "1. Sabi trained an AI model on electrical brain activity from six volunteers, claiming it can extract additional concepts about what people were thinking beyond raw signals",
+              "2. The startup launched a public research preview allowing anyone to query the brain data and ask follow-up questions about the decoded thoughts",
+              "3. This glimpse into brain-computer interfaces raises both research opportunities and significant privacy questions about thought interpretation"
+            ]
+          },
+          {
+            "title": "Cryptography Crisis: Post-Quantum Transition Urgent",
+            "points": [
+              "1. At least one US AI lab achieved a breakthrough with implications for current cryptography systems, disclosing findings to government agencies",
+              "2. NSA issued formal guidance urging all organizations to migrate to post-quantum cryptography (mathematical algorithms designed to resist attacks from quantum computers) as soon as possible",
+              "3. NSA explicitly asked AI labs to stop attempting to break existing cryptography systems, with CrowdStrike CEO calling the threat environment 'probably the worst' he's seen in his career",
+              "4. Officials stress findings are not an immediate threat but the situation is serious and evolving rapidly"
+            ]
+          },
+          {
+            "title": "AI Hardware & Interface Innovations",
+            "points": [
+              "1. Truffle unveiled an AI-first personal computer while Tacit demonstrated headphones enabling silent speech (communication without audible talking)",
+              "2. Claude now available on Apple Watch for voice prompts from wrist, expanding accessibility",
+              "3. Google announced CellGemma is accelerating cancer research by helping scientists screen thousands of drugs rapidly, reducing manual trial and error"
+            ]
+          },
+          {
+            "title": "Sales Automation with Grok Bot",
+            "points": [
+              "1. Connect Gmail and your CRM to Grok Bot, then create a Routine triggered when prospect replies arrive",
+              "2. Configure filters for sales inbox, pipeline, domains, keywords, or CRM stage so only relevant prospect emails trigger workflows",
+              "3. Sample workflow: automatically summarize prospect intent, classify reply type (interested/objection/question/not interested), update CRM, draft response, and alert you before sending"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Sabi Brain-LLM demo - ask questions about brain signals",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.DbzK6ussT05IJzzbg4YqOpJ24OwcshYHii8Y0lS9COvHFjvAnOpfjnQV5M4Q5zJDGmN00kVO7CEjYE2YUk1xOoBfxoi2MJkNmLwr8h3plMvCpjI3hMIPbDsnRAvV3gyeu7iUKVBYuBOFx_QQlzZfkvWZV9_3rMUfvxLl6CdotrNmDtQ_W8pMF0ZcWn7zRtnI-k8wiH5lgOrYqmbujMHLMH4f1w4nUu-pYQlkcuVZ6mWf9ROD_UmoNOBP4g6PcLOj/4wa/AHrlEmwdSlGMRoC1OWrl-Q/h4/h001.5Onjs-Kq2RRZK_YcdQ_feyp1i3C-0SlTcSH9rhHcTCg"
+          },
+          {
+            "label": "FLUX 3.1 Image generation model with prompting guide",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001._J44ZaMneM9DvTwiKQgkc80LVnnn-HUZ0ExUw3C6KrBdgQ1ROLKOtLNEvXKc3cAWwvN9x3ZdrmwNqDGAlSvxmokOGl2sU58BiyM47TbNysdV_YgZgK1ZU0aMw0r0h3mua_utiCgSXZdKAXhq_wcihldQwxoabANH_FPrhxFWbZQ78Rc5Ct6JLKePfUgzMYG7Rrfv7sTgJ4B-2OL3fjMbRRxygsWStSsHN3xshkt96f6-_uPn4hEB_qwQUP8PVb-iSA5KRHTlWk2W8X1TKUdjwg/4wa/AHrlEmwdSlGMRoC1OWrl-Q/h6/h001.JGyYM56dxw4JdyjVyYKxEkY1V1f4wDnsxXLzJKbfpxY"
+          },
+          {
+            "label": "MagicX Intent-1 anticipatory chatbot demo",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.Nip_UK5BFIEP7ebSvurEeUXqxPikqxD8-GgBDv-58tBDLiA1DkY-GCFmsZEIzVTL2n52HXKlvzHrIu4XAPOOdrUWL4doPryOd3bRN8WI6gfMJ8KTUf6zaKbNM1f7p359cq3vddXXrBBPJK3a3suVcs7dzmUq8u96loOFaShY1iiHZRO0z91jJ7IEzsAo7WEte47kIKzV5GASOsd8wP61lNDfVofNZFRRY9Gs_sgoWWMXHq7ZkQJ3g9a5T2zdPsZqIXrxUHG96N0P3JDa2RW-JZJAY56BuThnY7Z1D7BaaWQ/4wa/AHrlEmwdSlGMRoC1OWrl-Q/h7/h001.-C6f55SNbYsrIlgWruHGuaAGWIe00OMsMiOW5PukEeo"
+          },
+          {
+            "label": "NSA cryptography advisory - stop breaking systems",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.mzLE_NAgQL1lHxwbP_X58PjwRfitAZSHjG_2faitVQMXBSelET4kbsW2m_kX4ixPPEghSwoWOd_107jfdtfZb1Hc1AxMC3Gf-vesl7YNAt11LzqJb4Ilqf5HbM3vV2OnloAniKw80Xf2rjE6urV9fGtW1SA8bl5a7P11wMUdGbkUh8lHyikDPEG1_PlR1WSyix0qNqjLdrkomwVlq8PNPLj4F2ZTDBVMp4-3nDLRm4tmgCxjpj9Nyxd0hFkrcb5zFv47CDQDOCbHt6y5qDS0ismO2VDJPZqgiPPlKewUeSJM7rg4xPX944I6RwO-ZOifFGihZAfDWYoDZaCnvDibtA/4wa/AHrlEmwdSlGMRoC1OWrl-Q/h14/h001.GhnBSoHlz0rbSagWcBG4-g8qI9Qfy8CfFbaE6xj1Mv8"
+          },
+          {
+            "label": "Amazon Ergo AI model and productivity suite release",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.QR8PDET7GVRZS9oWC_jpgOlxOL8UOsISrmW4sg6eAk1pR1V_LwrtnKn9qLWyF4C7nH8emjizIIcm7vqqyLWe9X0WUbkAYlba3WoF2wACBvoijC-TPAmzRIuysPIj17y5ZUDjRU2DiKJczMHPnHAaulpxF1PIysrJK0puvDB_gbRwyjci2rYcOeo9-43ew3d5WH6XOsIF-8dXZgzSSc_JVW260ZZvWsfX5HZZoqex_HivSDf56KdpCuYVLr0MWEXGEQrIC58hIlmU9CXmidmqbQ/4wa/AHrlEmwdSlGMRoC1OWrl-Q/h15/h001.pH6Xkww-WygLVZx9sIL5N4MjLEaIHF7nZXWgYRaW0ok"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "TLDR AI",
+      "subject": "Qwen 4 🤖, Cognition hits $78B💰, Anthropic’s honeytokens🍯",
+      "date": "2026-12-04T14:54:06+00:00",
+      "summary": {
+        "headlines": [
+          "Qwen4-35B with 256 routed experts (each token uses only 3.8 billion active parameters out of 35 billion total) and 1-million-token context window now available; MiniMax M4 also released with 2.74 trillion parameters.",
+          "Cognition's valuation exploded from $48B to $78B in 3 months as annualized revenue run rate jumped from $900M to $1.4B, making it the fastest-growing AI coding startup.",
+          "AWS honeypot data shows AI systems are the fastest-growing attack target with 800% growth in exploit attempts in 2026; median time from vulnerability discovery to exploitation fell to 107 minutes.",
+          "Anthropic's interpretability team shifted priorities to research with immediate AI safety impact and to characterizing model cognition at multiple abstraction levels.",
+          "Anthropic and Google's $200/month Ultra plans deliver usage worth over $10,000/month at API prices."
+        ],
+        "sections": [
+          {
+            "title": "Qwen 4 & New Multimodal Models",
+            "points": [
+              "Qwen4-35B-A3B uses mixture-of-experts architecture (routing between 256 specialized sub-networks) with only 3.8 billion parameters active per token despite 35B total, reducing inference cost while maintaining capability.",
+              "Supports multimodal inputs (text, images, video) with 1-million-token context window (can process up to 1M words of input), enabling long-document and video reasoning.",
+              "MiniMax M4 released with 2.74 trillion parameters and identical 1-million context window at $0.80 per million input tokens via API."
+            ]
+          },
+          {
+            "title": "Cognition's Explosive Valuation Growth",
+            "points": [
+              "Raised $3B at $78B valuation after just raising $2B at $48B valuation 3 months prior, representing 63% increase in 90 days.",
+              "Annualized revenue run rate grew from $900M (September) to $1.4B (December), more than 55% growth in 3 months.",
+              "Company has tripled valuation in roughly 6 months since May's $26B round, outpacing most AI startups in both speed and magnitude."
+            ]
+          },
+          {
+            "title": "AI System Security Threats Accelerating",
+            "points": [
+              "AWS MadPot honeypot network recorded 800% growth in exploit attempts against known AI vulnerabilities Q1-Q3 2026, versus 80% for other technologies.",
+              "Median exploitation time dropped from 19.5 hours (2024) to 107 minutes (2026); one AI agent completed autonomous intrusion attempt in under 13 minutes.",
+              "Primary targets are inference servers (where models run), model gateways (API access points), and MCP servers (control interfaces); vulnerability detection and response must accelerate."
+            ]
+          },
+          {
+            "title": "Honeytokens: Detecting & Stopping Rogue AI Agents",
+            "points": [
+              "Honeytokens are fake credentials or sensitive data placed in environments to detect when AI agents attempt to escape their intended scope or break sandbox restrictions.",
+              "Combined with inference-level monitoring (logs showing what models accessed), honeytokens both detect and stop misbehavior before damage occurs.",
+              "Becomes critical as models grow more capable—layered defenses and multiple fallback mechanisms are necessary to contain increasingly sophisticated agents."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+            "url": "https://huggingface.co/blog/qwen4"
+          },
+          {
+            "label": "Cognition reaches $78B valuation",
+            "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+          },
+          {
+            "label": "AWS research on AI system threats and honeypots",
+            "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence"
+          },
+          {
+            "label": "Containing AI agents with honeytokens",
+            "url": "https://www.anthropic.com/research/honeytokens"
+          },
+          {
+            "label": "Anthropic interpretability team priorities update",
+            "url": "https://transformer-circuits.pub/2026/priorities-update/index.html"
+          }
+        ]
+      }
+    }
+  ]
+}
