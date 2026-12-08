@@ -1,0 +1,523 @@
+{
+  "batch": "tech-am",
+  "label": "Afternoon Tech",
+  "category": "tech",
+  "date": "2026-12-08",
+  "digest": {
+    "top_stories": [
+      {
+        "title": "Nvidia's Secret 2020 Deal with China Undermined Export Controls",
+        "points": [
+          "In 2020, Nvidia struck a confidential agreement with the Chinese government to win approval for its $6.9 billion acquisition of Israeli networking firm Mellanox, agreeing to keep Mellanox technology out of the U.S.",
+          "The deal let Chinese state-controlled companies legally link export-restricted Nvidia chips (like the banned H800) into powerful systems, enabling training of AI models such as DeepSeek while circumventing U.S. export controls.",
+          "The agreement, including the Israel technology clause, was kept hidden from investors and regulators for more than three years; some terms are still undisclosed.",
+          "Nvidia's chief counsel Tim Teter admitted to Congress that the promise prevented Americans from limiting what technology reached China.",
+          "Similar secret arrangements with Chinese partners are not unprecedented among U.S. tech companies, though Nvidia's case has drawn exceptional scrutiny."
+        ],
+        "covered_by": [
+          "TLDR (Tech)",
+          "Techpresso"
+        ],
+        "unique_angles": [
+          {
+            "newsletter": "Techpresso",
+            "point": "Nvidia secured the deal specifically to gain approval for its $6.9 billion Mellanox acquisition, with two of seven agreed conditions kept secret from the public."
+          },
+          {
+            "newsletter": "Techpresso",
+            "point": "Nvidia's chief counsel Tim Teter directly admitted to Congress that the company promised Mellanox technology would never move to the U.S."
+          }
+        ]
+      },
+      {
+        "title": "Blue Origin Raises $10B+ at $140B Valuation",
+        "points": [
+          "Blue Origin closed its first outside funding round, raising over $10 billion from investors including Bezos personally, Amazon, Nvidia, OpenAI, Accel, Goldman Sachs, and JPMorgan Chase, at a $140+ billion valuation.",
+          "Bezos has invested $28 billion into Blue Origin since 2000 (previously funded entirely via his Amazon stock sales) and expects a public listing within a few years.",
+          "Funds will accelerate New Glenn rocket launches, manufacturing, the TeraWave satellite internet network (5,408 satellites), and Project Sunrise orbital data centers (51,600 planned) to compete with SpaceX.",
+          "New Glenn has flown only three missions since 2025 and remains grounded after a May 2026 explosion damaged its Florida launchpad, underscoring a gap with SpaceX, which is valued at $1.74 trillion."
+        ],
+        "covered_by": [
+          "TLDR (Tech)",
+          "The Rundown Tech"
+        ],
+        "unique_angles": [
+          {
+            "newsletter": "The Rundown Tech",
+            "point": "New Glenn's grounding since a May 2026 launchpad explosion highlights an operational reality check despite the massive funding, with SpaceX's $1.74T valuation underscoring how far behind Blue Origin remains."
+          }
+        ]
+      }
+    ],
+    "by_newsletter": [
+      {
+        "newsletter": "TLDR (Tech)",
+        "items": [
+          {
+            "title": "Agentic Engineering Becomes Mainstream",
+            "points": [
+              "Agentic engineering (AI agents that autonomously complete complex tasks without human intervention) is shifting from hype to practical implementation with proven best practices.",
+              "Technical writers must adapt in three phases: automate routine documentation, design docs for AI agent consumption (structured data agents can parse), and feed agent friction back into product teams.",
+              "The field favors senior engineers whose judgment helps architect better agent workflows; agent-based tools now democratize these specialized skills."
+            ]
+          },
+          {
+            "title": "Tesla and SpaceX End Merger Talks",
+            "points": [
+              "Tesla and SpaceX ended merger discussions after failing to agree on terms including valuation.",
+              "Tesla shares dropped 9% premarket following the news."
+            ]
+          },
+          {
+            "title": "Alphabet's Wing Drone Delivery Expands with DoorDash",
+            "points": [
+              "Wing, Alphabet's drone-delivery service, is expanding with DoorDash to 7 new cities in 2027.",
+              "Packages will be delivered via tethered drones directly to residential yards."
+            ]
+          },
+          {
+            "title": "AI-Discovered Math Breakthroughs Pose Cryptographic Risk",
+            "points": [
+              "Recent AI-discovered algorithms, including sub-n-log-n multiplication (methods for multiplying large numbers faster than previously proven mathematically possible), could impact cryptography systems.",
+              "These discoveries suggest AI could advance fundamental mathematics in ways that threaten existing encryption standards if deployed at scale."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "The Code",
+        "items": [
+          {
+            "title": "Skipping AI Coding Tools Risks Team Replacement",
+            "points": [
+              "Ex-Canva tech lead Geoffrey Huntley warns teams with zero time to experiment with AI risk replacement within six months.",
+              "Companies adopting coding agents report 3x output per engineer, six-month projects delivered in two months, and incidents diagnosed in 7 minutes instead of 4 hours.",
+              "Fix: protect learning time on the calendar and have every engineer build a basic coding agent (~300 lines) to understand context windows (max tokens a model reads at once), tokenization (breaking text into units), and inference (running the model on input).",
+              "Some engineers now refuse AI tools entirely—Daytona's founder says he now meets around 30 such engineers, unprecedented in his career."
+            ]
+          },
+          {
+            "title": "New AI Models: Span-03, Red Teaming, Transcribe 2",
+            "points": [
+              "Span-03 (Respan) watches live video streams and remembers what it sees without retraining; users specify monitoring tasks in plain English for factory robots, traffic feeds, or screen recordings.",
+              "Cognition's Red Teaming agents automatically attack live systems on a schedule, prove vulnerabilities on video, and auto-open ready-to-merge fixes; one early tester (Pylon) reported zero false positives, and the first scan is free through January.",
+              "Cohere's Transcribe 2 is the top-ranked open-weight speech-to-text model, processing over an hour of audio per second on a single H100 GPU (5x faster than competitors), with word-level timestamps and automatic language detection."
+            ]
+          },
+          {
+            "title": "Building AI-Native Teams",
+            "points": [
+              "Split engineers into consumers (can prompt tools) and producers (understand internals); test via whiteboarding how a coding agent works from context windows to inference.",
+              "Efficient AI-native teams protect experiment time, have engineers build their own agents, and rank teams on AI adoption by quarter six.",
+              "A one-line prompt from an ex-OpenAI researcher forces agents to fact-check the web by reasoning to their own conclusions instead of trusting answers (3.6K bookmarks)."
+            ]
+          },
+          {
+            "title": "Quick Fixes for Claude Code",
+            "points": [
+              "A default Claude Code setting uses tokens to write explanations of its own mistakes; users should audit and consider disabling it.",
+              "Bloated Claude Code setups should be cleaned by deleting outdated workarounds and sub-agents as models improve, since older rules slow down newer models.",
+              "Grok Bot can now run inside WhatsApp in three steps with one API key (2.3K bookmarks)."
+            ]
+          },
+          {
+            "title": "Engineers Pushing Back on AI Hype",
+            "points": [
+              "A SpaceX SI engineer rejects the term 'software factory' as meaningless hype, sharing concrete techniques to make coding agents more predictable instead.",
+              "T3 CEO Theo warns that developers claiming AI can't maintain large codebases usually say that right before AI replaces their job."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "The Rundown Tech",
+        "items": [
+          {
+            "title": "Eli Lilly's Retatrutide Outperforms Zepbound in Weight Loss Trial",
+            "points": [
+              "Phase 3 trial of 863 adults: retatrutide users lost 25.7% body weight over 80 weeks versus 20.3% on Zepbound, potentially pushing the ceiling toward 30% in some groups.",
+              "Retatrutide targets three receptors (GLP-1, GIP, and glucagon) versus Zepbound's two, resetting expectations for injectable weight loss drugs.",
+              "More adverse effects occurred with retatrutide: nausea, diarrhea, and vomiting were more common, and about 8% quit due to side effects versus 3.9% on Zepbound.",
+              "Findings are company-reported and not yet peer-reviewed; Lilly plans an FDA approval bid in early 2027."
+            ]
+          },
+          {
+            "title": "China Tests Orbital Weapon, Escalating Space Arms Race",
+            "points": [
+              "China's Shiyan-33 satellite reportedly fired a projectile at a missile in flight from about 500 km altitude, marking the first publicly known orbital intercept test; success is unverified but imagery confirms a spacecraft with steerable thrusters and solar panels.",
+              "A U.S. Indo-Pacific commander called the move brazen; the U.S. is racing to develop orbital interceptors under Trump's $185 billion Golden Dome program, though Space Force reportedly already operates some on-orbit space control weapons.",
+              "China's defense ministry dismissed the warnings as 'groundless hyping,' claiming opposition to space weaponization despite the test."
+            ]
+          },
+          {
+            "title": "State Department Embassy Payments System Breached",
+            "points": [
+              "The State Department took its global embassy payments system (SHIFTS) offline after a breach discovered two weeks earlier, disrupting transactions for diplomats and federal personnel abroad.",
+              "SHIFTS processes housing, transportation, and payroll for overseas personnel including CIA, FBI, and Pentagon staff.",
+              "The breach is part of a broader spike: recent weeks also saw Air Force Cloud One, ODNI/CIA unclassified systems, FBI's National Crime Information Center, and USDA farm payment tools breached.",
+              "CIA and FBI intrusions are linked to a group called 'Artex' per the New York Times; no connection to the SHIFTS breach has been established yet."
+            ]
+          },
+          {
+            "title": "DoorDash Data Breach Exposes 273M+ People",
+            "points": [
+              "DoorDash suffered an AI-assisted data breach exposing personal data—including email and physical addresses—of more than 273 million people.",
+              "No banking details or identity documents were reportedly compromised, but the breach underscores rising large-scale data exposure risk across consumer platforms."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "Techpresso",
+        "items": [
+          {
+            "title": "Microsoft Pushes for AI Safety Legislation",
+            "points": [
+              "Microsoft president Brad Smith urged Congress to pass AI safety laws by mid-2027, warning that 'AI is slipping beyond our control' as cyberattacks grow in scale.",
+              "Microsoft proposed five steps, including explicit federal power to halt or delay release of any AI model deemed too dangerous until safety fixes are added.",
+              "The company also urged regulators to require cloud providers follow know-your-customer rules (like banks do) when serving powerful AI models, to prevent bad actors from buying or hacking compute for harmful AI agents."
+            ]
+          },
+          {
+            "title": "Tech Giants Plan Shared AI Agent Standards",
+            "points": [
+              "Nvidia, Microsoft, OpenAI, and Notion announced plans for shared standards allowing AI agents to pass documents, instructions, and working context between rival systems.",
+              "The effort builds on existing standards including the Model Context Protocol (which links AI apps to external tools) and AGENTS.md (for coding instructions), letting one knowledge base serve multiple agents.",
+              "Conversation histories, memories, and personalization data will remain siloed by each provider, potentially keeping users locked into platforms where they've built up months of personal context."
+            ]
+          },
+          {
+            "title": "Claude Used to Prove Major Math Conjectures",
+            "points": [
+              "Anthropic mathematician Levent Alpoge claims he and a colleague used Claude to prove the abc conjecture, a long-standing unsolved math problem, with finding the right mathematical definition as the key breakthrough.",
+              "Alpoge also claims Claude helped solve other famous conjectures including Roth, Mordell, Vojta, and Zilber-Pink, plus the Generalized Riemann Hypothesis (a 1859 problem about the distribution of prime numbers).",
+              "Alpoge plans to publish the results soon, potentially marking a shift in how advanced mathematical proofs are discovered and verified."
+            ]
+          },
+          {
+            "title": "Amazon Tests Four-Legged Delivery Robots",
+            "points": [
+              "Amazon is testing four-legged delivery robots from Swiss startup Rivr that can climb stairs and roll on flat ground.",
+              "Early real-world trials of the autonomous last-mile delivery robots are underway in Austin."
+            ]
+          },
+          {
+            "title": "New York Times Sues SpaceX's Grok Over Training Data",
+            "points": [
+              "The New York Times is suing SpaceX's Grok chatbot for training on millions of its articles without permission.",
+              "The lawsuit seeks billions of dollars in damages and demands destruction of all Grok models built using Times content."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    {
+      "newsletter": "TLDR (Tech)",
+      "subject": "Nvidia's secret China deal 🤝, Blue Origin hits $140B 🚀, state of agentic engineering👨‍💻 ",
+      "date": "2026-12-08T11:46:40+00:00",
+      "summary": {
+        "headlines": [
+          "Nvidia's 2020 secret agreement with China allowed state-controlled companies to circumvent US export controls, kept hidden from investors for 3+ years.",
+          "Blue Origin closed its first outside funding round at $10 billion, valuing the rocket company at $140 billion to accelerate New Glenn launches and satellite internet deployment.",
+          "Agentic engineering (AI agents that autonomously complete tasks) is becoming mainstream, requiring technical writers and developers to redesign documentation and products for AI consumption.",
+          "Tesla and SpaceX ended merger discussions after failing to agree on terms including valuation, with Tesla shares dropping 9% premarket.",
+          "Alphabet's Wing drone-delivery service is expanding with DoorDash to 7 new cities in 2027, delivering packages via tethered drones to residential yards."
+        ],
+        "sections": [
+          {
+            "title": "Nvidia's China Deal: Regulatory and Competitive Implications",
+            "points": [
+              "In 2020, Nvidia negotiated an agreement with the Chinese government that enabled state-controlled companies to legally work around US export controls on advanced chips.",
+              "The deal remained undisclosed to investors and regulators until more than three years later, with some terms still not fully revealed.",
+              "Similar arrangements with Chinese partners are not unprecedented among US tech companies, though the Nvidia case drew exceptional scrutiny."
+            ]
+          },
+          {
+            "title": "Blue Origin's $140B Valuation Accelerates Space Market Competition",
+            "points": [
+              "Blue Origin raised $10 billion from outside investors in its first external funding round (previously funded entirely through Bezos' Amazon stock sales).",
+              "The $140 billion valuation places Blue Origin on par with major aerospace incumbents and reflects confidence in its New Glenn rocket program.",
+              "Capital will fund high-cadence New Glenn launches, manufacturing expansion, TeraWave satellite internet service, and Project Sunrise orbital data center system to compete directly with SpaceX."
+            ]
+          },
+          {
+            "title": "Agentic Engineering: Reshaping Development and Documentation Practices",
+            "points": [
+              "Agentic engineering (autonomous AI agents that complete complex technical tasks without human intervention) is shifting from hype to practical implementation with proven best practices.",
+              "Technical writers must adapt to three phases: automating routine documentation work, designing docs specifically for AI agent consumption (providing structured data agents can parse), and feeding agent friction back into product teams to improve underlying systems.",
+              "The field favors senior engineers whose intuition and judgment help architect better agent workflows; agent-based tools now democratize these specialized skills across industries."
+            ]
+          },
+          {
+            "title": "AI's Mathematical Breakthroughs and Cryptographic Risk",
+            "points": [
+              "Recent AI-discovered algorithms, including sub-n-log-n multiplication (algorithms that multiply numbers faster than previously proven mathematically possible), have real-world implications for cryptography systems.",
+              "These discoveries suggest AI will continue advancing fundamental mathematics in ways that could break existing encryption standards if deployed at scale.",
+              "Understanding what makes these AI discoveries 'galactic' in scope helps enterprises prepare for future cryptographic vulnerabilities and algorithm-driven disruptions."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Inside Nvidia's \"secret agreement\" with Beijing",
+            "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"
+          },
+          {
+            "label": "The State of Agentic Engineering",
+            "url": "https://links.tldrnewsletter.com/2YS35K"
+          },
+          {
+            "label": "A 2027 roadmap for technical writers: designing docs and products for agents",
+            "url": "https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents"
+          },
+          {
+            "label": "Blue Origin valued at roughly $140 billion after first outside funding round",
+            "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html"
+          },
+          {
+            "label": "What if your SVG could take arguments?",
+            "url": "https://patrickbrosset.com/articles/2026-12-07-what-if-your-svg-could-take-arguments/"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "The Code",
+      "subject": "👀 A vision model with unlimited memory",
+      "date": "2026-12-08T13:30:52+00:00",
+      "summary": {
+        "headlines": [
+          "Span-03 combines real-time vision with unlimited memory, eliminating the need to train new models for each task—just describe what to monitor in plain English and it remembers everything it sees.",
+          "Cognition's Red Teaming agents automatically hack your app before attackers do, mapping vulnerabilities and opening ready-to-merge fixes with zero false positives reported by early testers.",
+          "Teams without time to experiment with AI face replacement risk: engineers who skip learning to use coding agents report 3x output per engineer once they adopt them, compressed timelines, and faster incident resolution.",
+          "Cohere's Transcribe 2 leads all open-source speech-to-text models on accuracy and processes over an hour of audio per second—5x faster throughput than competitors."
+        ],
+        "sections": [
+          {
+            "title": "Why Skipping AI Tools Makes Teams Replaceable",
+            "points": [
+              "Geoffrey Huntley (ex-Canva tech lead) argues teams shipping every sprint with zero experimentation time are setting themselves up for replacement within six months.",
+              "Measured impact: companies adopting coding agents report 3x output per engineer, six-month projects delivered in two months, and incidents diagnosed in 7 minutes instead of 4 hours.",
+              "Huntley's fix: protect learning time on the calendar and have every engineer build a basic coding agent (~300 lines) to understand how agents work internally (context windows, tokenization, inference).",
+              "Some engineers now refuse AI tools entirely—Daytona's founder meets engineers around 30 who won't touch AI coding, something unprecedented in his career."
+            ]
+          },
+          {
+            "title": "Three New AI Models with Breakthrough Capabilities",
+            "points": [
+              "Span-03 (Respan): watches live video streams and remembers what it sees without retraining; users specify tasks in plain English to monitor factory robots, traffic feeds, or screen recordings.",
+              "Red Teaming (Cognition): swarm of agents attack your live systems on a schedule, prove vulnerabilities on video, and auto-open fixes; Pylon early tester reported zero false positives and first scan is free through January.",
+              "Transcribe 2 (Cohere): top-ranked open-weight speech-to-text model with fastest throughput (1 hour audio/second on single H100 GPU), word-level timestamps, automatic language detection, and self-hosting or API options."
+            ]
+          },
+          {
+            "title": "What Teams Must Do to Stay Competitive",
+            "points": [
+              "Split engineers into consumers (can prompt tools) and producers (understand internals); test: can they whiteboard how a coding agent works from context windows to tokenization?",
+              "Three traits of efficient AI-native teams: protect calendar time for experiments, have engineers build agents to learn how they work, and rank teams on AI adoption by quarter six.",
+              "One-line prompt from ex-OpenAI researcher forces agents to fact-check the web by reasoning to their own conclusions instead of trusting answers (3.6K bookmarks, trending across socials)."
+            ]
+          },
+          {
+            "title": "Quick Wins and Fixes",
+            "points": [
+              "Claude Code setting uses your tokens to write explanations of its own mistakes by default; audit which tokens attach and switch this off if unneeded.",
+              "Fixing bloated Claude Code setups: delete outdated workarounds and sub-agents as models improve; older rules slow down newer, more capable models.",
+              "Grok Bot now runs inside WhatsApp in three steps with one API key (2.3K bookmarks)."
+            ]
+          },
+          {
+            "title": "What Engineers Are Refusing",
+            "points": [
+              "SpaceX SI engineer rejects term 'software factory' as meaningless hype; shared concrete techniques to make coding agents more predictable instead of flashy.",
+              "30-year Daytona founder says he now meets ~30 engineers refusing AI tools entirely—first time in his career seeing this refusal pattern.",
+              "T3 CEO Theo bluntly warns: developers claiming AI cannot maintain large codebases usually say that right before AI puts them out of a job."
+            ]
+          },
+          {
+            "title": "Learning Path: Build Your First Agent",
+            "points": [
+              "Basic coding agent takes ~300 lines calling a model in a loop (context window: the number of tokens a model can read at once; tokenization: breaking text into small units; inference: running the model on input).",
+              "Step-by-step guide available to walk through building one; understanding internals separates consumers (can prompt) from producers (understand how it works).",
+              "Whiteboard test: explain how a coding agent works from context windows to inference; this separates competitive engineers from those about to be replaced."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Span-03 real-time vision model with unlimited memory",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.9ylDIu4nAQWGe8bSlkKOpBR9MpWAFhivJiF_O2Lx44ULE4Y_EXHeA5Dz3fXFBht17LZed1a6_UNzNncJwHFrqJ4Sry95vNQVNoxczUyFoauTtAYIHa6cOT78CWu8eSftf8MiwoyK8xUWrw6d7l01TrnQTWp3mZ_wnWlpF-mKf-GNUDkP87tgK4oDSz-Ek9zWbz1GqaVKsxwE3YhfvjTTA19NFajiC1RW4nICga_7y6A0FhsVFpfCdOO0PtSSibMNyVmA7IlwCaKC9ZE3EDXMPYPcUkWi5GrfI-plbCJQQRs/4we/q5DUdvjPSqetJXG0BhqjGg/h3/h001.ckgHt4VuGnIUvi23_67ibOBFWDYS-TXv5bxkON89IH0"
+          },
+          {
+            "label": "Cognition Red Teaming agents hacking your app before attackers",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.IFKgnKhChLEORPQcgirN7G4fCyv4IyvIA9aCxcw9LKsmlYSoDfrzkFDH_KBqOaxUfMjz92sKafKHJiVhXaWoBESB3uv29agHJXR-suDVwsYvMhluvTevQxM7uh2J43i9FgQ1aBJHVJPUTZUfxI1PySPVeR72zhqOlOZg_Th8O9W2FQwhyh1R7Adkk0l1mgCG-0enbfierl5W_GgfhAw9s0I0NT1z9eozAW0Rq6cPJbQwFwjg2O9sG7Mb8L_GkF9mnNEwFtHZnKOR20qhZ6XucKT2B_7iw2PBGTmJLKRUzO4g/4we/q5DUdvjPSqetJXG0BhqjGg/h5/h001.tBe1LYVpNRuJCHAfdFAGcQsiFr7LJhBmFHz6bLzVkSU"
+          },
+          {
+            "label": "How to fix bloated Claude Code setup",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.AtRzLqL3EQmRcf6rV4XqurfUThgThGIbYFq2GU1iJjziDsHrGpEbWG-CJeLosZdiGxuNRKWA8o7rJFuPsES2yZ1Tml3mZFEdcltrSarowTngZ0VTQe3pydADncXO8T8LIj-uJG8lHKo7ZJqViEpqHa-sw_hJOwSuu6uE0UHu5X9S13zt9-gOJ56g5IPsM4Is1uEislFt5kMtT71VXYFC8uDahiAVlAax-BmqQyOldhuyBRM_MtZQ6DASKZom7E5ogg11et2aboecg-qcWo1KrXEJcgVcZcv9oqrx0iaCAkaU-LiE3s_Fks4PyOvgaSPx/4we/q5DUdvjPSqetJXG0BhqjGg/h34/h001.zpmOa7i3n4wWKQhXryqvzAdsPgG4pNPs2MqYbOlyNxw"
+          },
+          {
+            "label": "Cohere Transcribe 2 leading open-source speech-to-text",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.lznXd49QiNGJYJE2EWz2vXcT462qcGQDSYrrvPGYldRv5uBqTA9O-LCPQ1MQvT2vSfz_LGDht-eIA002XkiwrrGH-c4IEln3k5Wh9Juk48ruijqx-B_VqPj9pGXgV5FWl9SFnw1L8P-MvB-g2ia4i-8dDV5cPgjO4ULAahUcGK5yhLgzVQR8b863bVhWiGPX2N8ZwhT1WrebR6kdvP5DFYkjh8EUek9QXgpWgqs4-7ilCPHC9YIbPzzVwfSufGmlDReeUfDZku16rHgf_hBDZmmXXtewwEfngPDyE8WYhhd7pvBA8SVlQXapGHHeC2sWI3Gs_CzF2y4fFPA7DKg1SErIQvy-yTEyDnuNdf4c0VYXkYol2ngUncb-a6lLeNwtvW-hkgzC0w4jadkcpspK-g/4we/q5DUdvjPSqetJXG0BhqjGg/h8/h001.6O_s2iVs6D72wjuH27QwcFkVO8joviN8YYZWKg8XpHw"
+          },
+          {
+            "label": "Build your first coding agent (step-by-step guide)",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.yBywWjiZ7oCsTrXLmaNhkuoFenysuL8TXojPqiww5VbFmhWKpdTPJe5lvtAx4Vm2IF8PnZ4JkOPInUEqPCLWGTHurP8xj2L9xEQH4-1POQGsqSi0318ntNMZfnLrtWDSKZ84r2wsy2Vs9agHV3BFxdI1ZV-H6q8iFUt9NU2jPDFGtHdKmVceUkBa_RxDddCr4TIQBsLbNzOCYCfMKjJe-NzAQCvHl3E0-kI8-US1dQbla8YKKgUVa_oQkW1CPvrBZYXIPllpQA5qUaE4qh8pYEVT3laPIljyIHkINtpE3c4/4we/q5DUdvjPSqetJXG0BhqjGg/h18/h001.SWS0N8lU23sZtnq_jJLhdzc-LT9EeCTVqfoA9ndP5fA"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "The Rundown Tech",
+      "subject": "🚀 OpenAI, Nvidia back Bezos’s wild space dream",
+      "date": "2026-12-08T15:31:40+00:00",
+      "summary": {
+        "headlines": [
+          "Blue Origin closes $10B+ Series A led by Bezos, Nvidia, and OpenAI at $140B+ valuation, but its flagship New Glenn rocket remains grounded after a May 2026 explosion.",
+          "Eli Lilly's experimental obesity drug retatrutide achieved 25.7% body weight loss versus Zepbound's 20.3%, potentially pushing pharmaceutical weight loss toward surgery-level results but with more side effects.",
+          "China conducted first publicly known test of an orbital weapon, firing a projectile from space satellite Shiyan-33 at a missile in flight, escalating the space arms race.",
+          "State Department took its global embassy payments system (SHIFTS) offline after a breach, disrupting transactions for diplomats and federal personnel abroad including CIA and Pentagon staff.",
+          "DoorDash suffered massive AI-assisted data breach exposing personal data of 273M+ people including email and physical addresses."
+        ],
+        "sections": [
+          {
+            "title": "1. Blue Origin's $10B Raise vs. SpaceX Reality Check",
+            "points": [
+              "Blue Origin closed oversubscribed Series A of $10B+ at $140B+ valuation with backers including Bezos (personally), Amazon, Nvidia, OpenAI, Accel, Goldman Sachs, and JPMorgan Chase.",
+              "Bezos has poured $28B into Blue Origin since 2000; he expects public listing within several years.",
+              "New Glenn orbital rocket has flown only three missions since 2025 and remains grounded after May 2026 explosion damaged Florida launchpad.",
+              "Beyond launches, Blue Origin plans TeraWave (5,408-satellite communications network) and Project Sunrise (51,600 orbital data centers), but SpaceX is valued at $1.74T, underscoring the gap."
+            ]
+          },
+          {
+            "title": "2. Lilly's Retatrutide Outperforms Its Own Zepbound",
+            "points": [
+              "Phase 3 trial of 863 adults: retatrutide users lost 25.7% body weight over 80 weeks versus 20.3% on Zepbound—potentially pushing the ceiling toward 30% in some groups.",
+              "Retatrutide targets three receptors (GLP-1, GIP, and glucagon), versus Zepbound's two, resetting what's possible with injectable weight loss drugs.",
+              "More adverse effects: nausea, diarrhea, vomiting more common with retatrutide; ~8% quit due to side effects versus 3.9% on Zepbound.",
+              "Findings are company-reported and not yet peer-reviewed; retatrutide remains unapproved but Lilly plans FDA approval bid in early 2027."
+            ]
+          },
+          {
+            "title": "3. China's Orbital Weapon Test Escalates Space Arms Race",
+            "points": [
+              "China's Shiyan-33 satellite reportedly fired projectile at missile in flight from ~500 km altitude in first publicly known orbital intercept test; success unverified but imagery confirms spacecraft with steerable thrusters and solar panels.",
+              "U.S. Indo-Pacific commander called move brazen; U.S. racing to develop orbital interceptors under Trump's $185B Golden Dome program, though reports indicate Space Force already operates unspecified on-orbit space control weapons.",
+              "China's defense ministry dismissed warnings as 'groundless hyping,' claiming opposition to space weaponization despite the test."
+            ]
+          },
+          {
+            "title": "4. State Department Payments System Breach Disrupts Embassy Operations",
+            "points": [
+              "State Dept. took SHIFTS (global embassy payments system) offline after two-week-old breach; remains shut as officials patch security vulnerabilities per NBC News.",
+              "SHIFTS processes housing, transportation, and payroll for diplomats and federal personnel overseas, including CIA, FBI, and Pentagon staff abroad.",
+              "Breach part of broader spike: recent weeks saw Air Force Cloud One, ODNI/CIA unclassified systems, FBI National Crime Information Center, and USDA farm payment tools also breached.",
+              "CIA and FBI intrusions linked to group called 'Artex' per New York Times; no connection to SHIFTS breach yet established."
+            ]
+          },
+          {
+            "title": "5. DoorDash Data Breach Affects 273M+ People",
+            "points": [
+              "DoorDash suffered AI-assisted data breach exposing personal data (email, physical addresses) of 273M+ people; no banking details or identity documents reportedly compromised.",
+              "Breach underscores rising risk of large-scale personal data exposure across consumer platforms amid accelerating cyberattack activity."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Blue Origin banks $10B, rocket grounded",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.DL04T5Gzv1AMR80B-C5NahyoeZBBrR8lnAQx02sQ4UDk_gq3ubDz1vsk46cqbMPsugb3mKeSTTbFaHmMKa4z46bG2fWJ3CAhT8xSHfcq7Sk2QHp8cILeqiErL4QPsbO5XkXjS3K0nqD87nhGmsYRm9hpT4KeOg49x4LeSmtk7i1FtEuWO6tfGWJoYongZSNeKRC1Mdce-gdcJ9kc_OS11Q5TOxRcYozHGFlb5vaMYA7s7cf872OvOXk69Z9IqxP6Zh9kNjUdX_Kzu0rxpEb0lMwsGVZ_5YCtwoBpFp3gEm5GpgbNauhUBvpXwZqezDO9g744YGB9To_1wDZwYhjj8oFi5d85rQITkTKGnbbthDsN9m6wqmVyTlj9P8wNqLrmBoCaWmH0es3a3WG39CC6Ow/4we/_tPHwUzVT5e4BD2tCddqRQ/h5/h001.8kvB23ByYSWdzMQfwiRWvHq8wfHkgZPSvKIJCvXKpOk"
+          },
+          {
+            "label": "Lilly's new weight loss drug beats its own Zepbound",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.TVOPfGDj18_US_EBC2XirQAZK5kdMXn9hLrg8ikjaQFonnic_P_V6O0xhKXNXA4Dvo0C4PiHfxcBpY4q1T59MQkZmVS9GMxEWYTQgXQebCyfNim8nHZshYa7NuQKYIjRmQQhBaYIqoBFQyW8NCUOhi5bsPi3nCJxT2QUigFHdYidgfKZqzYCEpcX95_KMC3982Oi0ZdzHL-pE79hAILuTQYQ3SvLOXwPBUpCn7bRELL4dbOV6IPLEcUGAa-t8JvLahgZ3aB3ElMkDOPCKhuOnSCO-8Pz87KcYPf-vefCGp15mBmsuTqQRcU5zuVyonLx3PBMLaEipxye_cieuwjIOKRx7Dsl1xuLlPOK5UHyKLGbsDaj3PvrbreWmNzlSQMc/4we/_tPHwUzVT5e4BD2tCddqRQ/h10/h001.dbLPuB8GynAYnoT3M_EAoHUdqvdYtaAFy9QFwNGln2I"
+          },
+          {
+            "label": "China tests 'groundbreaking' weapon from space",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.DL04T5Gzv1AMR80B-C5Naqb2zoKc6xr-_nlpqcr3mzTZWZKLUgYcPfr_cKPMSpL97j-r3O1YRrhZk6jFXjpkecN5rP4_S5dXXoE6DG0VHbw6MByIh1OWy7Oi1eI2x4FZQGVp8pqSUfdZXW3NwEUwsYCVf91BhEchNObYz9nauJhQc5udxNcQE1XoWzR1Tjg74Wno7QuzxfgojdivFakJXME190Ks8uJG71EnBOHCmgw95r1uXWNH2xri55Qo72QyAkf9G0C447xjUZD61ztWsdPfxemGPwNeV9xrJashOJAqmysDEE5MSq2i3dDtJL2VUWT02PdvlAMST5szdp6UIw/4we/_tPHwUzVT5e4BD2tCddqRQ/h12/h001.D3XackjtYwnx7MjjBVCz1q9usWrCRLfV7hr1PddXjB8"
+          },
+          {
+            "label": "State Dept. shuts hacked payments system",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.DL04T5Gzv1AMR80B-C5NaoZZn4HLev-i9QRdMgsuzzzjoUzZ9SkgkFXf_XphRzKD9MQY80hwCFk5d6bIUEuooIytzoeNsX7b4jRHJXYXDd9MNn_-k4M8DFIHUYI4U-QdSOtF2YJQU-geyL59eooREJVi-K35DrJqIeVsG76xvxtKt32Z_m-BsjyD8KrEBg_HjEyDj7JyQjLUkVT0yb4XjpF1wITPPDMhGFTnjyDAMLR6yfa7gHZYNoLnlvBvHboALxtg5y48F00Tis2W7q8fI08-N6C8bHPbeLKjf-DMVzd2JKnVPsG-u-aUQxPpAwHCpBMAlw8N1eiMoFdBXJfrWVfiAKDNLq1kbuF3_VRfwRAx9M6Hsn43cPClFP-sOKmo/4we/_tPHwUzVT5e4BD2tCddqRQ/h19/h001.n2booJIpxOpuFzrqB_Fjju9H11ViMXY6hC8CjwgEWrk"
+          },
+          {
+            "label": "DoorDash data breach affecting 273M people",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.DL04T5Gzv1AMR80B-C5Nasx7-0JvgptDcMGkmhXAOYY_yO4FJYj6u9RxToXUhrJPtgMeiM3g4c38Yn3N-Zm6kzDkWgpSYI65n6Q4J2SK2XbdkdthbZJndg_fROoTYzV8lCWF99z4UofhHGXUvKJCz70WPW9lL3GT8Reli8Eadz9tnt6fRMYmjovJ6Xd3fhthyib-gkF6MWarV2S1y0udXgv6-EpJ9MY6xMKrDewiPX_tEEiomLbquoth5XCHDj5aLb6RREAS3hrqBAfkzN8Em8U1hY5ZdjRRScFtArFjuI_H7XpWdR6J6meTA8_Y3TTJ8YHs-JVwX7xO8Lfm15mIL0U4x_sNhTBwKZwq3SkYQwg5PxtmaFioEmK-7uyq7jmb/4we/_tPHwUzVT5e4BD2tCddqRQ/h27/h001.66jCun99tKMM6mn8ZkdPNY_FnFn6OidqvNjZ_mqyKA"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "Techpresso",
+      "subject": "☕️ Nvidia’s secret deal with China",
+      "date": "2026-12-08T17:43:14+00:00",
+      "summary": {
+        "headlines": [
+          "Microsoft urges Congress to pass AI safety laws by mid-2027, warning that \"AI is slipping beyond our control\" as cyberattacks grow in scale and demanding federal power to halt dangerous model releases.",
+          "Nvidia secretly agreed in 2020 to keep Israeli networking firm Mellanox technology out of the U.S. after acquiring it, enabling Chinese firms to link export-restricted chips and train models like DeepSeek while bypassing American controls.",
+          "Tech giants Nvidia, Microsoft, OpenAI and Notion plan shared AI agent standards so users can transfer documents and instructions between rival systems, though conversation histories and personal data will remain siloed.",
+          "Amazon is testing four-legged delivery robots from Swiss startup Rivr that climb stairs and roll on flat ground, marking early real-world trials of autonomous last-mile delivery in Austin.",
+          "New York Times sues SpaceX's Grok chatbot for training on millions of its articles without permission, seeking billions in damages and destruction of all Grok models built on Times content."
+        ],
+        "sections": [
+          {
+            "title": "1. Microsoft's Push for AI Safety Regulation",
+            "points": [
+              "Brad Smith, Microsoft president, pressed Congress to pass AI safety laws in H1 2027, citing AI 'slipping beyond our control' as cyberattacks grow in force and size.",
+              "Microsoft proposed five steps including explicit federal power to halt or delay release of any model deemed too dangerous until safety fixes are added.",
+              "The company also urged regulators to require cloud providers follow know-your-customer rules (like banks do) when serving powerful models, to prevent bad actors from buying or hacking compute to run harmful AI agents."
+            ]
+          },
+          {
+            "title": "2. Nvidia's Secret China Deal Exposed",
+            "points": [
+              "Nvidia struck a confidential 2020 deal with Chinese regulators to win approval for the $6.9 billion Mellanox acquisition, with two of seven conditions kept secret and the Israel technology clause undisclosed to investors for over three years.",
+              "Nvidia's chief counsel Tim Teter admitted to Congress that Mellanox technology was promised never to move to the U.S., preventing Americans from limiting what reached China.",
+              "Chinese state-controlled firms used Mellanox to link weaker export-approved Nvidia chips (like the banned H800) into powerful systems, training AI models such as DeepSeek and circumventing U.S. export controls meant to slow China's AI progress."
+            ]
+          },
+          {
+            "title": "3. Tech Industry Launches Shared AI Agent Standards",
+            "points": [
+              "Nvidia, Microsoft, OpenAI and Notion announced plans to create shared standards enabling AI agents to pass documents, instructions and working context between rival systems, simplifying user transfers.",
+              "The group will build on four existing standards including the Model Context Protocol (which links AI apps to external tools) and AGENTS.md (for coding instructions), letting one knowledge base serve multiple agents.",
+              "Users can transfer documents and skills between platforms, but providers retain control of conversation histories, memories and personalization data, potentially keeping users locked into platforms where they have built up months of personal context."
+            ]
+          },
+          {
+            "title": "4. Claude's Role in Advanced Mathematics",
+            "points": [
+              "Anthropic mathematician Levent Alpoge claims he and an unnamed colleague used Claude to prove the abc conjecture, a long-standing unsolved math problem, with finding the right mathematical definition as the key breakthrough.",
+              "Alpoge shared additional claims of using Claude to solve other famous conjectures including Roth, Mordell, Vojta and Zilber-Pink, plus the Generalized Riemann Hypothesis (the 1859 problem about prime number distribution).",
+              "Alpoge plans to publish his results soon, marking a potential shift in how cutting-edge mathematical proofs are discovered and verified."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Microsoft urges laws to halt dangerous AI",
+            "url": "https://elink640.dupple.com/ss/c/u001.QT9-cN0mZn-HYCKnMP3yhWtS15OZmF4EHk-SJz9hjXC0bGHYJhZ6UwEwAG5SbL2MrMw2vOEXX539hbR24VUluZiECcSYUrlXZI1-36noepb10satpKQTCI2l-S8CahUfhzTHVyUVK-STGzyVzH0ciJqCTCpIzcjBHi6wJ265VbC8_04tI7210TLWeTC1ttI1NTQl1wleHIvBil3xnpaPlmJc6l1lGkqVoPX6_7myZFk/4we/K8-h2wSkS6CP9_Nare9AmA/h8/h001.QXGe5YwWLpFrYb2T4zEXbvcK1WKGLPNeUwE-fSXDDmw"
+          },
+          {
+            "label": "Nvidia's secret deal with China",
+            "url": "https://elink640.dupple.com/ss/c/u001.QT9-cN0mZn-HYCKnMP3yhSHkoT-wpkQCkEmKaVtImf2XgZ4O6kvuySJlmgGDJod178kkqHH1_bAdoELCIwt6WN6HiYwleE4io1J2HaNd144GWrWUXtoRCH9m1PwHKNm986a7EsAfCCpai_kBHa1I74UC-P19Za2K4tUhwDm96Oc/4we/K8-h2wSkS6CP9_Nare9AmA/h9/h001.mZsd-kJrPInUcoouX--lTwNNpPdlRYqhbu6VCsGhnCI"
+          },
+          {
+            "label": "Tech giants plan a shared AI agent standard",
+            "url": "https://elink640.dupple.com/ss/c/u001.QT9-cN0mZn-HYCKnMP3yhQ0WY-7JYj8rH9JQHbTqzuoOquHfN9Mmrync7RkExIQKdBo-Q8_uahVZTvAxcAuJQEn-N5OhLypuaHS-vvXz4h-1Kg_2EywqO9gupOrfIeprcec3XlhoNeYEp6p1ZPwm8OCt75xQdf3E_Ax0CBQYV7EoL8uCmloWnSlLwN2GBXwcnIwyivbw1heknkQGQfUJ21F9SaDTM6OU6ex-RmQEAG0/4we/K8-h2wSkS6CP9_Nare9AmA/h10/h001.YrrfA3ZMbjXJwgTGL5jMHYg1fHucRg38hIwFDPGOnRg"
+          },
+          {
+            "label": "NYT sues SpaceX over Grok training",
+            "url": "https://elink640.dupple.com/ss/c/u001.i8ligEAMODugkGN-qAs51U7LnZ46HWNWz0NtbIJBiLUSjNToFg2ui4PPZPhhAajoiew6HIXpm6vFfhuvzU9Iw-V6rb0h2hL43iI97ZtefbeWLv26dsEINhEDFpSER9M0bPPTar2RtuTQj5hcBnm2-hNUz44sryDHxEk0M81ovUA/4we/K8-h2wSkS6CP9_Nare9AmA/h12/h001.OryZhM4IOw-z98FMHmVcMJSGWKZ2zhE7eF-f4hdKMGY"
+          },
+          {
+            "label": "Claude helps prove the abc conjecture",
+            "url": "https://elink640.dupple.com/ss/c/u001.QT9-cN0mZn-HYCKnMP3yhctJ16WOZ0QjQsD3oBqDyr6Jv3VrIL5pTTuaxy1tPkVhYTj4G8NdvvhMgqqiKUF_9L7M1iPV0elhlPomWo6C7iTFNUSEvw07HqCdKLIq4mDewJYnmCnuOp20Pxlrb19wju_IWlGYGy9pRSXglbKybWLvPTvNqWsmfQfiy2s_Zt6riUHEZoDX_PCNeRaAn3NdsPeR360c6qXE_rmNE-Mzz5I/4we/K8-h2wSkS6CP9_Nare9AmA/h13/h001.Z7BIcaFGcjuLgJ405lIL8-IL3_TQkjENWh7cQirHS4A"
+          }
+        ]
+      }
+    }
+  ]
+}
