@@ -1,0 +1,330 @@
+{
+  "batch": "tech-am",
+  "label": "Afternoon Tech",
+  "category": "tech",
+  "date": "2026-12-09",
+  "digest": {
+    "top_stories": [
+      {
+        "title": "Apple's Robotic HomeView Smart Display Targets 2027 Launch",
+        "points": [
+          "Apple is developing a HomeView smart display with a robotic, moveable arm and larger screen, aiming for consumer launch before end of 2027.",
+          "Device features a 9-inch rectangular screen on a rotating base, designed to move in an anthropomorphic way to feel 'friendly' as an AI assistant.",
+          "Will run an iOS 28 variant; possible preview at the June Worldwide Developers Conference (WWDC) pending internal approval.",
+          "Pricing still under consideration, estimated between $300 and $1,000."
+        ],
+        "covered_by": [
+          "TLDR (Tech)",
+          "Techpresso"
+        ],
+        "unique_angles": []
+      },
+      {
+        "title": "Google's Nano Banana 3 Image Model Launches with Layered Editing",
+        "points": [
+          "New image generation model splits flat images into separate, editable layers (background, objects, text) using named SVG (a format describing images as editable vector components rather than flat pixels) elements.",
+          "Supports transparency and lets developers update specific elements—like swapping products or changing text—without paying for a new full image generation call.",
+          "Preserves prior edits across revisions by recognizing individual objects and filling in hidden areas behind them, enabling iterative editing instead of starting over.",
+          "Improved multi-turn editing and object recognition over previous versions.",
+          "All outputs carry a hidden SynthID watermark and C2PA Content Credentials (metadata that proves an image's origin and edit history).",
+          "Enterprise API pricing set at $0.034 per image at 1K resolution, matching the prior Nano Banana 2.1 version."
+        ],
+        "covered_by": [
+          "TLDR (Tech)",
+          "The Code",
+          "Techpresso"
+        ],
+        "unique_angles": [
+          {
+            "newsletter": "The Code",
+            "point": "Positioned as a Figma-like (design tool) API workflow: developers can request an SVG and repeatedly reference/update named components in their own apps, cutting costs for image-heavy applications."
+          }
+        ]
+      }
+    ],
+    "by_newsletter": [
+      {
+        "newsletter": "TLDR (Tech)",
+        "items": [
+          {
+            "title": "AI Token Economics Shift to Verification",
+            "points": [
+              "OpenRouter (a marketplace for AI model access) processed 250 trillion tokens (units of text AI models process) in the final week of November 2026, up from 5.4 trillion a year earlier—a 46x increase.",
+              "Code generation now costs less than verification; developers are advised to allocate most of their AI budget to testing and validation rather than writing new code.",
+              "Autonomous agents (AI systems that operate independently without human direction at each step) are the biggest driver of this token consumption surge."
+            ]
+          },
+          {
+            "title": "Bitcoin's Post-Quantum Cryptography Challenge",
+            "points": [
+              "Bitcoin's security relies on the elliptic curve discrete logarithm problem (a math problem currently considered computationally unsolvable), which future breakthroughs or quantum computers could eventually break.",
+              "Migrating to a stronger signature algorithm would require everyone to rotate their cryptographic keys or risk losing coins—a massive ecosystem-wide undertaking.",
+              "Bitcoin needs the ability to deprecate old security schemes and adopt new ones on demand to survive long-term."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "The Code",
+        "items": [
+          {
+            "title": "Meta's Muse Ember 1.1 Undercuts Premium Small AI Models on Price",
+            "points": [
+              "Costs 30% less than Anthropic's Claude Haiku and OpenAI's GPT-4o Mini on input/output tokens, and 80% less on cached/reused prompts (useful for AI agents resending long context repeatedly).",
+              "Outscores Claude Haiku 5.5 on the Artificial Analysis Index, positioning it as a budget option for multi-agent systems."
+            ]
+          },
+          {
+            "title": "Running Local AI Models to Escape Token Cost Inflation",
+            "points": [
+              "Rising token costs are pushing engineers toward local models; Uber reportedly burned its entire 2026 Claude Code budget by April.",
+              "One engineer replaced his Claude subscription with the Qwen 3.8-27B model after it handled nearly all his infrastructure work; Inkling 2 Mini also passed private tests.",
+              "Key traits for a viable small local model: fits on one consumer GPU, uses quantization (storing numbers in fewer bits to reduce memory needs with minimal quality loss), can read images, and holds enough context for a full working session.",
+              "Single-GPU setups serve only one session at a time (slower than cloud-hosted models), so a request scheduler is needed to queue agent tasks instead of relying on expensive parallel cloud processing."
+            ]
+          },
+          {
+            "title": "Anthropic Restricts Claude from Breaking Cryptography",
+            "points": [
+              "Anthropic and OpenAI both found their models could discover weaknesses in widely-used encryption; Anthropic updated its usage policy to ban Claude from inventing new cryptography-breaking methods.",
+              "Developer reactions are split: some call the restriction an overreach that hampers legitimate security research, others say it's a necessary safety guardrail."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "Techpresso",
+        "items": [
+          {
+            "title": "CIA Shares Secret China AI Intelligence with Major US AI Labs",
+            "points": [
+              "CIA created a new internal unit to share intelligence on China's AI programs with OpenAI, Anthropic, Google, Meta, and xAI.",
+              "Move appears to conflict with Obama's 2014 and Biden's 2022 executive orders banning industrial espionage to benefit US companies.",
+              "Officials argue Chinese AI firms are state-controlled entities, making this different from traditional corporate espionage restrictions.",
+              "Congress has been notified of the initiative."
+            ]
+          },
+          {
+            "title": "US Indicts Chinese CEO Over $2.5 Billion Nvidia Chip Smuggling",
+            "points": [
+              "Chinese CEO indicted for allegedly running a $2.5 billion operation smuggling Nvidia AI chips via staged server shipments.",
+              "Scheme reportedly involved pressuring compliance staff to bypass export controls."
+            ]
+          },
+          {
+            "title": "Claude AI Helps Discover Possible New Dwarf Planet",
+            "points": [
+              "University of Toronto PhD student used Claude Fable 5.2 to search NASA TESS telescope images from 2019, 2022, and 2023 for a hypothetical 'Planet Nine.'",
+              "AI flagged a bright candidate object in under 5 hours; estimated 700–900 km wide (roughly one-third Pluto's size), nearly twice Pluto's distance from the Sun.",
+              "Object was matched to MIT's 'TESS TNO-2' study, and the student joined as a co-author on the resulting research."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    {
+      "newsletter": "TLDR (Tech)",
+      "subject": "Apple's robotic arm 🤖, Nano Banana 3🍌, tokens for verification👨‍💻",
+      "date": "2026-12-09T11:45:12+00:00",
+      "summary": {
+        "headlines": [
+          "Apple targets 2027 launch of robotic HomeView speaker with movable arm and larger screen, with possible June preview at developer conference.",
+          "Google releases Nano Banana 3 image model featuring transparency and layer support, with improved multi-turn editing and object recognition.",
+          "Token usage on OpenRouter surged 46x in one year, driven by autonomous agents; developers now spend most AI compute resources on code verification rather than generation.",
+          "Bitcoin faces cryptographic security risk as elliptic curve discrete logarithm (the mathematical problem protecting keys) becomes potentially solvable, requiring ecosystem-wide migration to stronger algorithms."
+        ],
+        "sections": [
+          {
+            "title": "Apple's HomeView Robotics Push",
+            "points": [
+              "1. Apple engineering teams aim for consumer launch before end of 2027; possible WWDC June preview pending approval.",
+              "2. Device runs iOS 28 variant and features robotic arm that physically moves the screen around.",
+              "3. New version will be larger than current HomeView model."
+            ]
+          },
+          {
+            "title": "AI Token Economics Shift to Verification",
+            "points": [
+              "1. OpenRouter processed 250 trillion tokens in final week of November 2026, up from 5.4 trillion in December 2025—a 46x increase in one year.",
+              "2. Code generation now costs less than verification; developers should allocate most token budget to testing and validation rather than writing.",
+              "3. Autonomous agents (AI systems that operate independently without human direction at each step) became biggest driver of token consumption surge."
+            ]
+          },
+          {
+            "title": "Bitcoin's Post-Quantum Cryptography Challenge",
+            "points": [
+              "1. Bitcoin's security depends on elliptic curve discrete logarithm—a math problem currently considered unsolvable, but future breakthroughs or quantum computers could break this.",
+              "2. Migration to stronger signature algorithm requires everyone to rotate their cryptographic keys or risk losing coins—a massive ecosystem undertaking.",
+              "3. Bitcoin must develop ability to deprecate old security schemes and adopt new ones on demand to survive long-term."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Apple pushes robotic HomeView speaker launch",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen"
+          },
+          {
+            "label": "Google Nano Banana 3 image model",
+            "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
+          },
+          {
+            "label": "Most tokens go to verification now",
+            "url": "https://ryanmccue.ca/writing/most-of-my-tokens-go-to-verification/"
+          },
+          {
+            "label": "Bitcoin's migration trilemma",
+            "url": "https://murmurationstwo.substack.com/p/bitcoins-migration-trilemma"
+          },
+          {
+            "label": "State of AI 2026",
+            "url": "https://openrouter.ai/state-of-ai/2026"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "The Code",
+      "subject": "🚀 Google's Nano Banana 3 is here",
+      "date": "2026-12-09T13:30:50+00:00",
+      "summary": {
+        "headlines": [
+          "Google's Nano Banana 3 splits images into editable layers, letting developers update text and swap objects without additional API calls by working with SVG-formatted components.",
+          "Meta's Muse Ember 1.1 undercuts Anthropic and OpenAI on price by 30% for input/output and 80% for cached prompts, outperforming Claude Haiku on benchmarks while targeting budget-conscious AI agents.",
+          "Anthropic restricted Claude from developing cryptography-breaking methods after models discovered vulnerabilities in widely-used encryption, sparking debate over whether the safeguard is prudent or overly restrictive.",
+          "Token costs are spiraling—Uber burned its entire 2026 Claude Code budget by April—pushing engineers to run small open models like Qwen 3.8-27B locally on consumer GPUs using quantization (storing numbers in fewer bits to reduce memory without losing quality)."
+        ],
+        "sections": [
+          {
+            "title": "1. Google's Nano Banana 3: Figma-Like Image Editing via API",
+            "points": [
+              "Splits flat images into separate layers for background, objects, and text with named SVG components that your app can reference repeatedly.",
+              "Request an SVG and update specific elements (copy, product swaps) without paying for another model call, cutting costs for image-heavy applications.",
+              "Developers can now iterate on generated imagery faster using the API instead of regenerating entire images."
+            ]
+          },
+          {
+            "title": "2. Meta's Muse Ember 1.1 Challenges Premium Small Models",
+            "points": [
+              "Costs 30% less than Anthropic's Claude Haiku and OpenAI's GPT-4o Mini on input and output tokens; costs one-fifth as much on cached/reused prompts (useful for agents resending long context windows on every call).",
+              "Outscores Claude Haiku 5.5 on the Artificial Analysis Index, making it a strong alternative for budget-conscious teams building multi-agent systems.",
+              "30% lower input cost + 80% lower cached-prompt cost creates significant savings at scale for agents processing repetitive requests."
+            ]
+          },
+          {
+            "title": "3. Running Local Models to Escape Token Inflation",
+            "points": [
+              "Alec Potluri (former AWS, now Capital One) replaced his Claude subscription with Qwen 3.8-27B after it handled nearly all infrastructure work; Inkling 2 Mini also passed his private tests.",
+              "Key traits of a sufficient small model: fits on one consumer GPU, uses quantization (fewer bits = less memory with minimal quality loss), reads images, holds enough context for a full working session.",
+              "Single-GPU constraint: local models serve one session at a time (slower than hosted), but a scheduler queues agent requests to avoid building workflows dependent on expensive parallel processing offered only by cloud providers."
+            ]
+          },
+          {
+            "title": "4. Anthropic Restricts Claude from Breaking Cryptography",
+            "points": [
+              "Both Anthropic and OpenAI revealed their models found weaknesses in widely-used encryption; Anthropic updated its usage policy to ban Claude from inventing new cryptography-breaking methods or solving encryption math.",
+              "Developer reactions split: some called the restriction \"an attack on us,\" worried about limiting legitimate research; others argued Claude is now too restrictive for valid use cases.",
+              "The ban reflects AI safety concerns but highlights tension between preventing misuse and enabling security research that could improve defenses."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Google's Nano Banana 3 Developer Guide",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.NH9KF4GoWlrG6bVA-B2EJc5HI2THLgeYmsOoM5E0hcECfb-Il_oGiNSyepaDjWbI9axFAPOMaEa1puTqH-hPXOC46svuUokyyRqnPgtkkh0QdiZj5R5ZsxtaoQd5SZ9YougtGpGbt9UcIKjouMkrqewSp-vcEqMyrM175UN5_V01lixDkQ7sCT5u4HgEz9XW4kzcF7a_dQnvtHuH6Rq8nYfgb4CvstLdOxuUut9pSfyF9JyT4IlFErOQusKvBZMWNrCHED22eIuO0I_n0mUm3OhEqUdjQkrOOa2taqVbDbc/4wf/XlvUo5MeRaW5xPVHAC3t7A/h4/h001.kvHM55pBArB14MuiBJNtLoQHQDzCV8opi2AZa2kjc8E"
+          },
+          {
+            "label": "Guide to Local AI Models for Every Budget",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.AtRzLqL3EQmRcf6rV4XqurfUThgThGIbYFq2GU1iJjyI41Lw7d61_0Gy9fDLQPcG4yIUFHd3EHDurFfygymF7K73g4XOq3BoT2cpP3gtsPcYNq_NVK-MirnsMfOpkTVBFoQjOvO3zpUWi577utuM3vMljQgRYw3U8-YmdHtl1bT8_R9xJYddhAblRDDbZvB6a-sCiLHQ5cJKKRVXnwznBV1PSoJwYelOhK0zCHdPQtfuDcWpMv1BQmvNJ1XtDkbxblZ7J3UWsCQyBIDovu_HipsuU3Nty1YPc9PlFmwAkO0/4wf/XlvUo5MeRaW5xPVHAC3t7A/h20/h001.nVWr7oF-YT5OGwnquFHwIPnvarSL47jCtz9KO3m5XCs"
+          },
+          {
+            "label": "How to Use OpenBot (GrokBot Alternative)",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.AtRzLqL3EQmRcf6rV4XqurfUThgThGIbYFq2GU1iJjwtZ7_Q2b6WrYkRL2h0fj4u2ofzxjCtPDCAWZS8zXG84njxhD905RUYPQLvKQ0P5qxwBjUN2VzmDcRt1KdA5iOg27vny1ULMAiO-lqiP0mKyUWSsZ0azgN4z7mCxhRboCC-R-R9EykBL2MHyLJtGBLvTy2ekz6vrJeB3ySc8FJEmPZfiwmhFiH0_6cIXtAlucBMRYKxx42AQIe2QZ52Mf6FCKt-xc-5hJOLq8bYrdlvDbaOAYQnGlQyiTQEIrssw0k/4wf/XlvUo5MeRaW5xPVHAC3t7A/h34/h001.L008zIxi51djxSbX6YAVs2FR8T6FJGPSsHgdZazHMM4"
+          },
+          {
+            "label": "Build Persistent Agents with LangChain",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.AtRzLqL3EQmRcf6rV4Xqum-jsZht4SYkxztgVekt5wBzwRHxCMTY0Pk6-dhfogS2giuBsNTi_pYGb6urvTOeo7ppEsAVpRbc4Oqz1gKIoT3TC6TERydpLBWhRcPdA-yUyk1dJKfXKBAxvJsuX7ypMjO_JX1meZnemH6y4Dk9LZ05C2C-nQiZNBCGUNX7Mglb761UNpDhKJdSn5w2hj0dfOdi8Pzylnv3ShCz02X_7QhSIySEbKS23zM6nncpqbkN8cce_eWiy_uZ-OjjvX4BvYJRtxXg3pSKNeiUpqERbOXXuVwwMvQrJUEAlr--XFHd/4wf/XlvUo5MeRaW5xPVHAC3t7A/h36/h001.WJtLua7Klyff5CSXJMslfda3ny-cljwGGGVk_Kq1SCs"
+          },
+          {
+            "label": "How to Fix Bloated Claude Code Setup",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.AtRzLqL3EQmRcf6rV4XqurfUThgThGIbYFq2GU1iJjziDsHrGpEbWG-CJeLosZdiGxuNRKWA8o7rJFuPsES2yZ1Tml3mZFEdcltrSarowTngZ0VTQe3pydADncXO8T8LIj-uJG8lHKo7ZJqViEpqHaA4glpW8rZdhHvYJbuu9FoE9FjpXb4o0asD5YJGWD6cWd1b941d2S9b5GShlSwHiKKrARzi3nuAYlQ2_KMy6cioMrogPDFAZdfRD04qZTRTtcI6u0HuZ3jfQf7VoznqjMce9Nb2BRKjplRE9EhgquI/4wf/XlvUo5MeRaW5xPVHAC3t7A/h37/h001.gX4p8-HxyJG8CKdiAOde4IebPNqrJX2oYO98evFzLNg"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "Techpresso",
+      "subject": "☕️ Google unveils Nano Banana 3",
+      "date": "2026-12-09T17:52:31+00:00",
+      "summary": {
+        "headlines": [
+          "CIA shares secret China AI intelligence with OpenAI, Anthropic, Google, Meta and xAI, breaking decades-old rules against industrial espionage but citing that Chinese firms answer to the state.",
+          "Apple develops robotic HomeView smart display with moveable arm for 2027 release, priced between several hundred dollars and $1,000, targeting AI assistant with anthropomorphic movement.",
+          "Google launches Nano Banana 3 image generator that separates images into editable layers for background, objects and text, with $0.034 per image enterprise API pricing.",
+          "US indicts Chinese CEO for $2.5 billion Nvidia AI chip smuggling operation through staged server shipments and compliance staff pressure.",
+          "Claude AI helped PhD student discover possible new dwarf planet in NASA telescope data in under 5 hours, estimated 700-900 km wide."
+        ],
+        "sections": [
+          {
+            "title": "1. CIA Briefing on China AI",
+            "points": [
+              "CIA created new internal unit to share foreign intelligence on China's AI programs with leading US AI labs including OpenAI, Anthropic, Google, Meta, and xAI.",
+              "Information sharing appears to conflict with Obama's 2014 and Biden's 2022 executive orders banning industrial espionage to help US companies.",
+              "Officials argue Chinese firms are state-controlled entities (unlike commercial competitors), making this case distinct from traditional corporate espionage restrictions.",
+              "Congress has been notified of the intelligence-sharing initiative."
+            ]
+          },
+          {
+            "title": "2. Apple's Robotic HomeView",
+            "points": [
+              "Device features 9-inch rectangular screen mounted on moveable arm with rotating base for 2027 release.",
+              "Apple aims to make robot display 'friendly' through movement characteristics and appearance, functioning as an AI assistant.",
+              "Potential reveal at June Worldwide Developers Conference; pricing still under consideration between $300–$1,000."
+            ]
+          },
+          {
+            "title": "3. Google's Nano Banana 3 Image Generator",
+            "points": [
+              "Key feature: splits flat images into separate layers (background, objects, text) for independent editing and movement.",
+              "Preserves prior edits across revisions by recognizing individual objects and filling hidden areas behind them; enables iterative editing instead of starting over.",
+              "Generates transparent backgrounds and SVGs; all outputs carry hidden SynthID watermark and C2PA Content Credentials (metadata proving image origin/edits).",
+              "Enterprise API pricing: $0.034 per image at 1K resolution, matching Nano Banana 2.1."
+            ]
+          },
+          {
+            "title": "4. Claude Discovers Possible Dwarf Planet",
+            "points": [
+              "University of Toronto PhD student Nolan Koblischke used Claude Fable 5.2 (an AI model) to search NASA TESS telescope images from 2019, 2022, and 2023 for hypothetical Planet Nine.",
+              "AI flagged bright candidate object in under 5 hours; estimated 700–900 kilometers wide (roughly one-third Pluto's size), nearly twice Sun distance from Pluto.",
+              "Object subsequently matched MIT's 'TESS TNO-2' study; Koblischke joined as co-author, demonstrating AI's emerging role in scientific discovery."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "CIA briefs OpenAI and rivals on China's AI",
+            "url": "https://elink640.dupple.com/ss/c/u001.QT9-cN0mZn-HYCKnMP3yhQaef6i08JVqfevH1xwmey6WpupVTBaLVjWthbmLwDKXHblZ22lcDbKTyDFNjYXySV7o4k2xfwrYAdiSRb_o_w6FHkPR4tvr2ZEfNkFEN8O67Eo6jgyjbNCmD1gi2IEFzrw8JTRn3_vWQJqzC71njFxK72MVPdc44QPpcRBMWBykHi_CbKxmEFkCK6BwsejPRA/4wf/SBAHnAViQ9-ddPfHWdY_IQ/h9/h001.qZJkI_SkWT11zNPbwO-DnD1Fn7E70VLPU0h0Itq1-tQ"
+          },
+          {
+            "label": "Apple makes progress on robotic HomeView",
+            "url": "https://elink640.dupple.com/ss/c/u001.QT9-cN0mZn-HYCKnMP3yhfUtBRKBbsdKBeh5RxGv6dUufNVRm1oQP7MuLnw9Uc0qdT6tvEc_f1RJElAhMBZTTWWwrsd7up3hC8tcW3bsq6iZ_wvy_t_4mgHVwrHlyBjnSBg2TEmxxxcY2dZc4HVi8I5_Y8qs2rzrN9CiysPPK-w/4wf/SBAHnAViQ9-ddPfHWdY_IQ/h10/h001.EvqtAT13HWgIh4rPuXXssFZ6PqnN28I7b_g9QvpuJG4"
+          },
+          {
+            "label": "Google unveils Nano Banana 3",
+            "url": "https://elink640.dupple.com/ss/c/u001.QT9-cN0mZn-HYCKnMP3yhSRlkiQq-z6DP1PCbIauZXEftYClGl-0wDuHtyhVE-pjcrxwLMadofZ4lUnyjocPdUF6gLSxMSKIQeeWJlDo4SaTHrQqhUQWEaWaAlgVBgdubwhqfPfArG5MubO8pDa9ARSTzTJjJ-NttK4YrQAl6ZY/4wf/SBAHnAViQ9-ddPfHWdY_IQ/h11/h001.7PD1qt6Prwb1MXWukLBz9UUWvXtjcMjJCgdL9ezGwms"
+          },
+          {
+            "label": "Claude helps spot a possible new dwarf planet",
+            "url": "https://elink640.dupple.com/ss/c/u001.dfQDrb0ik5EtdoOrlW1N2qnVn9NG6PUy2V4rb1HPamg5vGRKBDpt5y1xoo0BLLOEa9ep_ROnLci_jF9kzTeHpVbqWPMhamX3lP_X1dGDeuERk31hiGV1quFakpz25V2YMxQhTDR1YIMvVxnk6VhtbvVseFWFnOQh7kd-6ULJ2EUBQ0fqETJOl8zJOyxZKouJ4FyI6umPE7Yyx77p_SbME2fpQZ921bfpwZa0W0srBjJxO7Uvwer5_o8WSlQFggP1ZhbwvTRtif4HvmaWrx6GvQ/4wf/SBAHnAViQ9-ddPfHWdY_IQ/h12/h001.0WOBOKcdXpjamamLMC-Eiybf1DrWRjkMmFMY1hWPNC0"
+          },
+          {
+            "label": "US charges Chinese CEO over $2.5B Nvidia smuggling",
+            "url": "https://elink640.dupple.com/ss/c/u001.5-wdQ2MlRaGZ_6S42yjMxx1Xlx-McYN1pijzP6-uFkvAUGoVovH8NWS7PjTjilTVtNrrVg6sG6291oymibPbxfGBC_Q7-v7kdWISD_5U0-V-3xMzL-nIi8gGRFx3lfldzAdIzeq_8CVIZzk6-6X9tc0rC8eI-oJEs60YF5eJXFBWt-5po4YNGVU_KPSMRp-9O-Exl9hP8XK25hR4xaLQfus9cAYH8DSXi7uAzVQwBHk/4wf/SBAHnAViQ9-ddPfHWdY_IQ/h14/h001.iuC7Y1Sy0ufURr2Cu-CpR7v5-OSiMlxYGM_3cQc_Klk"
+          }
+        ]
+      }
+    }
+  ]
+}
