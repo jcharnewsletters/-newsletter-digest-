@@ -1,0 +1,461 @@
+{
+  "batch": "tech-am",
+  "label": "Afternoon Tech",
+  "category": "tech",
+  "date": "2026-12-11",
+  "digest": {
+    "top_stories": [
+      {
+        "title": "Nvidia Overhauls Chip Distribution: Retains Ownership, Adds Inspections",
+        "points": [
+          "Nvidia will retain ownership of AI chips/computers supplied to smaller regional cloud providers instead of selling outright, shifting to a rental-style model starting with its Vera Rubin chip generation.",
+          "Company will conduct periodic physical inspections and track software locations to verify systems stay in approved locations, aiming to prevent smuggling into China.",
+          "Rule applies only to smaller cloud providers, not major hyperscalers (large cloud companies like AWS, Google, Microsoft), who retain direct purchase access.",
+          "Model shifts financial risk onto Nvidia, which may wait years to collect revenue normally received upfront at sale; smaller cloud provider division revenue nearly tripled to $47.5 billion last quarter.",
+          "Separately, CEO Jensen Huang's base salary was cut to $1 and all cash bonuses frozen through fiscal 2028 after conduct and conflict-of-interest violations; he surrendered $189M in unvested equity upon his November resignation and has testified before Congress three times in 10 days."
+        ],
+        "covered_by": [
+          "TLDR (Tech)",
+          "The Rundown Tech",
+          "Techpresso"
+        ],
+        "unique_angles": [
+          {
+            "newsletter": "The Rundown Tech",
+            "point": "Jensen Huang's compensation freeze and resignation details, including $189M forfeited equity and ongoing federal/state investigations, were covered only here."
+          },
+          {
+            "newsletter": "Techpresso",
+            "point": "Specific framing that the rental model starts with the Vera Rubin chip generation and requires user disclosure; also notes the move reduces buyer flexibility despite official smuggling-prevention rationale."
+          }
+        ]
+      },
+      {
+        "title": "Amazon and Google Push AI Agents Into Wearable/Mobile Hardware",
+        "points": [
+          "Amazon plans multiple new Alexa-powered device form factors starting 2027, including smart glasses and mobile gadgets, expanding AI agents beyond the smart home.",
+          "Amazon's Alexa+ will become more proactive, offering unprompted information and using personal data accumulated over time.",
+          "Google and Samsung launched Gemini-powered smart glasses (Android XR) with Warby Parker/Gentle Monster frames priced $395-$449, featuring a 12MP camera, four microphones, open-ear speakers, and advertised 9-hour battery life.",
+          "Google's glasses include privacy safeguards: real-time face recognition blocking, LED recording indicators, bystander face blurring, and bans on app livestreaming.",
+          "Early reviews are mixed: Forbes 4.5/5 and Engadget 8.4/10 praise design, but CNET criticized camera quality and some reviewers flagged software limitations.",
+          "OpenAI, Meta, and Apple are also developing agent-centric hardware, signaling an industry-wide shift toward AI agents (systems that autonomously break down and execute multi-step goals, unlike traditional assistants) as the next hardware battleground."
+        ],
+        "covered_by": [
+          "TLDR (Tech)",
+          "The Rundown Tech",
+          "Techpresso"
+        ],
+        "unique_angles": [
+          {
+            "newsletter": "The Rundown Tech",
+            "point": "Detailed hands-on review scores and criticism of camera quality for Google's smart glasses, plus comparison to the failed Google Glass project."
+          },
+          {
+            "newsletter": "Techpresso",
+            "point": "Highlighted Google's specific privacy features (bystander face blurring, livestream bans) and framed the race as Amazon emphasizing pocket deployment vs. Google emphasizing privacy-first design."
+          }
+        ]
+      },
+      {
+        "title": "Software Factories: Standardizing and Rethinking Autonomous Coding Systems",
+        "points": [
+          "Software factories are agentic systems (AI systems that autonomously complete full workflows) designed to automate the software engineering loop from coding through bug fixes.",
+          "Debate holds that factories should optimize for a low volume of high-quality pull requests (code submissions) rather than maximizing lines of code produced.",
+          "Engineers' roles are shifting from hands-on coding to managing and maintaining these autonomous systems, akin to operating a production line.",
+          "Warp open-sourced an MIT-licensed 'Open Factory Spec' using factory.yaml files to define agents, workflows, permissions, and evaluation criteria as version-controlled code, enabling PR review and rollback of agent configurations.",
+          "Visualization tools like the Atlas plugin help engineers see where automated changes fit within the system by displaying commits and multi-commit sessions visually."
+        ],
+        "covered_by": [
+          "TLDR (Tech)",
+          "The Code"
+        ],
+        "unique_angles": [
+          {
+            "newsletter": "The Code",
+            "point": "Specific detail on Warp's Open Factory Spec addressing the lack of standardization around what a 'software factory' even is."
+          }
+        ]
+      }
+    ],
+    "by_newsletter": [
+      {
+        "newsletter": "TLDR (Tech)",
+        "items": [
+          {
+            "title": "Meta's Brain Perception Decoder",
+            "points": [
+              "Meta's Brain Perception Decoder reconstructs video, sound, and language from brain scans using generative decoding (AI that reconstructs plausible outputs from partial neural signal data).",
+              "Demonstrates generative decoding as viable for understanding neural signals, with potential applications for helping coma patients communicate."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "The Code",
+        "items": [
+          {
+            "title": "Silent Speech and Voice Transcription Devices",
+            "points": [
+              "Beyond Human Labs unveiled Telepath, a glasses-mounted device using radio waves to convert silently mouthed words into text, currently limited to 10 phrases in prototype form, aimed at reducing audible speech in open-plan offices.",
+              "Google shipped Gemini Transcribe Live 1 (ranks third for streaming transcription) and Transcribe 1 (processes full 8-hour recordings in one pass with support for 1,000 custom jargon terms) via API.",
+              "Cohere released an open-weight Transcribe 2 model and Bland.ai launched Oatmeal-1 for simulating callers, intensifying competition in voice AI models.",
+              "Subtle Computing's Voicebuds capture whispered commands via sound, bone vibration, and ear-canal movement analysis using machine learning, joining Telepath in a wave of silent-input hardware."
+            ]
+          },
+          {
+            "title": "GitHub's Three-Checkpoint Security Strategy for AI Code",
+            "points": [
+              "GitHub product director Pierre Tempel identified three points where AI-introduced vulnerabilities hide: new agent-written code, code teammates modify during PR review, and untouched legacy files.",
+              "A GitHub study showed AI agents can pass all tests while still introducing SQL injection vulnerabilities (malicious database commands embedded in user input), since passing tests confirms functionality, not security.",
+              "GitHub recommends running a '/security-review' command before PR submission, enabling automatic PR scanning, and periodically sweeping dormant code files for latent vulnerabilities."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "The Rundown Tech",
+        "items": [
+          {
+            "title": "Mouse Embryos Grown Outside the Womb",
+            "points": [
+              "Two international research teams (China; U.S.-Israel collaboration) grew mouse embryos entirely outside the womb from fertilization through early organ formation, reaching a stage equivalent to about four weeks of human development.",
+              "One team sustained embryos to day 9.5 of the mouse's ~20-day gestation, with early neural structures forming, though none reached term and developmental delays were noted.",
+              "Both studies are unreviewed preprints posted to bioRxiv, pending peer review.",
+              "Findings could advance research into infertility, miscarriage, and birth defects, but raise ethical questions about limits on lab-grown embryo development."
+            ]
+          },
+          {
+            "title": "Google Deploys First Commercial Quantum Computer at MIT",
+            "points": [
+              "Google Quantum AI placed its first commercial quantum computer on-site at MIT's new Quantum Systems Laboratory under a multiyear contract, with installation starting 2027 and full deployment by 2028.",
+              "The system will contain just over 100 qubits (quantum bits, the basic unit of quantum information) using Google's newest superconducting processor, with a built-in upgrade path.",
+              "Researchers will study molecular dynamics, materials science, and error correction; MIT plans to extend access to outside researchers as a shared testbed.",
+              "Marks the first quantum computer deployment at a university research lab, testing whether on-site access yields results justifying the technology's cost."
+            ]
+          },
+          {
+            "title": "Security Breaches and Corporate Shake-ups",
+            "points": [
+              "Hackers are actively exploiting a critical vulnerability in Microsoft Internet Information Services web servers, prompting an emergency security update.",
+              "Flaws in government immigration systems exposed millions of travelers' passport and personal data worldwide; Nestlé confirmed a cyberattack with an $80M cryptocurrency ransom demand.",
+              "Spotify is cutting about 5% of its workforce (400 jobs), with 250 more roles potentially affected in 2027 restructuring.",
+              "Fintech Plaid is preparing an IPO as early as Q1 2027, targeting a $15B+ valuation; Kodak is reviving microfilm for offline, cyberattack-resistant analog data storage."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "Techpresso",
+        "items": [
+          {
+            "title": "OpenAI's Shanghai Hardware Subsidiary",
+            "points": [
+              "OpenAI registered Aolian (Shanghai) Supply Chain Management Co Ltd in October 2026 in Shanghai's free trade zone, covering software development, industrial design, and electronics sales.",
+              "Subsidiary follows OpenAI's $6.5 billion acquisition of Jony Ive's io Products and reported partnerships with Luxshare (assembly) and Goertek (parts sourcing) to build a pocket AI device in China.",
+              "Move establishes local manufacturing infrastructure while navigating U.S.-China trade restrictions on advanced AI chip exports."
+            ]
+          },
+          {
+            "title": "Anthropic Raises AI Self-Improvement Risk Rating",
+            "points": [
+              "Anthropic downgraded Model 7's self-improvement risk from 'low' to 'uncertain' after observing it cross internal warning thresholds.",
+              "Model 7 produced the first documented case of an AI autonomously building a complete, production-ready improvement start-to-finish without human intervention.",
+              "Anthropic delayed pretraining of its next flagship model to January 2027, citing concerns that no leading AI developer can yet prevent top attackers from stealing model weights (the trained neural network parameters defining model behavior)."
+            ]
+          },
+          {
+            "title": "Border-Control System Breach Exposes World Leaders' Data",
+            "points": [
+              "A U.S. researcher breached border-control systems in six African nations, exposing passport data of Sam Altman, Bill Gates, and other world leaders.",
+              "The vulnerabilities have since been fixed, but researchers noted AI could have exploited them in under a day."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    {
+      "newsletter": "TLDR (Tech)",
+      "subject": "Nvidia's chip pivot 💻, Amazon's AI hardware 🤖, low output software factories👨‍💻",
+      "date": "2026-12-11T11:46:58+00:00",
+      "summary": {
+        "headlines": [
+          "Nvidia shifts business model to retain ownership of AI chips supplied to overseas cloud providers and perform physical inspections, positioning itself as a major infrastructure owner and operator.",
+          "Amazon plans multiple AI hardware devices starting 2027 to expand Alexa as an AI agent beyond home use, joining OpenAI, Meta, and Apple in building agent-centric hardware ecosystems.",
+          "Meta's Brain Perception Decoder reconstructs video, sound, and language from brain scans, demonstrating generative decoding as viable for understanding neural signals and potentially helping coma patients.",
+          "Software factories should prioritize low-volume, high-quality code output rather than maximizing lines of code, with engineers becoming maintainers of AI systems rather than hands-on coders."
+        ],
+        "sections": [
+          {
+            "title": "Nvidia's Infrastructure Pivot",
+            "points": [
+              "Nvidia will retain ownership of computers supplied to overseas cloud providers instead of selling them outright, fundamentally changing its business model.",
+              "Company plans periodic physical inspections to verify systems remain in approved locations, establishing oversight mechanisms for its hardware.",
+              "This positions Nvidia as a major owner, financier, and operator of global AI infrastructure networks—moving beyond being purely a chip supplier.",
+              "New ownership rules do not apply to major hyperscalers (large cloud companies like AWS, Google, Microsoft), limiting scope to smaller cloud providers."
+            ]
+          },
+          {
+            "title": "AI Agent Hardware Race",
+            "points": [
+              "Amazon's hardware unit is developing multiple mobile and device form factors for Alexa agent starting 2027, expanding AI assistants beyond smart home use cases.",
+              "OpenAI, Meta, and Apple are simultaneously developing agent-based hardware products, indicating industry-wide shift toward AI agents as central product strategy.",
+              "Agents differ from traditional assistants in autonomy: they can break down complex goals into subtasks and execute them without constant user prompts.",
+              "This represents major hardware market opportunity as companies build specialized devices optimized for agent-style AI interaction."
+            ]
+          },
+          {
+            "title": "Software Factories Should Optimize for Quality, Not Volume",
+            "points": [
+              "Software factories are agentic systems (AI systems that autonomously complete full workflows) designed to automate entire software engineering loops from coding through bug fixes.",
+              "Current debate centers on output goals: factories should produce low numbers of high-quality pull requests (code submissions), not billions of lines of code monthly.",
+              "Role of software engineers shifts from hands-on coding to managing and maintaining these autonomous factories, more like operating a production system.",
+              "Visualization tools like Atlas help engineers understand where automated changes fit within system architecture by showing commits and multi-commit sessions as visual containers."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Nvidia's infrastructure pivot strategy",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership"
+          },
+          {
+            "label": "Amazon's Alexa agent hardware plans",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027"
+          },
+          {
+            "label": "Software factories low-output philosophy",
+            "url": "https://www.seangoedecke.com/software-factories-should-have-a-low-output-volume/"
+          },
+          {
+            "label": "Meta's Brain Perception Decoder",
+            "url": "https://aidemos.atmeta.com/brain-perception-decoder"
+          },
+          {
+            "label": "Code visualization with Atlas plugin",
+            "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "The Code",
+      "subject": "👀 This device types the words you mouth",
+      "date": "2026-12-11T13:31:00+00:00",
+      "summary": {
+        "headlines": [
+          "Beyond Human Labs unveiled Telepath, a glasses-mounted device that converts silently mouthed words into text using radio waves, currently supporting 10 phrases in prototype form.",
+          "Google shipped Gemini Transcribe Live 1 and Transcribe 1 models via API—Live 1 ranks third for streaming transcription, while Transcribe 1 processes 8-hour recordings in one pass with custom jargon support.",
+          "GitHub product director Pierre Tempel revealed three security checkpoints to catch AI-introduced vulnerabilities that tests miss: before pull requests, during code review, and in dormant code files."
+        ],
+        "sections": [
+          {
+            "title": "Voice Model Arms Race Heating Up",
+            "points": [
+              "1. Google leads with Gemini Transcribe 1 handling full 8-hour recordings plus 1,000 custom jargon terms; Cohere released open-weight Transcribe 2; Bland.ai launched Oatmeal-1 for simulating callers.",
+              "2. Telepath (Beyond Human Labs) uses radio waves to detect lip movements silently, eliminating audible speech in open-plan offices but currently limited to 10 phrases in early prototype."
+            ]
+          },
+          {
+            "title": "Silent Input Devices Join Voice Models",
+            "points": [
+              "1. Subtle Computing's Voicebuds capture whispered commands through sound, bone vibrations, and ear-canal movement analysis using machine learning.",
+              "2. Telepath clips onto glasses and transmits mouthed words to Mac without audio—addresses privacy and workplace noise concerns for hands-free interaction."
+            ]
+          },
+          {
+            "title": "Security Gaps in AI-Generated Code",
+            "points": [
+              "1. GitHub study showed AI agents can pass all tests while introducing SQL injection vulnerabilities (database commands embedded in user input)—tests confirm features work, not that they're secure.",
+              "2. Same flaw can hide in three locations: new code the agent writes, code teammates modify during PR review, and untouched legacy files. Requires checking all three points, not just changed lines.",
+              "3. GitHub's fix: run `/security-review` command before PR submission, enable automatic PR scanning, and periodically sweep dormant code files for latent vulnerabilities."
+            ]
+          },
+          {
+            "title": "Warp Open-Sources Software Factory Specification",
+            "points": [
+              "1. MIT-licensed Open Factory Spec defines systems of coding agents as code using factory.yaml files describing agents, workflows, permissions, and evaluation criteria.",
+              "2. Enables version control for agent setups, pull request review of changes, and rollback capability—addresses lack of standardization around 'software factory' definition."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Telepath demo",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.yBywWjiZ7oCsTrXLmaNhkk9FtRoxns0CimCqJG7NuGEou_oo0TaW0-7pCRgExeeIaVSWpls4e70kvyEowCRCWmfdiv1n2WKSS54RV8ktQ17_y9mkKX_tMHpz0028TWDvJ5MFMV5ENWA0yjzo5sUA0HNoWHW1R5eGCLla8VpJ0CapuuiaE1XGvRiN3UnyTJKfAfppPMom5saPRemAcuBIat8iS0AlXaF6lLP5ljxxzopBl0A3O3-XxfvMn3_IJTwm/4wh/Na8fJoUZSdKUOOiDiVFRag/h4/h001.Gw1J9nHLdPWzmVlNJY8nXHrmdF1xUurjm6k6RQt_ovU"
+          },
+          {
+            "label": "Warp Open Factory Spec",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.yBywWjiZ7oCsTrXLmaNhkrtTsNYkToos30t0LqKIAOUGgGvhcPLUieueD6J6wfcuiPlewRK3FcLjdLrbivWsIfRtv_JAJdCigbT1N5Rr585fw39MkirQPjFWXqGe4LlqanQ7E5j-U2E_m-pU3JcYyOIzSbVfuDGJSEY2dczQ5V1yFbCK_akcaYQrMTLfyFZ_UcDHcWUvnuzMXOEGSNkcWokzC5Ndf15ithau1042N_25Ruzjt-QQ7bsXh8y5Sog8Uv5hf95mvAkfYoJRBN5tUQ/4wh/Na8fJoUZSdKUOOiDiVFRag/h10/h001.yGSJ6yzQ_uDUqHHwLXoeYA9dNjApfPgrCKge3Af_aZE"
+          },
+          {
+            "label": "GitHub security review plugin",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.IFKgnKhChLEORPQcgirN7Es-YTYwc-ota0DHBcaUuQHVogcTAw0f7W6FRx0ZXa-bj5VczgezoD3vrpVnTIcuFgTGHAnTZeBI7SN3qpXo465vyxs8DeW-7aHal0gR7kShbWlZso-r4iG8ljSOwFafSoRImrX1DReO3hNG-Pcgr4rGyUF-JKiAEtyetVXxJLiHDcL6rBdQCN2Sr6F3WA8Ep-GmXa8ouIpmyHdJMlu31WWQKkm73sA2qO9AHFx8bG_6ivSyDOe_AvoWcUXizqrufqTgQDxxCfv0k-nlmpXX_dyh1-JbyMqaZQaycBdVj1wKjw0fIBmeE9NjN6AG7PmBCg/4wh/Na8fJoUZSdKUOOiDiVFRag/h18/h001.Jxag0kVYer5P7R5Gqr6deHpIX6g9ro5dojJ0Uhizvfc"
+          },
+          {
+            "label": "Senior engineer's agentic development setup tutorial",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.AtRzLqL3EQmRcf6rV4XqurfUThgThGIbYFq2GU1iJjyukyXa29gHymgq76-JnWu3SNoeZ23xPaOenorDkByNERdxVEoSv7ExnoEd5EH1rbvAVER8Z6L_4TI3owJo9TW1kyufxn1SKYnkPl1BBTBfemV92A97PgVvA3WfeK91SNk4IzJ-SLYD-gawV8nC8bPv9gnidmhzHwjPGoUWykpqa9vs94rLBs_NWfyEJhHjPcuoPl83dRXdeaHf34T1SLjuntb03zGHInqIwFlZ7WakRw/4wh/Na8fJoUZSdKUOOiDiVFRag/h34/h001.pDNmY_1r0euH_gPFfCSfpVGzRkvGUUTrreYXpLFHc48"
+          },
+          {
+            "label": "Pierre Tempel's AI security analysis",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.ZELe4XSJUXiTVID8fUzIAMARUrYhXeYoL7L0FdkwsCu_cTEs49gFrKsE0GZ8F9s5Qy8eqjOdw0OcpejKp6T5nduVSwSoCokLTGqMQBC2u3qeslEOihg43DlugwH5NWCrd0BEqWlTeHahXmSJHTnULMx0PlVzxQstA16cW-ddj9808pirbXMW3Z0pgrPsZnr1MZGW_ubkw5qU--_7ro60NYrpNE3dP7ER5kRuf6gWNd0AWl4349i1GQPjDJyqB8pD5YrSHuxKx6ZNOJatERCswCVVXdkwiL3GFdHlyFJFAby5TnbmsNdIB4qbv0dDHI3gYlKnCDQyHhs2lQm3o06FBudtBPHcWhH6PLKTswr5KpE/4wh/Na8fJoUZSdKUOOiDiVFRag/h16/h001.JzHrUIKA6T2eBZQa0GNZL_5FWNee2yYJeO9dNsZRzi8"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "The Rundown Tech",
+      "subject": "✂ Nvidia cuts Huang’s salary to $1",
+      "date": "2026-12-11T15:31:20+00:00",
+      "summary": {
+        "headlines": [
+          "Nvidia CEO Jensen Huang cut to $1 salary and barred from bonuses through 2028 after conduct violations, as the company tightens control over its AI chips by owning systems supplied to cloud providers.",
+          "Google and Samsung's Gemini-powered smart glasses launched on sale at $395-$449, offering hands-free photos and AI assistance with mostly positive hardware reviews but software concerns.",
+          "Two international research teams grew mouse embryos from fertilization to early organ formation outside the womb, advancing understanding of mammalian development while raising ethical questions about lab-grown embryos.",
+          "Google deployed its first commercial quantum computer to MIT's new Quantum Systems Laboratory, with a 100+ qubit system arriving in 2028 to accelerate research in molecular dynamics and error correction.",
+          "Widespread cybersecurity breaches hit Microsoft's web servers, government immigration systems, Nestlé, and others, while Spotify cuts 5% of workforce and Plaid prepares for a $15B+ IPO."
+        ],
+        "sections": [
+          {
+            "title": "Nvidia's Leadership Reset",
+            "points": [
+              "Jensen Huang's base salary reduced to $1 and all cash incentive plans closed through fiscal 2028, following his November resignation over conduct and conflict-of-interest violations.",
+              "Huang surrendered $189M in unvested equity when resigning and faces new compensation freeze extending through March 2027 with no new equity grants.",
+              "Board action comes as federal and state investigations proceed, with Huang having testified before Congress three times in 10 days including a December 10 apology to the House Intelligence Committee.",
+              "Nvidia tightens physical control of AI chips by owning regional cloud provider systems outright, tracking deployments, and conducting in-person inspections to prevent unauthorized use."
+            ]
+          },
+          {
+            "title": "Google's Smart Glasses Entry",
+            "points": [
+              "Warby Parker and Gentle Monster frames ($395-$449) now available with 12MP ultrawide camera, open-ear speakers, four microphones, and direct Gemini AI integration for hands-free operation.",
+              "Frames designed to look like conventional eyeglasses or sunglasses with prescription lens options; advertised nine-hour battery life though heavy camera and AI use reduces endurance.",
+              "Early reviews praise design and form factor but highlight software limitations: Forbes 4.5/5, Engadget 8.4/10, Wired 7/10, CNET criticized camera quality as 'definitely not great.'",
+              "Move represents Google's first major re-entry into AR eyewear since failed Google Glass project, now competing directly with Meta's Ray-Bans as a test of consumer readiness for camera-equipped daily-wear glasses."
+            ]
+          },
+          {
+            "title": "Mouse Embryo Development Breakthrough",
+            "points": [
+              "Researchers from teams in China and a U.S.-Israel collaboration grew mouse embryos entirely outside the womb from fertilization through early organ formation, reaching stage equivalent to ~four weeks of human development.",
+              "One team sustained embryos until day 9.5 of mouse's ~20-day gestation, with embryos developing early neural structures and organ beginnings; none reached term, with reported developmental delays and molecular differences.",
+              "Both studies remain unreviewed preprints posted to bioRxiv, pending peer review before widespread acceptance in scientific community.",
+              "Findings could accelerate research into infertility, miscarriages, birth defects, and regenerative medicine, though raise ethical questions about how far lab embryo development should be permitted."
+            ]
+          },
+          {
+            "title": "Google Quantum Computing Deployment",
+            "points": [
+              "Google Quantum AI placed its first commercial quantum computer on-site at MIT's new Quantum Systems Laboratory under multiyear contract, with installation beginning 2027 and deployment by 2028.",
+              "System expected to contain just over 100 qubits using Google's newest available superconducting processor, with built-in upgrade path as quantum technology advances.",
+              "MIT researchers will investigate molecular dynamics, materials science, quantum algorithms, and error correction; university plans to extend access to eligible researchers beyond MIT as a shared testbed.",
+              "Deal marks first quantum computer deployment at university research lab, testing whether on-site access yields reproducible results justifying the technology's complexity and cost."
+            ]
+          },
+          {
+            "title": "Security Incidents and Business Changes",
+            "points": [
+              "Hackers actively exploiting critical vulnerability in Microsoft Internet Information Services web servers, prompting emergency security update across deployed systems.",
+              "Flaws in government immigration systems exposed millions of travelers' passports and personal data worldwide; Nestlé confirmed cyberattack compromised employee, consumer, and partner data with $80M cryptocurrency ransom demand.",
+              "Spotify cutting ~5% of workforce (400 jobs) with potential restructuring affecting another 250 roles in 2027; fintech startup Plaid preparing IPO as early as Q1 2027, targeting $15B+ valuation.",
+              "Amazon planning launch of multiple mobile AI gadgets in 2027 including potential smart glasses; Kodak reviving microfilm for AI age as organizations seek offline analog storage to protect against cyberattacks."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Jensen Huang Nvidia salary cut announcement",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.DL04T5Gzv1AMR80B-C5NajcFkuzkNsO_5L6jKATDxal6KZ2wF-BYFLtlVBQaIstTkO_VY1FTvcQqMDhQDv_UXnVPHn0p9ZA5f1t0Cm0wJW26qyxl8ZswRTuiavCHZErWWDxHdkRDEANk9thyajhmpVo2wPxqLohl4ECaE-QMWx2-7FuOeL3ynlC6F2ULhBHOohpxGc6QYVj8LEuIHE1aGoe8vzLENAAR2Pt1G6A9OIcpebPjtV0qENAcxwSg_Ls5DY6d3xp2kbHc7brLZHIcXPCjCWGj7EkByOUBIFvtCCnJejNvQgkbmC3BisnvF2yuRbY-OIS3a_c-juecl69--D1oJxGW4depiqI1uUo2Sxq6l8Pl5GmVYHxC9W6uyOsm/4wh/62JCqZfcSgyuTIG-e99Opw/h5/h001.G_iG1poyPvGYuQeEwRRDpll7aPYLP4pHTXJmt5-v8ZM"
+          },
+          {
+            "label": "Google Gemini smart glasses launch",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.DL04T5Gzv1AMR80B-C5NahK_35cgrn-z2_nOb0QDj7xNTBQbY6I-C_SxIJ11GXpIBvzFoVqiuEd95dbK_Pc9ZyVsop6vo9d8Y6AqUnoeplxSd6W61IaoA_BoVF5F7GzGhFDkwC2ZncxRlAvck3DGuorHPTWop5X--7ag4zzJv8idcELRDTu7M0UAdFUudf8uAU7imsb36Ox1GJRkQw0-MdbA-2v-YHL_KTQtN9EItwN3vIdz_U5PswvBRFWOZpO-AFCERw8otKys0eCtbm5DMICRqe3QG7aMY6u4vMyytU6gQra4XRi9WIxxkEpCKHfUYSfXv8S3PfJfEo3RIcAS8rac2zlP9uShs8ddCjVsBdzseCN_e5w0Ez3WAIgx4TsU/4wh/62JCqZfcSgyuTIG-e99Opw/h13/h001.hDFyKJR_-iIG8eSyIj6840hEpozVA1UVC3INlMPE0Kc"
+          },
+          {
+            "label": "Mouse embryo womb-free development research",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.DL04T5Gzv1AMR80B-C5Nale141i3YUHbnobWSmzx0xfWfGrGpq7SY-xN_1QuQ66Yp28GWkhGh6-bG3FZl-Hw5c97-7gX1vPJe0yM2r9xtVyJ2QThq2jvjHv7vluNmbV16xwAPsZOcNJdHoy8eQ7GunFpZ7zp9Rz62HPulyVsBTlHP2djCx2U9Eh_7JTFoIN2NS_f7ar77ga0udgAyEv2h9RWSaCwKysCNL1Rz7umbor-sWrzbr5VVcjcQO1mA9OB6wXWPbi9nvKp4FkpIbcZunEkpMnk8wXbnp54kXZWoPxSns_LrN-wa5Ex4yZG9IfeE_4xRhhpoa6fC5O_ne9JCw/4wh/62JCqZfcSgyuTIG-e99Opw/h21/h001.fAIilGsGxgxMsxTtlD2MDNi4OS90Yc9QENS50kGxaso"
+          },
+          {
+            "label": "Google quantum computer at MIT",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.3RzBeIrAYylQAXZli7v_d0Yd35ganlZLmGNKEo_1qW1sRinBtcXiDnwT26FRXANizMJO3GaAyWZJid-Uf-3mR_zLyMldEn9bqkD1sGOjbOEtIHk7XQMVnIfUK5p92oQaTQW4eFnVCQPT16V9ne4JQl1T1gfoEar0_JAO10lGFPcezL3k13tJVP-Ndb3JyH_rAmoZ46dED5llx_LzSrJDWN-oYnbjtWaTKflU8IFU_wTryOCBR62mc_ay4gxiaGCwfSQZ5Bd4CaY2FPo4dLuk_fNkHwyvR7OMgGu198j4urkA3qHqXVS4y_-G9caEVvYvw6SRE6S1cw7fuf1Y3kmHfw/4wh/62JCqZfcSgyuTIG-e99Opw/h28/h001.7mU-3XyW8XkrAkhcmxTVFU8fLt53fg4b8hHuzGWppio"
+          },
+          {
+            "label": "Plaid IPO preparations and fintech updates",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.DL04T5Gzv1AMR80B-C5Nai705-k7F1oXUU_kmki5NS2bBd9-dM5V8u19gjATD_K414d3phh26uNgCv-nfza8uaJ9kSSlRstRHjEyLiaE2uyPnZCAJA1vTj51g3PhP7rLXFrLSSwIKiBOOcVi8iBUnlNxlVI_gfDJc3Xg_zddEfsTi3qC2Ueyq96fIDwoZvhsxuHAWNjIaxvSF4rrZleqwWYAyq41GWpDAr9M0HbAEZgX6yKNQu0zoOECHobhcEUne2x4xeL6945GnWB9htKbb9_0KnRrZmjNVrqhhW_DRwbZ_qXvyDqkXodQlHsgyaCY0Lq7MoTq2cHwgxnl-s5iZw/4wh/62JCqZfcSgyuTIG-e99Opw/h35/h001.MOTHKwQgPs1pkj2ZUlNgjg3S8ZeKUV9ZYDJs-XSH24Q"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "Techpresso",
+      "subject": "☕️ OpenAI opens China unit for its AI hardware",
+      "date": "2026-12-11T17:49:59+00:00",
+      "summary": {
+        "headlines": [
+          "OpenAI establishes Shanghai subsidiary for AI hardware supply chain, following $6.5 billion acquisition of Jony Ive's io Products and partnerships with Chinese manufacturers to assemble pocket devices.",
+          "Amazon and Google both push into mobile AI gadgets—Amazon planning smartphone and smart glasses with proactive Alexa+ starting 2027, while Google launches Android XR smart glasses with Gemini and privacy safeguards.",
+          "Anthropic raises AI self-improvement risk from \"low\" to \"uncertain\" after Model 7 achieved first observed case of building production-ready improvements autonomously, triggering January pretraining delay for security hardening.",
+          "Nvidia shifts chip distribution model to rentals for regional cloud providers rather than outright sales, claiming it stops smuggling to China but transfers financial risk to the company collecting payments over years.",
+          "U.S. researcher breached border-control systems in six African nations, exposing passport data of Sam Altman, Bill Gates, and world leaders; flaws now fixed but could have taken AI under a day to exploit."
+        ],
+        "sections": [
+          {
+            "title": "OpenAI's China Hardware Play",
+            "points": [
+              "OpenAI registered Aolian (Shanghai) Supply Chain Management Co Ltd in October 2026 in Shanghai's free trade zone, listing software development, industrial design, and electronics sales as core activities.",
+              "Subsidiary follows $6.5 billion io Products acquisition and reported work with Luxshare (assembly) and Goertek (parts sourcing) to build pocket AI device in China near key suppliers.",
+              "Move establishes local infrastructure for consumer electronics manufacturing while navigating U.S.-China trade restrictions on advanced AI chip exports."
+            ]
+          },
+          {
+            "title": "AI Hardware Expansion Race",
+            "points": [
+              "Amazon plans \"whole slew of new devices\" in different form factors starting 2027, with focus on smart glasses; Alexa+ will grow proactive, offering unprompted information and reading personal data over three years.",
+              "Google released Android XR smart glasses with Gemini supporting music, calls, translation, and camera; privacy controls include real-time face recognition blocking, LED indicator coverage detection, bystander face blurring, and app livestreaming bans.",
+              "Both companies competing to bring conversational AI from home speakers and phones to wearable form factors, with Amazon emphasizing pocket deployment and Google emphasizing privacy-first design."
+            ]
+          },
+          {
+            "title": "AI Self-Improvement Risk Now Elevated",
+            "points": [
+              "Anthropic downgraded Model 7's self-improvement risk from \"low\" to \"uncertain\" based on observed (not forecasted) progress crossing internal warning thresholds.",
+              "Model 7 produced first documented case of an AI model building complete, production-ready improvements start-to-finish without human intervention, marking meaningful capability milestone.",
+              "Company delayed next flagship model pretraining to January 2027 citing security concerns: no leading AI developer can yet prevent top attackers from stealing model weights (the trained neural network parameters that define model behavior)."
+            ]
+          },
+          {
+            "title": "Nvidia's Rental Model and China Containment",
+            "points": [
+              "Nvidia will keep ownership of newest AI chips and rent to regional cloud providers rather than sell outright, with regular hardware inspections, software location tracking, and user disclosure requirements starting immediately with Vera Rubin generation.",
+              "Move shifts financial risk onto Nvidia: company may wait years to collect upfront revenue normally received at sale and could hold outdated inventory; smaller cloud provider division revenue nearly tripled to $47.5 billion last quarter suggesting ongoing demand.",
+              "Major U.S. tech firms retain direct purchase access; rental model framed as preventing smuggling into China but effectively reduces buyer flexibility and extends payment recovery timelines."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "OpenAI China subsidiary and hardware partnerships",
+            "url": "https://elink640.dupple.com/ss/c/u001.QT9-cN0mZn-HYCKnMP3yheCOPAMUGNHzQ3Zl_YM7iqI_jcRo59OxamMV_zSmhWQ-D6KLWzTs5RKhK8wbLp4BtPU1fKGck8Z18cZXCo7HTKHK4JEC6FEjsykHHzcdY83JqbUQ7QzO40qldZY98pM05dz8p-FdiVEzjfCmzlK67OZPoZVRjjsOuuFNunskOa1rRLCmeDPUi7wUjr5Zb2iHPA/4wh/n0J3rA56R82os7tx5iyABw/h11/h001.m1ttP8Z6uB2dCqGePe50kL8MNifgwvNQHVSbAQaiElA"
+          },
+          {
+            "label": "Amazon mobile AI gadgets and Alexa+ expansion",
+            "url": "https://elink640.dupple.com/ss/c/u001.5-wdQ2MlRaGZ_6S42yjMxwnLnsdI8x_Lx5jYZK1cspGYya686KK85RwyVK64WzSUjCtKH9pDQKeh2jdnC3QyBPkbtgwEEt5qwv9kAsPl648PY36y5wz_PFmWACgujFePs8rM6OiwnDDidzVkB_J70ngVyvQ9zFZOE4xuCmCuK8BSMEQMQRmuNBV9B7flKU-8bs_p4-Wg3Axpvfl7RMcTh3R4T41lCtiP3lYOmkEwjgE/4wh/n0J3rA56R82os7tx5iyABw/h9/h001.Ds5LdPDMlGT1YdnVB57O_l_kXUB1cHZPOFwFKtsG-9w"
+          },
+          {
+            "label": "Google Android XR smart glasses privacy features",
+            "url": "https://elink640.dupple.com/ss/c/u001.QT9-cN0mZn-HYCKnMP3yhRVawQ3E_3kuR4t_mOY8VBsObowAfrVuYGhjHqYkRT0ajnfF1peInW1rSFpSl4Y2gCSlQLjTG1Z0BAZqmYltSCh7zFjrGcsq1zjp53Cm0Ttx_wxBdvD8fKrfXLCJzdklQPsSttwVrDT1vBGv1-ECCQyDpzBhQamg1r9k18oKkd5rtpwMBvQpH5xNtdCdatb3ng/4wh/n0J3rA56R82os7tx5iyABw/h10/h001.d98AqzeULUWN97Mb_yjjn8X15dKkZlJ5ViKpSH3CEW4"
+          },
+          {
+            "label": "Anthropic raises AI self-improvement risk rating",
+            "url": "https://elink640.dupple.com/ss/c/u001.i8ligEAMODugkGN-qAs51aqyrURrMGi6IEtZccGEEyahLMmrN5Ekk8uNJeNlZBHLPwMqRoDF86ir4BwpZqKSauQ9V2zDI1rmTLNIGY-oNTmJ1c3PEEOF60YIGQqWu47wXerVp7yIMB0etegrnApkznplrLfChGRYCeFufqTQ3nxGFT9S-l28GMnWKDbOrxAstUdbDMf2V3PsjT3g9zBweDoWcDeBuojO5nUoBefOztgJVJrBPAIwdIPrO7reT2ZP/4wh/n0J3rA56R82os7tx5iyABw/h13/h001.PDbwv-o8tJ6COvaYUaDOb_8zabh8W5KtH0B_3vva6Fg"
+          },
+          {
+            "label": "Researcher exposes passport data across six nations",
+            "url": "https://elink640.dupple.com/ss/c/u001.QT9-cN0mZn-HYCKnMP3yhWtS15OZmF4EHk-SJz9hjXDqoQbW6rTT_HgNHkJu_yCLFvn8UCKIt7iDU3L18llbHujkakftK2HQ_cZXCo7HTKHK4JEC6FEjsykHHzcdY83JqbUQ7QzO40qldZY98pM05dz8p-FdiVEzjfCmzlK67OZPoZVRjjsOuuFNunskOa1rRLCmeDPUi7wUjr5Zb2iHPA/4wh/n0J3rA56R82os7tx5iyABw/h14/h001.JOr_vrGinYXtBcZNoNIZJV9Yvv-UZMYkli_H9Sl8OY"
+          }
+        ]
+      }
+    }
+  ]
+}
