@@ -1,0 +1,191 @@
+{
+  "batch": "tech-am",
+  "label": "Afternoon Tech",
+  "category": "tech",
+  "date": "2026-12-13",
+  "digest": {
+    "top_stories": [],
+    "by_newsletter": [
+      {
+        "newsletter": "The Code",
+        "items": [
+          {
+            "title": "Why Agents Guess and How to Fix It",
+            "points": [
+              "AI agents inconsistently interpret business metrics (like 'signup') because they only see raw database tables without context, leading to conflicting answers across tools",
+              "A semantic layer (a centralized system where teams define metrics once as code) like Cube fixes this by giving all agents—Claude Code, Codex, Cursor—the same definitions to query",
+              "Developers install Cube's plugin (includes 9 open-source skills) in each agent via '/plugin install cube@cube', sign in once, then verify all three agents give matching answers to the same question"
+            ]
+          },
+          {
+            "title": "Defining Metrics with Version Control",
+            "points": [
+              "Each business metric lives in a YAML file (a human-readable data format) in the repo, so changes go through pull requests and code review instead of ad-hoc dashboard edits",
+              "Developers edit metrics in an isolated development mode, then run 'cube validate' in CI (continuous integration, automated testing before deployment) to catch broken definitions",
+              "Teams can have Claude Code draft YAML edits on a development branch, validate them automatically, and commit—removing manual work from metric updates"
+            ]
+          },
+          {
+            "title": "Automating Metric Maintenance with Cube Automations",
+            "points": [
+              "Cube added Automations: background agents that run on a schedule, after branch pushes, or when builds finish, analyzing query history to find slow queries",
+              "These agents propose pre-aggregations (precomputed data summaries that speed up queries) for the most expensive query groups and commit changes to a development branch with a summary and diff",
+              "Teams review each proposed change to confirm the model compiles, then approve or reject using the same permissions as any other model change"
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "Techpresso",
+        "items": [
+          {
+            "title": "AI Agent Adoption Nearly Doubles, But Agents Work in Isolation",
+            "points": [
+              "59% of developers use AI agents at work as of 2026, nearly double the 31% rate a year prior, with daily use up from 14% to 37%",
+              "69% of developers run agents in private chat windows, trapping context, reasoning, and failed attempts away from teammates",
+              "Lost context forces developers to manually paste logs, write summaries, or hold calls to share progress, and switching AI models means starting over from scratch"
+            ]
+          },
+          {
+            "title": "Switch Brings Multi-Agent Collaboration into Team Chat",
+            "points": [
+              "Switch is an open-source, self-hosted tool that integrates AI agents (Claude Code, Codex, Cursor, custom agents) into Slack, Teams, Discord, Mattermost, and Telegram so teams share context instead of isolated chats",
+              "Room instructions and linked docs keep every agent briefed even if it joins mid-conversation, and switching agents or models preserves full context",
+              "Over 5,000 developers adopted Switch since its July launch; the Switch team itself runs 5 developers with 45 AI agents in one Slack workspace for bug triage and PR drafting, while humans retain control over code review and releases"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    {
+      "newsletter": "The Code",
+      "subject": "👀 How top devs stop agents from guessing",
+      "date": "2026-12-13T14:30:55+00:00",
+      "summary": {
+        "headlines": [
+          "AI agents inconsistently interpret business metrics because they only see raw database tables without context—teams fix this by using a semantic layer (a centralized definitions system) so all agents get the same answers",
+          "Cube added Automations, background agents that detect slow queries and automatically propose performance fixes like pre-aggregations (precomputed data summaries) for review before production",
+          "Three workflows let developers sync Claude Code, Codex, and Cursor agents to one metric source, define business logic once in version-controlled YAML files, and automate metric maintenance"
+        ],
+        "sections": [
+          {
+            "title": "Why Agents Guess and How to Fix It",
+            "points": [
+              "A users table doesn't specify whether a 'signup' means every new account, only verified ones, or excluding test accounts—so different agents pick different interpretations and return conflicting numbers",
+              "A semantic layer (like Cube) is a central repository where teams write metric definitions once as code; every agent queries this layer instead of guessing, ensuring consistent answers across Claude Code, Codex, and Cursor",
+              "Developers install Cube's plugin (9 open-source skills included) in each agent via '/plugin install cube@cube', sign in once, then ask all three agents the same question in plain language to verify they match"
+            ]
+          },
+          {
+            "title": "Defining Metrics with Version Control",
+            "points": [
+              "Each business metric lives in a YAML file in the repo, so changes go through pull requests and get reviewed like code rather than being changed in a dashboard without approval",
+              "Developers edit metrics in development mode (keeping them isolated from production), then run 'cube validate' in CI to fail the build if definitions are broken",
+              "Teams can ask Claude Code to draft the YAML edits on a development branch, validate them automatically, and commit—eliminating manual work for metric updates"
+            ]
+          },
+          {
+            "title": "Automating Metric Maintenance",
+            "points": [
+              "Cube Automations are background agents that run on a schedule, after branch pushes, or when builds finish, analyzing query history to find slow queries grouped by the data dimensions they use",
+              "The automation proposes pre-aggregations (precomputed data summaries that speed up queries) for the most expensive query groups and commits the changes to a development branch with a summary and diff",
+              "Teams review each automation's change request to verify the model compiles correctly, then approve or reject—approval uses the same permissions as publishing any other model change"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Cube semantic layer overview",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.IFKgnKhChLEORPQcgirN7NZ_Ia1HuyyEXZt_p1RBmpD2595_BOemsxA9f__uXYy0o9SEZgcXDm4qZ9FQ88ldOtTbkF8oBQWGN-W5BuqvJHLOuRGD2TxgWI1r3DXCCqw-U_8oTmSvl_kmvMgLTdHIIxSBSCl-VU31l0bdmss390opnk4oS9WngIiOqHAjm6U4fmLgAjHVFfKgRF6tLReOdEk0CwSwlsvBIPQZyQHeHtK9F-gQvOV__UxPRHhd3wfsEhb_H4Tt_ofjOhzKnDIe5A/4wj/gA7kRyv_TGmEojb2wovpLA/h6/h001.jlAsrGG2EQoV_BqFKeu7tTxKxlP02K0sOj9QQ8y_Tp8"
+          },
+          {
+            "label": "Nine open-source Cube agent skills",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.yBywWjiZ7oCsTrXLmaNhklegasLpnKGwq3tYcvbQhkHdfkn6wF0x2BmmFvKZCzcN0QaVW-Vqh4MIInFsguOEnn_bUnpWFOUquXUaOOSFyR24t03H3VKunHQv-UOq2xuOGwfQqUNeYZ6v-v8DUANosuBmipZAQikxwpdz5M5kfSI_tN-FJfIp-wKHiBFs30lD4Q9WorMF02t1Y5oIa8LvU95Oa3kktKEhqUNNHFxZZx-TRad6Upy7j7EBUysfetfMzPyf9hVpagyTv3c_QA60TFqyYSvRBuqq7I5gZ1F-OoE/4wj/gA7kRyv_TGmEojb2wovpLA/h16/h001.plXMwBuhO3Ek_YJjoW7HHWEMm_HzSuHb2FXH5zwQyYk"
+          },
+          {
+            "label": "How Brex replaced 3K lines of prompts with semantic layer",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.kro7WBsAmEsY5mGgiUDePaaBTpK70mKQtuvlj7nAsAcse81xh35ZgLgg5fd0SZEYVDdS1ZGU7p5zj0DKKw983xA7kiWN35UddJJGPQpjSfn1YkXu1XqJjqxQYt1gXnkxSpcxrb-cFldV7Qm1KOBQSWBax7Vru3NSwnWTOqwqzYPOsi3YWjUE9W9-35RCFJQtOBoe7C-QyQItdHmJtCIdJ3hBmdMlcxzvvFzXJ0xlpP_dbfmkSuE28mvsNplge3H7auOYKhpy0zhmGmrS3Uep0Zl3HGTK1iSJtPTQnrmkL_8/4wj/gA7kRyv_TGmEojb2wovpLA/h17/h001.1Pb7lB3sRZgHvPcWmWCRg303JOur6nIx7COnSPSWsmA"
+          },
+          {
+            "label": "Open-source Cube version",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.yBywWjiZ7oCsTrXLmaNhklegasLpnKGwq3tYcvbQhkGrmpNEk9NZX3B7Kf409u5JwviSkEEQqQ0RStgPhh5tEzMBMZ6csftGiiAss4fkMUd1-90iVUaLAOUBNiwOe4ztCr-zwhIwfsQAvIeO5nO2cxFhDBLMNwWNnh90HJxNBTgR8x0H5Du7zbvx3WVQnJdwrlcaeowCbAsO9Gof-zk_LD7E3cP9fw5L6VbaVaHjc3hap7pMUUdOx3DbRCLitN60VFnZwZKPZxwUEGzu15c71A/4wj/gA7kRyv_TGmEojb2wovpLA/h18/h001.ooVIKMThZAoavCaNTNbrwd8nb26lAwJeozJSXDOiLXI"
+          },
+          {
+            "label": "Cube Automations feature",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.kro7WBsAmEsY5mGgiUDePcYH9Ydy3wr0_QIB_FY8jaqzC195G_Yat-fgjpXQVhF3lPTvpWIVh6qfBvbkGHiqgR4D5NiWmPCPQVo0HsRX_1MYkK6_YFZGHe0G1-OeyqkITqPIoG-Ex18-f-JDz3FwrC_6sCxgGvV_D7T0jtvncfhOknwcmHa13Z-Or-SHUHCge8uX6E7pjwXxp4Z2lMf-bGR8iMamLQ99OAgWOcu1CV7xVWJ_FnkfihYRGjXDVQ9rs-mZHTZq-3hbAmISfFMwKw/4wj/gA7kRyv_TGmEojb2wovpLA/h3/h001.jRLSrzqDtEd-fxq34hvMf1bDP-zKuLOlDqBrVNF79M"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "Techpresso",
+      "subject": "☕️ Your coding agent works alone",
+      "date": "2026-12-13T17:04:41+00:00",
+      "summary": {
+        "headlines": [
+          "AI agent adoption at work nearly doubled in one year—59% of developers now use them daily, up from 31%",
+          "69% of developers run agents in private chats, trapping context and decisions that teammates can't access or build on",
+          "Switch, an open-source tool, brings AI agents into Slack, Teams, and Discord so teams share context instead of pasting chat logs between conversations",
+          "The Switch team itself runs 5 developers with 45 AI agents in Slack, automating bug triage and PR drafting while keeping humans in control of review and release decisions",
+          "Over 5,000 developers have already adopted Switch since its July launch, signaling demand for collaborative AI workflows"
+        ],
+        "sections": [
+          {
+            "title": "The Agent Adoption Problem",
+            "points": [
+              "59% of developers use AI agents at work as of 2026, nearly double the 31% adoption rate one year prior",
+              "37% now use agents daily, up from 14% in the previous year",
+              "69% run a single agent in a private chat window, keeping all conversational context, reasoning, and failed attempts isolated from their team"
+            ]
+          },
+          {
+            "title": "Why Context Loss Slows Teams Down",
+            "points": [
+              "Each agent learns about bugs, attempted fixes, and design decisions during a session, but that knowledge disappears when the chat closes",
+              "Developers manually share context by pasting logs to Slack, writing summaries, or jumping on calls—consuming significant time each week",
+              "When a team member switches to a new AI model or agent, they lose all prior context and start from scratch on the same problem"
+            ]
+          },
+          {
+            "title": "How Switch Solves Multi-Agent Collaboration",
+            "points": [
+              "Switch integrates agents (Claude Code, Codex, Cursor, custom) into team chat platforms (Slack, Teams, Discord, Mattermost, Telegram) so everyone reads the same messages and files",
+              "Room instructions and linked documentation keep every agent briefed, even if it joins a conversation mid-way",
+              "Switching between different agents or AI models preserves the room's full context instead of forcing a fresh start",
+              "Open-source and self-hosted, so teams keep their conversations and context private rather than storing them on external servers"
+            ]
+          },
+          {
+            "title": "Real-World Workflows at Scale",
+            "points": [
+              "Bug triage: tag a bug agent in Slack and it investigates, suggests a fix, and opens a ticket automatically",
+              "Codebase queries: a Claude Code agent answers team questions directly from the current code without context loss",
+              "PR drafting: a Codex agent drafts pull requests step-by-step while developers approve each change, keeping humans in control of final decisions",
+              "The Switch team itself runs 5 developers with 45 AI agents in a single Slack workspace, automating bug triage and PR drafting while reserving human judgment for code review and release decisions"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Read the full Techpresso article",
+            "url": "https://elink640.dupple.com/ss/c/u001.5-wdQ2MlRaGZ_6S42yjMx5WJcaM96W2Xn4SqdyL9PaGe3U5xo644M6lawg1GXBRlRhYjTG0f5j0b3YnmRnTU30dlI6t7NWPEIQ3WT2PNp8Tm0QyxhUgJi7doxFwPO0cioG7OY0kEtTQKrEDcfWJ463bNd0YMPa-AeVLaOc5-9Dk/4wj/x79L8H2hTAKKDijbfhAZzw/h0/h001.NdnuJ8Dawss09l16btv45Ici8LYjKJ4KRyTG2ORzz-Q"
+          },
+          {
+            "label": "Switch on GitHub",
+            "url": "https://elink640.dupple.com/ss/c/u001.eA4BJlw1jawIyadcQA4lRJ91vLf3lfUejlwihoGMM28TWhflO9SGl6ZQcDaYUFfiRsxxwptzazeuHoWfHsBTo32yM9B7sQ38xML21X-Hnt-taG1X-GHyd00_FpmUSVWX/4wj/x79L8H2hTAKKDijbfhAZzw/h5/h001.AKeT-XOq0GTpjUMD-7lFAP3icP1M-b-Fj32ye8mDLWU"
+          },
+          {
+            "label": "Switch integrates with team chat tools",
+            "url": "https://elink640.dupple.com/ss/c/u001.eA4BJlw1jawIyadcQA4lRJ91vLf3lfUejlwihoGMM28TWhflO9SGl6ZQcDaYUFfi8h34WfdHCegcnMoMpV7sukYPqsNKX4EMejioMLcGqpV7pFFhoufoz2tGVxmyhaXA/4wj/x79L8H2hTAKKDijbfhAZzw/h3/h001.djuI4a8-RMHffVLBfC2mYVuJ186CMtu55kSGU6sHKVg"
+          },
+          {
+            "label": "Switch team's Slack workspace example",
+            "url": "https://elink640.dupple.com/ss/c/u001.QT9-cN0mZn-HYCKnMP3yhaGhpOdCa_xVR4Le0133Vi9ahdy0j1YIB_GPgoPRi2yu1VKN6T93O7WbBffJa4byZJwG2LFkoSFN7K-Ssg_lGcZ0_atmssARC-Ve-2Jwy5qQTu4Ust8ZBHmCRo46HlhO9berfubAmb89uTJUt7e7ubusxE6wPkLTVPG4vTLOwtzujmFbuAqbA8_QEvHuOX4edQ/4wj/x79L8H2hTAKKDijbfhAZzw/h4/h001.n8xOi-iPBK1VY5Oba8xJWXiArXa98OUkO_GpZKLFwj0"
+          }
+        ]
+      }
+    }
+  ]
+}
