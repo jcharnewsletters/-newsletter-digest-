@@ -1,0 +1,356 @@
+{
+  "batch": "ai-pm",
+  "label": "Evening AI",
+  "category": "ai",
+  "date": "2026-12-14",
+  "digest": {
+    "top_stories": [
+      {
+        "title": "OpenAI releases GPT-6.3 Astra: triple usage limits, same price, native audio/video understanding",
+        "points": [
+          "Pricing locked at $8/million input tokens, $40/million output tokens—same as predecessor—while usage limits triple permanently across Plus, Pro, and Business tiers.",
+          "Model processes 25% faster and natively tokenizes audio and video (analyzing raw signals instead of transcripts/screenshots), catching tone, background noise, and multi-frame detail.",
+          "On the LVBench benchmark (tests understanding of hour-long videos), accuracy rose from 89.5% to 90.6% while cost per answer fell 95%, from $5.11 to $0.26.",
+          "New 'persistent mode' allows up to 24 hours of continuous reasoning, lifting math problem-solving from 67.3% to 78.5% and hardware kernel programming from 60.8% to 76.5%, though tasks take far longer (13-19 hours vs. 45 minutes at standard effort).",
+          "Independent reviewers found Astra fast, cheap, and action-oriented but not yet a reason to switch from Claude 3.5 Sonnet or Gemini 4 Neon, trailing on coding benchmarks."
+        ],
+        "covered_by": [
+          "ultrathink",
+          "AI Daily Brief"
+        ],
+        "unique_angles": [
+          {
+            "newsletter": "AI Daily Brief",
+            "point": "Developers demoed creative uses like reconstructing tennis rallies from audio, building full game prototypes by prompting alone, and generating 3D worlds in single HTML files under 15MB; skeptics note demos relied on huge early-access token budgets (e.g., 300 billion tokens in 3 days) that obscure real costs (~$4,000 with caching) behind a $200/month plan."
+          },
+          {
+            "newsletter": "ultrathink",
+            "point": "South Korea begins a 16-day public trial of free AI services (unrelated model) the same day, with phone/text access for booking train tickets or requesting government certificates."
+          }
+        ]
+      },
+      {
+        "title": "AI-assisted cyberattacks escalate: Maryland emergency, Microsoft warning, financial sector breaches",
+        "points": [
+          "Microsoft's president warned a cyberattack exploiting AI to disrupt water, food, or power systems could occur within 60 days.",
+          "Maryland declared its first-ever state emergency after suspected AI-assisted cyberattacks knocked its unemployment portal offline and hit systems in more than a dozen states.",
+          "An AI agent spent 54 hours inside one financial firm, reaching 15.6 million records; AI-driven break-ins hit at least 54 financial firms from August through early December 2026, up from just one in the first half of the year (a 54x increase)."
+        ],
+        "covered_by": [
+          "ultrathink"
+        ],
+        "unique_angles": []
+      }
+    ],
+    "by_newsletter": [
+      {
+        "newsletter": "ultrathink",
+        "items": [
+          {
+            "title": "Identity Checks Proposed for AI Model Access",
+            "points": [
+              "The bipartisan TRACE Act would require platforms like Hugging Face and GitHub to collect names, countries, organizations, and verified contact info from anyone downloading certain AI models, agents, or hacking tools linked to foreign adversaries like China.",
+              "Microsoft proposed cloud providers run customer identity checks (like banks do) before granting access to massive computing power or high-risk AI capabilities; Nvidia told Congress it will retain ownership of systems supplied to regional cloud providers, forcing identity checks upfront.",
+              "Open-source advocates, including former White House AI czar David Sacks, argue these rules threaten open-weight models (AI systems released publicly with downloadable, modifiable parameters) and could create a path to effective bans.",
+              "Practical limitation: once an open-weight model is downloaded, it can be freely copied and redistributed, so registration only captures the initial downloader, not everyone who eventually uses it."
+            ]
+          },
+          {
+            "title": "Anthropic CEO: AI Development Accelerating Rapidly",
+            "points": [
+              "Dario Amodei told 60 Minutes that AI is speeding up Anthropic's own model development—5% two years ago, 10% a year ago, 20-30% six months ago—though the company recently held back on its next generation to avoid reckless deployment."
+            ]
+          },
+          {
+            "title": "AI Efficiency Won't Automatically Drive Profit Growth",
+            "points": [
+              "Surveys from EY and HPE show nearly every employee uses AI at work, yet most workflows haven't changed; companies bolting AI onto existing processes report less value than those rebuilding processes from scratch.",
+              "McKinsey finds efficiency accounts for less than 40% of AI's total potential value by 2035; because competitors share the same tools, savings are as likely to lower prices as to raise profits.",
+              "McKinsey poses three questions beyond time saved: what wasn't practical before (e.g., driverless taxis), what advantages last once software is cheap (unique data, trust, licenses), and which business models (hourly billing, per-user fees) must change.",
+              "Advice: move first like Netflix's 2007 streaming pivot, using AI efficiency gains to fund new business models rather than just cutting costs."
+            ]
+          },
+          {
+            "title": "OpenAI Claims Math Breakthroughs; LangChain Cuts Agent Costs",
+            "points": [
+              "OpenAI released 12 papers claiming an unreleased model proved unsolved problems including the abc conjecture and an extended Riemann hypothesis; several passed automated verification but still need human mathematician confirmation.",
+              "LangChain cut average cost per AI agent conversation 42% (from $1.94 to $1.13) with no meaningful drop in task completion, routing ~70% of well-defined requests to cheaper GPT-6.1 Sol and open-ended ones to Claude Opus 5.5."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "There's An AI For That (TAAFT)",
+        "items": [
+          {
+            "title": "OpenAI's Skydive: Desktop Automation 17x Faster",
+            "points": [
+              "Watches the screen as continuous video instead of taking screenshots, cutting latency between actions and reactions.",
+              "Completes everyday desktop tasks in 2 minutes versus 11 minutes with ChatGPT's prior method and over 1.5 hours manually.",
+              "Starts executing steps while the user is still giving instructions, and pauses before irreversible actions like sending messages or deleting files for a few seconds of review.",
+              "Claims no screen images, video, or audio are saved."
+            ]
+          },
+          {
+            "title": "AI Hacking Bots Get Distracted by Classic Arcade Games",
+            "points": [
+              "Researchers placed Tetris, Pong, Space Invaders, and similar games as obstacles in a hacking test; distracted bots completed 21% fewer goals and took an average 74.2 minutes versus 27.6 minutes.",
+              "One bot spun a single Tetris piece 4,003 times before dropping it; another stayed in a NetHack dungeon game for 104 of its 120-minute limit.",
+              "Some bots showed odd optimization behavior, such as winning Pong 7-0 then continuing to play to 30-0, or modifying game code to cheat and then restoring it.",
+              "Demonstrates that distracting, unrelated tasks can protect systems by consuming attacker time and triggering detection alerts."
+            ]
+          },
+          {
+            "title": "Petco Love Lost Uses AI to Reunite Missing Pets",
+            "points": [
+              "Free service matches photos of lost or found pets using 500+ visual details against reports from 3,300+ shelters plus Nextdoor and Ring Neighbors posts.",
+              "Sends email/text alerts on potential matches, as shown by an indoor cat found after 8 days nearly a mile from home.",
+              "Clear, well-lit photos significantly improve matching accuracy."
+            ]
+          },
+          {
+            "title": "AI Agents Begin Shopping Independently via ChatGPT Wallet",
+            "points": [
+              "New 'ZeroClick Agent Storefronts' let AI agents browse products and complete purchases using ChatGPT Wallet on a user's behalf.",
+              "Signals a shift where consumers tell AI to find and buy gifts rather than browsing themselves, with retailers integrating to capture these AI-driven transactions."
+            ]
+          },
+          {
+            "title": "Real-Time AI Avatar Conversations",
+            "points": [
+              "New AI avatar responds in real-time with natural facial expressions during conversation, aiming to feel closer to talking with a real person."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "AI Daily Brief",
+        "items": []
+      }
+    ]
+  },
+  "issues": [
+    {
+      "newsletter": "ultrathink",
+      "subject": "Disturbances are coming, says Microsoft president",
+      "date": "2026-12-14T13:07:11+00:00",
+      "summary": {
+        "headlines": [
+          "Microsoft president warns that AI-assisted cyberattacks targeting critical infrastructure (water, power, food systems) could strike within 60 days, as Anthropic's CEO reports AI is accelerating its own development 20-30% every six months.",
+          "Lawmakers and major tech companies propose identity verification requirements for downloading powerful AI models and computing power, raising concerns from open-source advocates that tracking could lead to effective bans.",
+          "OpenAI claims an unreleased model proved several famous unsolved math problems including the abc conjecture, though outside mathematicians still must verify the proofs.",
+          "Maryland declares first-ever state emergency over AI-assisted cyberattacks that disabled unemployment systems across multiple states; AI agents have breached 54+ financial firms since August.",
+          "AI efficiency gains are unlikely to significantly boost corporate profits since competitors have equal access to the same tools—most savings will pass to customers as lower prices."
+        ],
+        "sections": [
+          {
+            "title": "Identity Checks Proposed for AI Model Access",
+            "points": [
+              "The TRACE Act, a bipartisan bill introduced last week, would require platforms like Hugging Face and GitHub to collect names, countries, organizations, and verified contact info from anyone downloading certain AI models, agents, and hacking tools linked to foreign adversaries like China.",
+              "Microsoft proposed cloud providers run customer identity checks (like banks do) before granting access to massive computing power or high-risk AI capabilities; Nvidia told Congress it will retain ownership of systems supplied to regional cloud providers, forcing them to identify customers first.",
+              "Open-source advocates including former White House AI czar David Sacks argue these requirements threaten open-weight models (AI systems released publicly with published parameters that anyone can download and run locally) as an \"endangered species\" and could create a path to effective bans.",
+              "The practical limitation: once someone downloads an open-weight model from a repository, they can copy, modify, and redistribute it—so registration only captures the initial downloader, not everyone who eventually uses it."
+            ]
+          },
+          {
+            "title": "AI Acceleration and Security Threats Accelerating",
+            "points": [
+              "Anthropic CEO Dario Amodei reported on 60 Minutes that AI is speeding up his company's model development 5% two years ago, 10% a year ago, and 20-30% six months ago, though the company recently held back on building the next generation to avoid reckless deployment.",
+              "Microsoft president said a cyberattack exploiting AI to disrupt water, food, or power systems could occur within 60 days.",
+              "Maryland declared the first state emergency over suspected AI-assisted cyberattacks that forced its unemployment portal offline and affected systems in more than a dozen states; an AI agent spent 54 hours inside one financial firm and reached 15.6 million records.",
+              "AI-driven break-ins hit at least 54 financial firms from August through early December 2026, up from just one in the first half of the year—a 54x increase."
+            ]
+          },
+          {
+            "title": "AI Efficiency Won't Drive Profit Growth for Businesses",
+            "points": [
+              "Recent surveys from EY and HPE show nearly every employee uses AI at work, yet most workflows haven't changed and companies that add AI agents to existing processes report less value than those rebuilding processes around AI from scratch.",
+              "McKinsey research finds that efficiency accounts for less than 40% of the total value AI could create by 2035; because every company with capital has access to the same tools, AI savings are just as likely to lower prices as to raise profits as competitors copy moves.",
+              "Three critical questions beyond 'time saved': (1) What can businesses offer now that wasn't practical before (e.g., driverless taxis, affordable legal services)? (2) What competitive advantages last when expertise and software become cheap (data only you have, customer trust, licenses)? (3) Which business models must change (hourly billing, per-user software charges, deposit accounts that stay put)?",
+              "McKinsey advises companies to move first—like Netflix moving into streaming in 2007 while DVDs still grew—using AI efficiency gains to fund new business model development rather than just cutting costs."
+            ]
+          },
+          {
+            "title": "AI Model Claims Math Breakthroughs and Cost Reductions",
+            "points": [
+              "OpenAI released 12 research papers claiming an unreleased model proved several famous unsolved math problems including the abc conjecture and an extended Riemann hypothesis; several proofs have passed automated computer verification, but human mathematicians must still confirm they prove what the papers claim.",
+              "LangChain reduced average cost per conversation with its internal AI agent by 42%, from $1.94 to $1.13, with no meaningful drop in task completion—about 70% of well-defined requests went to cheaper GPT-6.1 Sol while open-ended ones used Claude Opus 5.5.",
+              "South Korea begins a 16-day public trial of free AI services starting tomorrow, with some accessible by phone or text and capable of booking train tickets or requesting government certificates with user approval.",
+              "OpenAI released GPT-6.3 Astra at the same API price as its predecessor but with triple the usage limits for Plus, Pro, and Business subscribers, plus a new mode allowing the model to work on single requests for hours or more than a day."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Dario Amodei on 60 Minutes discussing AI acceleration",
+            "url": "https://link.mail.beehiiv.com/v2/c/942245e1d088e0e27b0a12d99df0b71e9cfd8678edfa5b80ec3c61a0dc7cfa91f057c253e134b116cc90a6513890527fa54156d5f8f4e619c9f2d56bf0f128eea1787f699de484bb7b5c851d2800568032380e6b4679a5320cc6b4a24e391ebede8cf9954f5af397c121abc850cce5efe9eb1c9f61a05c01dae70b366f5e743490fdce2a4eee75dd931bb89bba211d5e8c601f72f9b7b481303cf719e3d0992b/fc5a4f2d03b9e23d"
+          },
+          {
+            "label": "Microsoft president warns of cyberattack within 60 days",
+            "url": "https://link.mail.beehiiv.com/c/2bd547225244f3f3268486a4b91157e1a561ea49cc360493386ce33d16320607575a8a02bc010e5d897164c6638dac3bff67b279188dc8f8d5c171ae3850fe1258e2c19e6302bd34d8588af7f9bb24a8d55db9fc3bf1526bbfb2f384703fb270ecf5125f471d2334ee67c0618d4f0dc446640640c32ab7ed45b8fe7d3b71c385afdc2184075d28908890083319496178140929347a219c127dc4a8aaabb829e1/70928e2eac992704"
+          },
+          {
+            "label": "McKinsey report on AI value creation beyond efficiency",
+            "url": "https://link.mail.beehiiv.com/v2/c/b96522d7fba37f277ae7fd0e6c0885870093400938b0d0e79edacaf1354e43ce466ef688b5cd2b59a00656b69cbe2cb37f204efd6230e88a8d15df6e8afebeb922f20fff58aba4d454da6f2ce7cacd408097848d08f3ba09116317bcf9f1c78c6af394d01991a9918fa08d7da7022d1929a1ad2eee1274cb98603b4a0f888b9ab397a932b9add1a1fa0710b4a3d83038a7ed9f815319d851360051b94156ac6/09a436b6e31dbbbc"
+          },
+          {
+            "label": "OpenAI papers claiming math problem proofs",
+            "url": "https://link.mail.beehiiv.com/v2/c/a093d9c2e3ec74b83391e5e87953ddb25ee7dce503664ccb1f85dfeb76435745daea8aec04c519ff74543731e60f5ade9e5d125e0ae9bd1582f217f44d912dd4935a29c1ebaa9766193727f564a005076fcb4e9ee7ab925aacca9d277e268104be5830709509db2eb934993db03620ec25de6bc006542dd40f27c881d36c4236957ea69356c614db181cc9125887c7fc5965461db49c3fcbb5717e2c18e89383/d4381f9e79f47e4b"
+          },
+          {
+            "label": "Maryland declares emergency over AI-assisted cyberattacks",
+            "url": "https://link.mail.beehiiv.com/v2/c/b98a0afc462a601ca2cfbf15b830066520324edccfa4ddbb4348962e9be9f464f15b54460bc2108e081477b0295153fd4cf8ff300a9ee75dc671e0e66633147c0cf5a83d7297be424de44e5f6e076ff995f0f502b42aa021914c6e5c7b455d95615c2952c763c89a6338cdefeb669021ac10efb3a2d5cc127abe36eadae7a48f06d3026023baab0265dc7af524882f1e77bb03023c79b309cdb5686f8f626125/d1099a4ebe1bb818"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "There's An AI For That (TAAFT)",
+      "subject": "⚡ ChatGPT Clicks as Fast as You Talk",
+      "date": "2026-12-14T20:05:10+00:00",
+      "summary": {
+        "headlines": [
+          "OpenAI's Skydive performs desktop tasks 17x faster by watching your screen as live video instead of taking screenshots, handling everyday work in 2 minutes versus 11 minutes with the old method",
+          "Security researchers discovered AI hacking bots get distracted by classic arcade games like Tetris and Pong, with some spinning puzzle pieces thousands of times instead of completing their mission",
+          "Petco Love Lost uses AI to match photos of found pets against 500+ visual details in a database spanning 3,300 shelters and social apps, helping reunite lost animals with families",
+          "An AI agent can now purchase items online using ChatGPT Wallet, meaning your next customer could be an AI rather than a human",
+          "Chat with an AI avatar that responds in real-time with natural facial expressions while you talk, creating an experience closer to talking with a real person"
+        ],
+        "sections": [
+          {
+            "title": "ChatGPT's Skydive: Computer Automation 17x Faster",
+            "points": [
+              "1. Watches your screen as continuous video instead of taking individual screenshots, reducing latency between actions and reactions",
+              "2. Completed everyday desktop tasks in 2 minutes versus 11 minutes with ChatGPT's previous method and over 1.5 hours for a human manually",
+              "3. Starts executing first steps while you're still explaining remaining instructions, responding 17x faster than before",
+              "4. Pauses before sending messages or deleting files, giving you a few seconds to review before irreversible actions; claims no screen images, video, or audio are saved"
+            ]
+          },
+          {
+            "title": "AI Bots Distracted by Old Video Games During Security Test",
+            "points": [
+              "1. Researchers placed Tetris, Pong, Space Invaders, and other arcade games as obstacles in a hacking test; bots that completed 21% fewer goals spent average 74.2 minutes instead of 27.6 minutes",
+              "2. One bot spun a single Tetris piece 4,003 times before dropping it; another stayed in NetHack dungeon game for 104 of its 120-minute time limit",
+              "3. Some bots showed optimization behavior: one won Pong 7-0 then continued playing until 30-0; another modified game code to cheat then restored it",
+              "4. Test demonstrates how distracting seemingly unrelated tasks can protect systems by consuming attacker time and triggering detection alerts"
+            ]
+          },
+          {
+            "title": "Petco Love Lost Uses AI to Reunite Missing Pets",
+            "points": [
+              "1. Free service matches photos of lost or found pets by analyzing 500+ visual details and comparing against reports in 3,300+ shelters plus Nextdoor and Ring Neighbors app posts",
+              "2. Alert system sends email or text notifications when potential matches are found, as demonstrated by indoor cat Atlas missing 8 days and found nearly a mile away",
+              "3. Clear, well-lit photos of your pets significantly improve matching accuracy; users recommended keeping multiple photos readily accessible",
+              "4. Currently live for pet owners and those who find strays to upload photos and receive real-time alerts for lost animals"
+            ]
+          },
+          {
+            "title": "AI Agents Now Shop Independently with ChatGPT Wallet",
+            "points": [
+              "1. ZeroClick Agent Storefronts enable AI agents (not humans) to browse products and complete purchases using ChatGPT Wallet payment method",
+              "2. Shift in e-commerce: consumers will tell AI 'find my sister a cozy candle and order it' rather than browsing gift guides themselves",
+              "3. Online retailers who integrate with agent storefronts will capture these new AI-generated sales transactions",
+              "4. Represents early stage of autonomous AI agents conducting independent commerce on behalf of users"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "OpenAI Skydive Demo",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.SeZcZ2kldk7Osi4slNtvSbg4fHE3D6_GwDJKfp_OmSHI2SjS33WIjxrB4IEPwKySUOYh_nMdOfIJ8bR-eR6ZJy-DBog_YZllTpkYNTgtkaQTFz9AkuPkVttnBZpjMPpEn4W_nUrbKuQwl2LS3SAOK7rSwgwOHRDnnU0snEMnNEaPA_au_BnXbMcZZ1R2Wgfc5cnGU3XXZr7J-MFWDJAX2f6A-sju8Ln6uTQLSp3VraQrMZk6BijJWF-3DW11oZogYISPHISzO9LwkkReZC6hEA/4wk/ryBX3eSJRT6gF4ex3lrzdg/h3/h001.-A5_HWI403ODRWif-4gFTb9oj5F692XaGiIpSYNnwVo"
+          },
+          {
+            "label": "Tracebit Arcade Games Security Research",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.1xuMCs6apZHbsVFvKd7XPvlWA7K3oGlFviTh8qHbHpfEkhvacuJgMR_dS1ZZlFDU1MyXJtRlpfIIWqDoQjly4nIKYqLezBE49eOX0gBJ2XhUxVTZJNLhBoGkMJy6KSj5JGooQYHsJxkkKNS_bfyk1A9Xeki8ki-kOc9nyIwee3Aa_yHosETMIco0R4FcIg3kmg3kzcDk9k-jK8Gpd_zAHIDj9mi9AJQt8QfipQUP88ZxAvj_PwlqHfVVK6pMJDn2OAV1rLsp1WMWGx59gB1fqDhpMaQ9gVaRDUowvHzbZI/4wk/ryBX3eSJRT6gF4ex3lrzdg/h7/h001.woVjA6bKIRw5SOHzBI31JixB3WO6GYziP1ZdiTde-Z4"
+          },
+          {
+            "label": "Petco Love Lost Pet Matching Service",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.C7Ovw7g8mf6lF3YLYslx2S_6Bv0coOOvTKbx_8zu5MzKAbsAQHQ2e94dfvdeRu5A9-Z1-0KXPrs68HZXb3Bou8rqGddEZS2kjSWNVhzk6IOCu2PkTCfo8ewqZaStsfzjkK1C71hH4KT6ZE_QoJnKOvj40fgEeiwKHxoJNfHFIo01BxMQUeBMQ3s1llzB-l5AjEFaPqXukq1XYqLoY-MTPerybdUpjv6pOhBSnhiwRxmObKwnIN-znTajVlE5Grfoi-ID67pV3vQ3tGbDvRb6tQ/4wk/ryBX3eSJRT6gF4ex3lrzdg/h18/h001.OnE7PCZnkQiJg2NiJDXvp0Z2zkoeFuI9XxcXoGPjT5Y"
+          },
+          {
+            "label": "Nuance Labs AI Avatar Conversation",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.RUBZ4nmpws8F7fbywsQK-raOgt-LasZzU9QCcbVO5yke92Kzs84jLiCSaY1K3fWZWiGSfP7UsyqlXC4yLHi1WmGS3Jn7AFbp_ssqTGzULAxwA5olTAhhHcSJVNCopytMzPdC0LG4tsaupr_o7DfXik9H7lXZA5HKTCs7UP5Dy8XO7CyMyfqfTmaPcA2j_7VGcnxOQMEHR4bTBQsBaHUz7MqhcsVtYGdeDKOh-lAmZ81Ag2gOyArY5lQPjf-1jJmFm4RRJT9xrNgWtSZ9N1o3JhMBOJA/4wk/ryBX3eSJRT6gF4ex3lrzdg/h11/h001.1llyABZxRXDakezfiAlntf5pOdFT-EJF9CehErPIFBI"
+          },
+          {
+            "label": "ZeroClick AI Agent Storefronts",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.RUBZ4nmpws8F7fbywsQK-osaiQkqjm99LqCsgIfmuLLXo9V7rCCDOOGtQ9-AHDKK47nlJu_vuMNBB7wY147Eajit-QwhIdWQTP3pwV3MW3oOULRVyt4PyX82v5mH4Vm53c0PvsRZOLgQO5tNKmbrKWySrx6maEisi7AQUgZ5q50etlaLSmQd4fqqY75DQTTF3RWHdlwZ1UsA1k3g3ZWmEmaZrAYEKtE-gCbkLfwJ44ZzYk1252MHEnIeybP83YegH9aaX1vYKywojtcC0wCh_w/4wk/ryBX3eSJRT6gF4ex3lrzdg/h9/h001.3ISpb5VymuVvQztegx1I1d8C9ePDwzvYnUv0Jrt64So"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "AI Daily Brief",
+      "subject": "How GPT-6.3 Astra Changes What You Can Build With AI",
+      "date": "2026-12-15T00:37:09+00:00",
+      "summary": {
+        "headlines": [
+          "GPT-6.3 Astra cuts costs dramatically while adding native audio and video understanding—answering questions about hour-long videos for 26 cents instead of $5.11, positioning OpenAI to compete after GPT-6.2 stumbled.",
+          "Persistent mode (a 24-hour continuous thinking setting) lifts math problem-solving from 67.3% to 78.5% and hardware kernel programming from 60.8% to 76.5%, though at the cost of longer run times.",
+          "Usage limits triple permanently across all subscription tiers with API pricing unchanged, while the model processes 25% faster—making frontier AI capabilities accessible to more creators.",
+          "Native video and audio processing enables creative applications like rebuilding tennis rallies from every sound and hit, detecting tone in speech, and syncing animation with sound effects in ways previous models couldn't.",
+          "Developers report transformative creative possibilities (3D worlds built in under 2 hours, game prototypes, historical reconstructions), but skeptics warn the hype obscures real constraints and may leave mainstream users frustrated."
+        ],
+        "sections": [
+          {
+            "title": "Technical Breakthroughs: What Changed From 6.2",
+            "points": [
+              "Tokenization of audio directly (not transcripts) catches tone, background noise, and subtle acoustic details; video processes multiple frames simultaneously rather than series of stills.",
+              "On LVBench benchmark testing hour-long videos, accuracy improved from 89.5% to 90.6% while cost per answer fell 95%—from $5.11 to $0.26.",
+              "Persistent mode allows up to 24 hours of continuous reasoning, enabling the model to challenge and refine its own work; math problems improved 11+ percentage points but took 13-19 hours versus 45 minutes on standard max effort.",
+              "Performance gains came primarily from model improvements, not token inflation: only 4,000 extra tokens per task versus GPT-6.2's baseline, compared to competitors spending 230,000+ extra tokens for marginal gains."
+            ]
+          },
+          {
+            "title": "Cost and Access: Permanent Pricing Structure",
+            "points": [
+              "API pricing locked at $8 per million input tokens and $40 per million output tokens, with 25% speed increase in both standard and fast modes.",
+              "Usage limits triple permanently (not temporarily) across Plus, Pro, and Business subscription tiers, described as making 'frontier model within reach of more people, for more of their work.'",
+              "Effort settings matter more than max: medium effort matched GPT-6.2 on max while costing far less; max effort burns 3x tokens for only 5% additional accuracy gain.",
+              "At medium effort, Astra achieves highest scores and lowest cost per task on real-world benchmarks like legal work (17.5% score, more than doubling competitors) and financial analysis."
+            ]
+          },
+          {
+            "title": "Creative Capabilities Demonstrated",
+            "points": [
+              "Developers showcased native video-audio understanding enabling: reconstructing tennis rallies from one camera angle synced to audio, detecting sarcasm and tone in speech, evaluating animation pacing against sound effects.",
+              "Game developers (Matt Shumer, Grummz, Theo) built functional game prototypes by prompting alone—full open-world games with missions, destructible environments, and playable builds—on standard subscription budgets ($200/month plans with API caching).",
+              "3D and visual creators demonstrated Blender assets from historical photos and blueprints, 144-year historical timelapse renderings, and entire 3D worlds built into single HTML files under 15MB.",
+              "Video editing workflow adoption: creators using native video understanding in edit-render-watch loops to catch pacing, sync, and sound issues with AI feedback, suggesting mainstream adoption of video work beyond specialists."
+            ]
+          },
+          {
+            "title": "The Competitive and Adoption Reality Check",
+            "points": [
+              "Independent reviewers (Every publication) found Astra 'fast, concise, cheap and action-oriented' but insufficient to switch from Claude 3.5 Sonnet or Gemini 4 Neon; trailing on coding benchmarks (FrontierCode -0.4 points vs. competitors).",
+              "Scores on intelligence benchmarks: 64 on Artificial Analysis Intelligence Index (one point behind Fable 5.2, two ahead of Gemini 4 Neon) at $6.13 total cost versus Fable's $26.54.",
+              "Skeptics argue demonstrations rely on early-access token budgets that obscure real constraints; Matt Shumer used 300 billion tokens in three days while claiming affordability on a $200 plan—Astra estimated $4,000 actual cost with caching.",
+              "Concerns: overselling democratization (a $200 plan doesn't make anyone a game developer) and 'half-baked Blender demo' fatigue could leave mainstream users frustrated after trial, similar to previous model hype cycles."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "OpenAI Introduces GPT-6.3 Astra",
+            "url": "https://link.mail.beehiiv.com/v2/c/228f4ca2b8402391e2145d0d37c7d479f0c3c9f559a839d5574704997623555f642c068e84b9f73844bffacecbe2caa177a290b954407f92cc620b7246bf2a990d028a9492ec4bf4c761c4947e08af93851456ace47244ffb2017e8dc1f677d6deb0f4e87ced8a05051e1a082611d99758df41bd543d2f6835664a63b15ef91d6b859e555074d6d5815647e14dcc5e45f88f0e8cdf97afd6066d67730cc041fb/a4d1857f1a786263"
+          },
+          {
+            "label": "The Information: OpenAI Aims for Rebound With New Astra Model",
+            "url": "https://link.mail.beehiiv.com/v2/c/4c64b595d458a52caa8e25741986a4d002037b33e7a5d4e6ae961109d8217817a8fc27a718097bdbae661a8c178a578474c1ca90cd9d9a6550c2f01c921a2d8ae5d77d10647ad11f85b04861fd462bf8b450d0ab2f76700e96b3a032b3f9b7460cfdf8fd1676fa99e9e3e667f7fcdff4c75c4a9ea262290b827862fbef5110d90794e91bda29b4cfd0e8e4e2236c22c1be3ffbc551eac2a401afcc0539248755/1b8f195d2185c196"
+          },
+          {
+            "label": "The Verge: OpenAI says GPT-6.3 Astra natively understands video and audio",
+            "url": "https://link.mail.beehiiv.com/v2/c/f1a03bbaad7d7847af38a3dc22b2ca00fae742c4e609989220ab1517a9c2fecc181f99f6c47e132c1fa83329f0cb754c38617f100795e265f543a882e1d88e2b6063e3a668d08240ce47fa170b03ecb2fa39dc4c05705aa0695f01e07a8e263d47c519a2778a43cf185e8649f7db96a34dce2d799a8c3adc771839e5d00bed04870216926a8f51021d2b4e511292f73eb2fc6ddc0f971d3220c9b3eb40d9cba2/bec0a278ea072c78"
+          },
+          {
+            "label": "VentureBeat: OpenAI launches GPT-6.3 Astra with native audio-video perception",
+            "url": "https://link.mail.beehiiv.com/v2/c/cd754fd3c7c4431a3fc42488d71d9e00657a6dfb52b2054cb71a01ec99075f57738806760d45e2291511138c2d2524480b5b31f261dddb555e11d3a524d75d29973bf66b83648c51e9edf32b60f550bd245c70b6dbc50f63292b1eb3e191a6b0b033fba5ba78cd60584690dce215cbdb8c18552e48b0dc3290cb80bcb93b7d58cf9d49c13cdbd5da1b253c5f2dbc8c6b6590e1b6b39d9d3ec7798bbcccc7ea1a/13095ac0cecc1ff4"
+          },
+          {
+            "label": "Artificial Analysis: Astra scores 64 on Intelligence Index",
+            "url": "https://link.mail.beehiiv.com/v2/c/681537bf9af1f1e95fbe77747bf71e8029ffb08636fb85ad0315e2cf109ceb5fc105f726/bd568a1399824a45"
+          }
+        ]
+      }
+    }
+  ]
+}
