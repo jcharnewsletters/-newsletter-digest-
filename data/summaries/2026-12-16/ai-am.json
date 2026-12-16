@@ -1,0 +1,401 @@
+{
+  "batch": "ai-am",
+  "label": "Morning AI",
+  "category": "ai",
+  "date": "2026-12-16",
+  "digest": {
+    "top_stories": [
+      {
+        "title": "Anthropic runs ~8 AI agents per employee, 43,000 agents total",
+        "points": [
+          "43,000 Claude agents ran simultaneously on Anthropic's internal platform in October 2026, versus 5,300 human employees (roughly 8:1 ratio)",
+          "Agent working hours climbed 500x since late 2025 while headcount grew normally",
+          "Median researcher ran 10 agents daily at peak; top 10% ran 50-53 agents, up from just 7 in March",
+          "Over 99% of internal messages involved an agent as sender or recipient; one agent team generated 61,000 permission requests in a single day",
+          "Teams of 100 agents reached 95% of final performance 10x faster than teams of 10, by working independent tasks in parallel",
+          "Coding agents now deliver a first code change in about 3 days, versus roughly 16 days for a typical new human hire in 2025",
+          "October agents accomplished in 3.8 hours what took a full month of work in March, showing exponential acceleration",
+          "Bottleneck is shifting to verification: engineers need 10+ workweeks to review outputs produced in one workweek of agent work"
+        ],
+        "covered_by": [
+          "The Neuron",
+          "The Rundown AI"
+        ],
+        "unique_angles": [
+          {
+            "newsletter": "The Neuron",
+            "point": "Value is framed as depending on verified scientific progress per human review hour, not raw agent output"
+          },
+          {
+            "newsletter": "The Rundown AI",
+            "point": "Anthropic's economic data (reported elsewhere) complements this by showing agents now make up 75% of OpenAI's own customer AI interactions, up from 3% a year ago"
+          }
+        ]
+      },
+      {
+        "title": "Google launches Lyria 4 music generation model",
+        "points": [
+          "Lyria 4 allows editing individual elements of a song—rewriting one section's lyrics or swapping a single instrument—without regenerating the whole track",
+          "Users can switch a track's overall style or use a 'cover' option that creates a new backing arrangement while keeping the original vocals",
+          "Songs can start from user-provided audio (a hummed melody or guitar riff) and be extended into full tracks up to five minutes long",
+          "All outputs carry SynthID watermarks (an embedded digital signature that helps identify AI-generated content) to distinguish them from human-made music",
+          "Rolling out via Google's Flow Music app, a developer API, and YouTube Shorts, mirroring how the Nano Banana image-editing tool went mainstream through Gemini"
+        ],
+        "covered_by": [
+          "The Rundown AI",
+          "Superhuman (Zain Kahn)",
+          "TLDR AI"
+        ],
+        "unique_angles": [
+          {
+            "newsletter": "TLDR AI",
+            "point": "Mentioned alongside Google's Gemini Decision 2 release as part of a broader wave of specialized model advances that day"
+          }
+        ]
+      }
+    ],
+    "by_newsletter": [
+      {
+        "newsletter": "The Neuron",
+        "items": [
+          {
+            "title": "Nvidia pauses AI chip shipments to China, cancels $35B in orders",
+            "points": [
+              "Nvidia paused shipments of four AI chip products to China and canceled December deliveries of a chip that ByteDance, Alibaba, and Tencent had ordered in quantities exceeding 3 million units",
+              "At list prices, the canceled order was worth over $35 billion; the scope and duration of the pause remain unexplained",
+              "The affected chips are ones China is legally permitted to purchase, suggesting tightening restrictions even within existing trade rules",
+              "Creates urgent supply-visibility problems for major Chinese AI developers"
+            ]
+          },
+          {
+            "title": "Regulation and economic impact proposals",
+            "points": [
+              "OpenAI proposed a dedicated US AI regulator plus an international counterpart to govern AI development",
+              "Anthropic's economic research found faster productivity growth in AI-exposed industries but no clear corresponding rise in unemployment, suggesting AI isn't yet displacing workers at scale"
+            ]
+          },
+          {
+            "title": "Claude Code and DeepSeek updates",
+            "points": [
+              "Claude Code added real-time two-way voice conversations in beta",
+              "DeepSeek's latest model improves computer-use and coding performance while keeping existing API prices unchanged"
+            ]
+          },
+          {
+            "title": "Delegating work to AI systems becomes a core professional skill",
+            "points": [
+              "Employees increasingly spend time defining assignments and judging completed agent work rather than performing tasks directly",
+              "Managing multiple agents requires specifying stopping points—which actions an agent can take independently versus which need human approval",
+              "Software-level permissions help enforce restrictions beyond prompt-based instructions alone",
+              "Success is measured by accuracy and verifiability of finished work, not by how many agents were deployed"
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "The Rundown AI",
+        "items": [
+          {
+            "title": "Enterprise AI adoption: gap between leaders and laggards",
+            "points": [
+              "Top 10% of companies now generate 8x more AI output per user than the median firm, a gap that has widened sharply since May",
+              "Agents jumped from 3% to 75% of customer AI output in one year, with adoption varying twice as much by job role as by industry",
+              "Writing and recording information remains the top AI use case at 22% of interactions, far ahead of decision-making at 12%, indicating most firms still use AI for content rather than strategy",
+              "Only 23% of users at leading firms use plugins connecting AI to business apps and 15% use computer-use tools (AI directly controlling software), compared to 89% and 76% internally at OpenAI"
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "Superhuman (Zain Kahn)",
+        "items": [
+          {
+            "title": "GPT-6.3 Astra shows alarming privacy vulnerabilities",
+            "points": [
+              "Researcher Piotr Skalski found the model can read handwriting purely from observing pencil movements, even when the paper itself is hidden",
+              "A Reddit user reported the model correctly guessed typed text twice by analyzing keyboard click sounds alone",
+              "Viral demos show the model reconstructing shredded documents and reading text reflected in eyeballs, racking up millions of views",
+              "Capabilities stem from two upgrades—direct audio processing and encoded video frame analysis letting the model rewatch clips and sync audio with visual events—techniques not invented by OpenAI but now widely accessible"
+            ]
+          },
+          {
+            "title": "Fei-Fei Li proposes tiered AI regulation framework",
+            "points": [
+              "Argues current self-regulation by AI labs is inadequate given AI's transformative societal impact",
+              "Proposes treating open-source models as public infrastructure subject to safety oversight similar to aviation, finance, and biotech",
+              "Calls for safety records to be made public, following structures that have historically balanced progress with public protection"
+            ]
+          },
+          {
+            "title": "Anthropic's Salesforce plugin for Claude goes generally available",
+            "points": [
+              "Includes 37 pre-built sales skills for tasks like call prep, deal review, and closing-strategy development",
+              "Integrates Salesforce accounts, opportunities, and pipeline data directly into Claude",
+              "Available on Team and Enterprise plans, following a beta that began in mid-September"
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "TLDR AI",
+        "items": [
+          {
+            "title": "Gemini Decision 2 released",
+            "points": [
+              "Google's new decision-making model offers faster inference and improved accuracy over its predecessor",
+              "Tied for first place on the Artificial benchmark leaderboard against leading alternatives",
+              "Aimed at applications needing complex, reliable, fast decision-making"
+            ]
+          },
+          {
+            "title": "Poor context nearly doubles AI agent token usage",
+            "points": [
+              "Inadequate context (the information given to an AI model to understand its task) can almost double token consumption",
+              "Wasted tokens come from agent rework cycles: clarification requests, retries, re-research, and self-correction",
+              "Scoring tools can identify context quality issues across teams to help maximize value from existing token budgets"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    {
+      "newsletter": "The Neuron",
+      "subject": "Anthropic now runs eight AI agents per employee",
+      "date": "2026-12-16T10:35:26+00:00",
+      "summary": {
+        "headlines": [
+          "Anthropic runs 43,000 AI agents simultaneously across 5,300 employees—median researcher commands 10 agents daily, with agent working hours up 500x since late 2025",
+          "Nvidia pauses shipments of four AI chip products to China and cancels December deliveries worth over $35 billion, citing unclear reasons with unknown duration",
+          "OpenAI proposes dedicated US and international AI regulators; Anthropic finds no clear link between AI exposure and unemployment rise",
+          "Claude Code adds real-time two-way voice conversations in beta; DeepSeek's latest model improves computer-use and coding while maintaining existing API prices",
+          "Managing AI agents emerges as core professional skill—employees delegate tasks to multiple systems simultaneously, then verify results rather than counting agents deployed"
+        ],
+        "sections": [
+          {
+            "title": "Anthropic's AI Agent Workforce: Eight Agents Per Employee",
+            "points": [
+              "43,000 AI agents ran simultaneously in October 2026 on Anthropic's internal platform, versus 5,300 human employees—ratio of 8:1",
+              "Median researcher reached daily peak of 10 simultaneous agents; top 10% reached 53 agents",
+              "Teams of 100 agents reached 95% of final performance 10 times faster than teams of 10 agents, enabling parallel work on independent tasks",
+              "Over 99% of internal messages involved an agent as sender or recipient; one agent team generated 61,000 permission requests in a single day, requiring recruitment of more agents to handle paperwork",
+              "Bottleneck shifting to verification: engineers need 10+ workweeks to read outputs produced in one workweek; value depends on verified scientific progress per human review hour"
+            ]
+          },
+          {
+            "title": "Nvidia Chip Embargo Creates $35 Billion Uncertainty",
+            "points": [
+              "Nvidia paused shipments of four AI chip products to China; canceled December deliveries of a chip that ByteDance, Alibaba, and Tencent collectively ordered in quantities exceeding 3 million units",
+              "At list prices, the canceled order was worth over $35 billion—scope of pause and duration remain unexplained",
+              "This affects chips China is legally permitted to purchase, suggesting tightening even within existing trade rules",
+              "Supply disruption creates immediate visibility tracking urgency for major Chinese AI developers"
+            ]
+          },
+          {
+            "title": "Emerging Skills: Delegating Work to AI Systems",
+            "points": [
+              "Employees may increasingly spend time defining assignments and judging completed work rather than performing tasks directly",
+              "Managing multiple AI agents requires specifying stopping points—which actions the agent can perform independently versus which require human approval",
+              "Software-level permissions help enforce restrictions beyond prompt-based instructions",
+              "Success metrics shift from agent deployment count to accuracy and verifiability of finished work"
+            ]
+          },
+          {
+            "title": "Regulation and Economic Impact Proposals",
+            "points": [
+              "OpenAI proposed establishment of a dedicated US AI regulator plus an international counterpart to govern AI development",
+              "Anthropic's economic research detected faster productivity growth in AI-exposed industries but found no clear corresponding rise in unemployment—suggesting AI adoption not yet displacing workers at scale"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Anthropic Institute report on agent usage",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtUTCunQDlTDJnWZQtYYHuju8u_ZPqgRXi3Dc3owHDhp1as4BI1IHRibJ6TfmYLnCetyZgoC-UNJ7W_2gG4xJCAag4TUq4fcNbNMfedVVJNY9vKoYKwlEzwF8sOR9rQ3PVAPqrrldueBJ70izIYdBivPWTPmAEDIZc9BY4CLPSmj_zEQflARsph8TYfPuIXegqPM0XsjMAbvSxhH3ROL7iOj0VvBBHOcf-ttb_MOpFaPx5z3jiaUMkN6puifc-BWsboznF8H0icMTlhKo8mH6IHM/4wm/Gvjc_y6WS8-1MgOzMhW_TA/h10/h001.HwqA6-5RX1BOUJRB_e7covg-YJPHkrU5iEoMQ5pxGek"
+          },
+          {
+            "label": "Reuters report on Nvidia China chip pause",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtXjcM6HYdIfSsaETPT2HEHZ8NQ1-7agNrRDA5V0p7vQ568UTD398eVqVAQtexJKq1gn8cbTNsJ38DppCPlU25AcLNENibmQAITWJsOn__dNmrJYN_ByMT0NNRIiURSuDpwm9UaJBBLQiv6179EqEofhODk8XuIIvPsMclY2mvKzGVdl0yI4crDlCV81wyEqrOVKhKoO3QU6EUvWUoSCWK8rCIt5HpSTtctu4gaxf3zLzqBpkFIYGfTFm1cjxPwf1vYBVU9hGgtXx1hD7sTDI_DpQR2F4NZoxY4gqJnBdRC1L36ioe7ncAQvXY0QZkaMv8DMcstUN4mK2xmZKXnbZYplg560hF9h6BgK9LJ7kIzAnTvc5eGRyAStx-2QmdTbfjvDZI8xdvcqYPepRcAsWnyY/4wm/Gvjc_y6WS8-1MgOzMhW_TA/h7/h001._2FXn3CKFRc7b2HWLIkoQYiI43MJ55pImx3DFkqtYYY"
+          },
+          {
+            "label": "OpenAI proposal for AI regulation",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtd4ofxBOf9TiJdjsi59LrVohQPBmj3ZcLtALG6mH3A2EK4JLfg8ii8TAtYGpVftH-1KsS-CP9B_y7PeFhssW2-wt39HgAzDb6Y8deOrWgckIaZ3OtrYOa44fxWY9sthxjKsSQAIA8iwWJnfGTW3vEHMPEKuKcrfucA9MbcU9i__ISxPa-sqspt2D-aQ3pvbeFfgChzOTlBeTZn765gN5SOr-0SijqI0hLYDLzc16weFf5UvfnEvm-ajzeqp_ppgqR9DmMbH1sZF7INKPXC_cDS3622WkEcq-ae2hri8YkGdIN6uvteoZ8qlKhehE6KS7Qw/4wm/Gvjc_y6WS8-1MgOzMhW_TA/h20/h001.NwkeN6kG5qmhRgqdFhP3TGoRTgme8qKuxiVxbFepkIw"
+          },
+          {
+            "label": "Claude Code voice chat beta announcement",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.-rYxRO3uJlelqcl7BlcpmKRQ20KVm4IlDc5CE5ZO3oX4dQ7sfsz8VCSFDsGNfatGeVzeKlN6c0g3t4Wl5lAh8DyBddqiIJe-aLr46xUQIYQKsB8XHoC3Q28tcupGFIXEN995ge5CefK8sLK7oQTXhb8xBGeQpahdyfauBOTtcHgQvHucsccivfzCvVvuyBUXSfxlkESlbpIxyI9pT6P86JBk9TWvCnFturxk40za13Irw9gTjqNvDKTVbEofLofVzhUGmS_-c1i6g8SuhU_7QrjwI5cby-NdB25tDiMGwic/4wm/Gvjc_y6WS8-1MgOzMhW_TA/h29/h001.B4ObtQ6l61Of6ZlI8LcjoFRfmUX9qU3VZd2sEDFDllY"
+          },
+          {
+            "label": "OpenAI Skydive Mac control demonstration",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtWmvSN7yjS-CyXSLiVgN-9VgUWjFELCz_kk01Mgq3zxLq-mvrTrsR2IqUToZoRH_pyx0ZCb2_jQRBpjaPYckQRnVPoOKr5fCYnZuC-u1Gn-grX8qOOj116SFL6WX-vvHX3qn2HVpQZPzeV0KsTatEXsU8VusmKFG-jgpMw-qsvqqG2jfJU1irnc2OwDYyGo5ijsGa722iPbhKpAuQScTvo3AxGSUZ0PPuhDGDW3Wr7k9sgOdVIA3cpwDtnUIh72AeuQyOvmq15nxBreKy6ZeheLE-QGCqXShCbZGFAXUwoWT/4wm/Gvjc_y6WS8-1MgOzMhW_TA/h24/h001.LN08USheXGmAr6w8d6zE5fY_pdkwiHq5mJ6D53n4PoQ"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "The Rundown AI",
+      "subject": "🎶 Google gives music its own Nano Banana",
+      "date": "2026-12-16T11:09:13+00:00",
+      "summary": {
+        "headlines": [
+          "Google launches Lyria 4, a music AI that edits individual instruments and lyrics instead of regenerating entire tracks, targeting mainstream adoption through its ecosystem",
+          "OpenAI data shows top 10% of enterprise customers generate 8x more AI output per user than typical companies, with agents now comprising 75% of all customer interactions",
+          "Anthropic reveals 43,000 Claude agents run simultaneously at the company versus 5,300 employees, with agent work climbing 500x since fall 2025 and coding agents delivering changes in 3 days vs. 16 for new hires",
+          "AI adoption reveals massive execution gap: only 23% of top-firm users regularly employ plugins connecting AI to work apps, while 89% of OpenAI's own staff do"
+        ],
+        "sections": [
+          {
+            "title": "Google's Lyria 4: Music Editing Becomes Granular",
+            "points": [
+              "Users can rewrite single sections' lyrics or swap one instrument while leaving the rest of a track intact, instead of regenerating the entire song",
+              "Model switches whole track styles and offers a 'cover' option that replaces the original band arrangement with a new one while keeping the singer",
+              "Songs can start with user audio (hummed melody, guitar riff) and Lyria 4 extends it into full tracks up to five minutes long",
+              "Rolling out across Google's Flow Music app, developer API, and YouTube Shorts, positioning it similar to how Nano Banana (image editing system) became mainstream through Gemini"
+            ]
+          },
+          {
+            "title": "Enterprise AI Adoption: The Gap Between Leaders and Laggards",
+            "points": [
+              "Tokens (small chunks of text AI processes) show top 10% of companies now generate 8x output per user versus median firm, gap widening significantly since May",
+              "Agents jumped from 3% to 75% of customer AI output in one year, but adoption varies 2x more by job role than by industry",
+              "Top task remains writing and recording info at 22% of interactions, far ahead of decision-making (12%), indicating most firms still use AI for content, not strategy",
+              "Just 23% of users at leading firms use plugins linking AI to business apps and 15% use computer-use tools (AI controlling software), versus 89% and 76% at OpenAI internally"
+            ]
+          },
+          {
+            "title": "Anthropic's Agent Workforce Outpaces Human Staff",
+            "points": [
+              "43,000 Claude agents run simultaneously on internal platform against 5,300 employees, with agent work time climbing 500x since fall 2025 while headcount grew normally",
+              "Top 10% of internal researchers now run 50+ agents in parallel, up from 7 in March, indicating exponential scaling of agent teams per person",
+              "October agents accomplished in 3.8 hours what took the entire month of March work, demonstrating massive acceleration in output",
+              "Coding agents now produce a first code change in 3 days compared to roughly 16 days for typical new hires in 2025, showing agents as force multipliers for technical work"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Google's Lyria 4 music model announcement",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.u02qJFHqR61XIkDbYtOHoA5L5n3aeoC3lN1T8LWZw7xF9hByn2E8RouTCPSbmgMOVi-nsnHM74eJ3EjhE1lBs-vjUfVtgNl8KXldhV_d76V651vdee5vSE4Rf-OoCdAvbCQ_1BGn_u24EvI2ZIvyQvXFYufyka5Cdqa-LAWiHBQw2Ub_XgJQnak_wf5HKc_F1bV4zNHbhL0snhof-qOmjJAsx2SfSwdGcaMJACp0an59Grz7YlnYa4p6s5iuZ1uTTpbOGlEBcs81mcDuM0AxzS567WKu-wkbnuTYHXu-AJA/4wm/PCEcVEGITG-EpWGkX_Spsg/h5/h001.Lseord1GVPeV8402KOfi0zpelxLQThQlfRqm6m-d0SU"
+          },
+          {
+            "label": "OpenAI enterprise AI usage data report",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.eCbm_1zon7G0lMoXTECWa3AbAgOqAPrDOr9pTc5QADnKClIvNWtYMR3jDGiacpsLFa37LtRB9GrMthVwVvXdZPK3NW5379BxXbhotQPA0bMPO7BxzDcj6I6byUH5oSsxE5u9bRZzMEzttciPBR5C2wMDxfUNTZoVSM88WftrHyGAfGXfcdhiOYkL7928PfMpHyxUmI7icQGPIeygTy2gqULOFukrsNLdCP8tRBO-lPKF8_VXMlQaYpY_9DI1PdGI/4wm/PCEcVEGITG-EpWGkX_Spsg/h11/h001.B5L3iUcaosNF_eOakNwjtmqLa96gqPfnCcIMPfO2e5k"
+          },
+          {
+            "label": "Build a client quote calculator with AI guide",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.Q334NVcZU4O6L6VKRz8ijB1TBWraWSjSa1EgItxTfJEmZNFxM9QFsUb7fBRTPng8qLEfg9Xw8Wk1SjZHhA0sZAny3r1U5rqz5-8Aem6eiEIz2LADEmvm2rl4nYWFSF3J0fHNf50nJrgceTyvCZiaHQl87GwgEZ_Mra6p3hJuLKIkE93gRS6dQWs8RRy3lwkPmYLWTh944q3OErH4ImVGldrYs6Hhtl9MmjaXmFGZhoBG8S_Cpvp6iN84FrHZA-je10txf_vX_eBdygV_nZSNMAPk9MoXC57qcszv55tuq30/4wm/PCEcVEGITG-EpWGkX_Spsg/h16/h001.XfjJoYpe7PAPx1em8tfdhaK7wrPJMHse6w4hUaAwwBE"
+          },
+          {
+            "label": "Anthropic Claude agents data and analysis",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.dSnm3kaGd0BkNqLYPjeMf937MUSrYzK6JzB2n81ON3zlAfEmwaIBsLw_SaKO5tztdLH4m5O1WO4YQo847atESnCiU-zJdZySc4Ar4IGEuXwkShSUiTQKJEpAdkvamXFpVbPMkPgY0_6ztQODsViy0uUuoi5WEZBcLDeZX2sDHD14Cz02PYszqpVEUnu3NcsZ2c6SJeO3dAio7u0OUPDmCStTPn2ZJVn4T0E6LJj_XLrs8QeiQX3rvMIiIu6M7ZOQ/4wm/PCEcVEGITG-EpWGkX_Spsg/h21/h001.-EHAe1Ipfspx_B2mlmevzzHA3WDLOteK6rG99mKZO1o"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "Superhuman (Zain Kahn)",
+      "subject": "👀 GPT-6.3 reads lips",
+      "date": "2026-12-16T14:09:58+00:00",
+      "summary": {
+        "headlines": [
+          "GPT-6.3 Astra demonstrates alarming privacy vulnerabilities, reading handwriting from pencil movements, reconstructing shredded documents, and potentially lip-reading from video—raising urgent concerns about surveillance capabilities now accessible to the general public.",
+          "Fei-Fei Li proposes tiered AI regulation treating open models as public infrastructure, arguing safety standards should apply to AI as they do in aviation and biotech rather than relying on self-regulating labs.",
+          "Google launches Lyria 4 music generation model capable of creating 5-minute songs with editing and translation features, adding SynthID watermarks to distinguish AI-generated music from human-created content.",
+          "Anthropic's Salesforce plugin for Claude becomes generally available with 37 pre-built sales skills, enabling teams to prep calls, review deals, and create closing strategies using Salesforce data integration."
+        ],
+        "sections": [
+          {
+            "title": "GPT-6.3 Astra's Surprising Privacy Threats",
+            "points": [
+              "Researcher Piotr Skalski discovered the model can read handwriting by observing pencil movements alone, even when paper is hidden from direct view.",
+              "A Reddit user reported the model accurately guessed typed text twice by analyzing keyboard click sounds.",
+              "Multiple viral demos show GPT-6.3 reconstructing shredded documents to recover original content and reading text reflected in eyeballs, reaching millions of views.",
+              "These capabilities stem from two upgrades: direct sound processing and encoded video frame analysis, allowing the model to watch clips repeatedly and sync audio with visual events—techniques that weren't invented by OpenAI but are now widely accessible."
+            ]
+          },
+          {
+            "title": "Fei-Fei Li's AI Regulation Framework",
+            "points": [
+              "The AI pioneer argues existing self-regulation by labs is inadequate given AI's transformative impact on society.",
+              "She proposes tiered openness where open-source models function as public infrastructure subject to safety oversight similar to air travel, finance, and biotech industries.",
+              "Her model emphasizes that safety records should be public, following proven structures that have historically balanced scientific progress with public protection.",
+              "This approach contrasts with current industry practice of largely voluntary safety standards."
+            ]
+          },
+          {
+            "title": "New AI Music and Enterprise Tools",
+            "points": [
+              "Google's Lyria 4 generates full 5-minute songs and allows users to rewrite lyrics, translate vocals, or edit sections without restarting the process.",
+              "All Lyria 4 output includes SynthID watermarks (a technique for digitally identifying AI-generated content) to help distinguish machine-made from human music.",
+              "Salesforce in Claude plugin now available on Team and Enterprise plans includes pre-built sales skills for common tasks like call prep, deal review, and closing strategy development.",
+              "The Salesforce plugin integrates accounts, opportunities, and pipeline data directly into Claude, launched publicly after a mid-September beta."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Read Fei-Fei Li's full AI regulation proposal",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.c3bwGki9gHo3r1zoMYsk5LuZkUcFMs55BSN94Ft0oxDwMkBclYDcceBNf9Ke21xwm_HvpgF9R7cRJzdyKAGJzh65jrFBlMoV3bKYbkeqH4IN4s6BwT_cAY9aWUCFdIdmtq6FSPJU2x4sRa_Elmko9_tYirgaCEKBzAxeKbbHHXnfBSJc_Ks7mlGki38DVptRzxfTmVmlZ18MqO1ak1UiRWhSxrspoPQ1QRENMWwrk5ed7zmOUEG-tlrqOfdyGdv5x1tCd04FRAE6s6WH1SuUI_gO4RTBMWqtsSOyDXMnaSK4FaVHUY7ZzDaxlpo3MIXq/4wm/P5IEFQRlSPaVPkw_UcIAtg/h3/h001.2-wFS_wX6Q-WFbEdwiq7EWlbrHLSawzCzLpxPIwTeMU"
+          },
+          {
+            "label": "Try Google's Lyria 4 music generation",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.eAC7AlRM5Xq42mX9yhoVPtssO9xBMa2F1ExObBVCODNkKBCKMzeLIiZqrhe06n4vWDmg4aTPdMd-GOZh5CPY6FGOw5p-GBMbOD_13T7H87qe4NvEwF26dDNn636oDbrbcPsnjWNRU78Mc-fwaYIjtXnEE8JdtT0VdilNawtPBq3LEjBPJBq_YhzN4bHFAS7QbFVnnM8TvXMPMUblOfuTEuH6898w5X5Vx4C2TLR-NlstNjGW0WBh2bAYmDsXRr1uBVw43PMcTpFhZWwqzx_C0w/4wm/P5IEFQRlSPaVPkw_UcIAtg/h4/h001.ojTSsjSRjn2EhsmxQ7gK6qnGrzN1YPdkKN6EQGGFBsc"
+          },
+          {
+            "label": "Learn how to set up Salesforce in Claude",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.ZjfK3To3aUCywjwu8AcLIhYlLfU15NiDAXf8gi3iZVLa4trAhRoSr6BgpMBRliY-HMXcXpSTM9sPWYATTCz17x5GxrG0VBRKcW7eLu4oscJLHBcpID5kEpwUYAv7K135i7dkfM3kqPWkV5OJZ_Nu-h4o6-eg2ba3EQeI9rUDj6eIhFunvf52j_KXc9cOwHys0hmDzvdH56XWZ2-RRs_HwTLWk-Do2sm0NfnIJyK84aP2462UA8A6tKTkL3JI9uvDcaCHs9aMurY2dRuuvA1eq9IOH_0BDa6pItOSajZftzOtk0cHJpIEBUqxbIC_LSZ2BGLLem27zuU8Y8apcXHNjfwJucQHqFyRV2y81KnmD_4/4wm/P5IEFQRlSPaVPkw_UcIAtg/h6/h001.GwTVhQ-VDxRshpVAfb8DBb1-FGWSNQBVpmNyrWRAifg"
+          },
+          {
+            "label": "Watch visual tutorial: Building an iPhone meeting-prep widget with Claude",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.QR8PDET7GVRZS9oWC_jpgICxIik6hQLk_HKB7_ZFv-fuvj_zmNrMtwtStHf5UKdtPZKdsFaqBQwZLiZjHGQth04Kvif7mdzXzOe4eZFQjyLl9hywenRXsqAB3VOeL4azgfc8Y_LfaWIiqeYz_NERLtBZCmrw0A1kRQx872PJ7Y2X_fcpIp0uD25JoDUHDy1F-WA7XPuRPtNzQYUui2HMB6Z9v6uCLvctETcvFslwRjGlj5TdtfAjWtZRRVnj-CTZ9HAEmyd2ddPmFGg-MyRfgw/4wm/P5IEFQRlSPaVPkw_UcIAtg/h14/h001.OXI6-T4TvbO4cXf3ILIb0s1rzsCHLcSY_Vy-lwjpRIw"
+          },
+          {
+            "label": "Read Addy Osmani's top 10 prompting tips for Claude",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.Nip_UK5BFIEP7ebSvurEeUXqxPikqxD8-GgBDv-58tACz1fdxdh6R9XeN_tOO92YC2Q-FuOq93znFeV6h0LbRQ7-nGgVuh5vljtmtp4FW7VtxlltilavBR2N1XuBi_AawcRsd4ENkXlBI6nVhcB_K4g7nS803jh-5eUzm5rAeuM3ETLS4gVy2eKnAKFjBXBcn0gz95xpQFjU3Q448gPmpo6pPtA9YU-7g_2nRpeJcmlE3fY08MBxpvnhGyQ44a6aDsC3Qv-pgBjCR88tBnNFPTscPgilCBa2sODCv86jsUM/4wm/P5IEFQRlSPaVPkw_UcIAtg/h24/h001.MdzW5YGE7RAiLCpZkbk6wwTDGfiHKJfMHHVpXzum2Zg"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "TLDR AI",
+      "subject": "Gemini Decision 2 🧠, Lyria 4🎵, Beal proof 🧮",
+      "date": "2026-12-16T14:58:16+00:00",
+      "summary": {
+        "headlines": [
+          "Google released Gemini Decision 2, a faster and more accurate decision-making model that tied for first place on key AI benchmarks.",
+          "Google's Lyria 4 music generation model and new Beal mathematical proof represent advances in specialized AI capabilities.",
+          "Poor context in AI agents can nearly double token consumption through rework cycles like clarifications and retries, reducing efficiency."
+        ],
+        "sections": [
+          {
+            "title": "Gemini Decision 2 Release",
+            "points": [
+              "Google's new decision model achieves faster inference speeds and improved accuracy compared to its predecessor.",
+              "The model tied for first place on the Artificial benchmark leaderboard, demonstrating competitive performance against leading alternatives.",
+              "Targeted at applications requiring complex decision-making with improved reliability and speed."
+            ]
+          },
+          {
+            "title": "Token Efficiency in AI Agents",
+            "points": [
+              "Research shows inadequate context (the information provided to an AI model to understand its task) can consume nearly twice the normal tokens.",
+              "Wasted tokens result from agent rework: clarification requests, retries, re-research, and self-correction cycles that extend task completion.",
+              "Scoring tools can identify context quality issues and friction points across teams, enabling fixes that maximize value from existing token budgets."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "DX's research on Agent Experience and token efficiency",
+            "url": "https://getdx.com/whitepaper/devex-is-for-humans-ax-is-for-agents/"
+          },
+          {
+            "label": "AX scoring in DX documentation",
+            "url": "https://getdx.com/blog/introducing-updated-agent-experience-scoring-in-dx/"
+          }
+        ]
+      }
+    }
+  ]
+}
