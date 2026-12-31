@@ -1,0 +1,270 @@
+{
+  "batch": "ai-am",
+  "label": "Morning AI",
+  "category": "ai",
+  "date": "2026-12-31",
+  "digest": {
+    "top_stories": [
+      {
+        "title": "SpaceX used Claude to train Grok, sparking dispute with Anthropic",
+        "points": [
+          "SpaceX engineers spent over a year collecting ~100,000 step-by-step examples of Claude solving coding problems to improve Grok through distillation (training one model by having it learn from another model's answers).",
+          "Anthropic's terms of service prohibit using Claude's outputs to train competing models; after Anthropic complained, SpaceX shut down the projects and revoked employee access.",
+          "Musk disputes the New York Times report, claiming he voluntarily cut off Anthropic access and restored it within days; the two companies remain tied by SpaceX's large compute agreement with Anthropic (reported as $3.1B/month by one outlet, $120B total deal by another).",
+          "Practical impact is debated: 100,000 examples is tiny next to Grok's ~130 trillion training tokens, making it hard to measure how much Claude actually contributed."
+        ],
+        "covered_by": [
+          "The Neuron",
+          "Superhuman (Zain Kahn)"
+        ],
+        "unique_angles": [
+          {
+            "newsletter": "Superhuman (Zain Kahn)",
+            "point": "Separately, a viral video (50k+ likes) alleges broader Anthropic problems, including a trapped $100k payment with no refund and third-party fraud trackers allegedly installed by Claude/Opus 5.6 that sabotaged user projects."
+          }
+        ]
+      },
+      {
+        "title": "Google AI breach draws FBI investigation amid industry-wide hacking attempts",
+        "points": [
+          "Hackers stole code from Google's advanced Gemini models; the FBI is now formally investigating.",
+          "Key unknown is whether attackers obtained the model weights (the full set of numerical parameters defining how a model processes information), which would be a more serious breach than code theft alone.",
+          "Anthropic separately disclosed it fended off similar hacking attempts around the same time, suggesting a broader pattern of espionage targeting AI companies."
+        ],
+        "covered_by": [
+          "The Neuron",
+          "Superhuman (Zain Kahn)"
+        ],
+        "unique_angles": [
+          {
+            "newsletter": "The Neuron",
+            "point": "Noted Anthropic is paying SpaceX roughly $3.1 billion per month for compute, highlighting the financial scale of the companies' interdependence."
+          }
+        ]
+      }
+    ],
+    "by_newsletter": [
+      {
+        "newsletter": "The Neuron",
+        "items": [
+          {
+            "title": "Waiting for better AI can pay off, research suggests",
+            "points": [
+              "A study simulated two teams with identical projects: one started immediately, one waited 4.4 months for AI tools to improve before beginning.",
+              "The team that waited finished in just under 8 months total (including wait time), versus a full year for the team that started immediately; both were locked into their chosen AI throughout.",
+              "Trade-off: waiting gains better tools but costs calendar time, so the optimal delay depends on project timeline and confidence in AI's improvement rate."
+            ]
+          },
+          {
+            "title": "AI-precision button presses let a glitch finish Super Mario Bros. in under a minute",
+            "points": [
+              "Mikola Lysenko and the ratnes team timed NES button presses so precisely (~57 seconds) that the console misinterpreted the input sequence as executable code.",
+              "The exploit jumps straight to the World 1-2 ending message rather than completing a traditional speedrun, showing how precise automation can find unintended exploits in legacy hardware."
+            ]
+          },
+          {
+            "title": "Google aims to match Nvidia's AI chip output by 2027",
+            "points": [
+              "Google expects to match Nvidia's AI chip production capacity in 2027, reflecting a push by major AI customers to build their own chips."
+            ]
+          },
+          {
+            "title": "Regulatory shifts: South Korea and California move on AI rules",
+            "points": [
+              "South Korea now allows people to hang up on AI callers.",
+              "California's new AI model host rules take effect Jan. 1 and could restrict model downloads from sites like Hugging Face."
+            ]
+          }
+        ]
+      },
+      {
+        "newsletter": "The Rundown AI",
+        "items": []
+      },
+      {
+        "newsletter": "Superhuman (Zain Kahn)",
+        "items": [
+          {
+            "title": "Alibaba launches Qwen-Image-3.5",
+            "points": [
+              "New image generation model preserves details across 500+ consecutive edits and can combine multiple reference images in one output."
+            ]
+          },
+          {
+            "title": "AI capital spending set to surge in 2027, but ROI proof lags",
+            "points": [
+              "Silicon Valley is expected to invest $1.4 trillion in AI capital in 2027, up about 75% from roughly $800B in 2026.",
+              "Only 2% of S&P 500 companies have publicly quantified AI's actual impact on their earnings, raising pressure to show the spending pays off.",
+              "Nvidia faces a growing competitive threat as major customers, including Google, scale up their own internal chip production."
+            ]
+          },
+          {
+            "title": "OpenAI targets H1 2027 IPO despite stalling revenue growth",
+            "points": [
+              "OpenAI is pursuing a public listing in H1 2027, following Anthropic's record-breaking IPO, but slowing revenue growth is a major obstacle with investors.",
+              "Investors are pressuring Sam Altman to better monetize ChatGPT's large user base.",
+              "Congress has scheduled AI CEO testimony for February, signaling potential incoming regulation that adds uncertainty to IPO timing and valuations."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues": [
+    {
+      "newsletter": "The Neuron",
+      "subject": "😺 100,000 Claude examples for Grok?",
+      "date": "2026-12-31T11:05:11+00:00",
+      "summary": {
+        "headlines": [
+          "SpaceX collected ~100,000 Claude coding examples to train Grok, then stopped after Anthropic complained; Musk claims he cut off access voluntarily and says the data was 'microscopic' compared to Grok's 130 trillion training tokens.",
+          "Researchers found teams that delay projects 4.4 months for better AI finish in ~8 months total—beating teams that start immediately—suggesting strategic waiting can pay off if you're stuck with whichever AI you pick.",
+          "Super Mario Bros. World 1-2 beaten in under 60 seconds using AI-triggered button presses so precise the NES interprets them as code, skipping to the final message.",
+          "Google expects to match Nvidia's AI chip production capacity in 2027; Anthropic fended off similar hacking attempts as the Google breach while paying SpaceX ~$3.1 billion monthly for compute.",
+          "South Korea greenlights hanging up on AI callers; California's new AI model host rules take effect Jan. 1 and could restrict model downloads from sites like Hugging Face."
+        ],
+        "sections": [
+          {
+            "title": "The Claude-Grok Training Data Dispute",
+            "points": [
+              "SpaceX engineers spent over a year collecting ~100,000 step-by-step examples of Claude solving coding problems to improve Grok through distillation (training one model on another model's answers).",
+              "Anthropic's terms of service prohibit using Claude's answers to train competing models; after Anthropic complained last month, SpaceX shut down the projects and revoked employee access.",
+              "Musk claims he voluntarily cut off Anthropic access and restored it within days; Tesla signed a long-term deal with Anthropic last week. Neither party appears significantly upset given their business relationship.",
+              "The practical impact is unclear: 100,000 examples contain thousands of tokens each, but Grok trains on ~130 trillion tokens total—dividing these raw numbers cannot measure Claude's actual contribution to Grok's training."
+            ]
+          },
+          {
+            "title": "Waiting for Better AI Pays Off",
+            "points": [
+              "Research study simulated two teams with identical projects: one started immediately, one waited 4.4 months for AI to improve before beginning.",
+              "Team that waited finished in just under 8 months total (including the wait), while team that started right away took a full year—both locked into their chosen AI throughout.",
+              "The key trade-off: waiting gains better tools but costs calendar time; the optimal window depends on your project timeline and confidence in AI advancement rates.",
+              "Practical implication: forwarding this research to your manager could justify strategic delays on projects where AI capability improvements are imminent."
+            ]
+          },
+          {
+            "title": "Super Mario Bros. Speed Run via AI-Triggered Button Presses",
+            "points": [
+              "Mikola Lysenko and the ratnes team exploited NES hardware by timing button presses so precisely (~57 seconds) that the console misinterprets input sequences as executable code.",
+              "The trick triggers the final message in World 1-2 without traditional gameplay, demonstrating how precise automation can find unintended exploit pathways in legacy hardware.",
+              "Technically achieves a 'skip to ending' rather than traditional speedrun completion, showcasing AI's ability to identify optimal (albeit unconventional) solutions to defined challenges."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "The Big Sleep Theory paper on AI-assisted project timing",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.FsqOXv9Qp2p1svid1ILW2RlBT-yz_MrowE3s_NMj1R6PzDu1Bw2JiH0Bjgzqr3Mtm5NAxI1-j4Sjlrr5XS7QlD7KywPGXonvcDVLfh01PZP5KfDFs5rUfdmmiIyYfK32dEElm0toQpfLp9bSk326h9DYceLXvZwaijmqhFkwqp1msxDwwWXJKqi8pZl0u1YOONrph2WB-fup1psJQ8W3gAVvgW6oKLg9S93KhwbD1HKL-BCrFo-eEJ9fZeV3AmOYWWJvtkQuZPISISUhqqapVBZAxrvjeEgOu7p9y1zGjIQ/4x1/7jXFQE-UTJCDE0ZSBjSFzw/h5/h001.96ExGirfiEP5s9o3hyQjrxwpcu3aHJ2BMkclbzBvslg"
+          },
+          {
+            "label": "New York Times report on SpaceX using Claude to train Grok",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtfxjv2fAJlDh-FG-DYjxoQ0VkjlZOHsoM9nEPFWeEOMKalnFEytD36stJLjKCXMzN0HLP0RflHx_gD8QTVQK7smbInuWQ9_P4CVDK5j42RhaWQrHmJKiYDWnvBWlVNGstyhCVYE05OSHRalgr_bon68Fngir8sxiKs9jhYfAmbXdhECsEEsfCOKAHbeEo3TsmviJkdt1KjC96o_eHmBpjRnPmcMm0nZ86LwI8VS5NjGk6Oudn2fWnbI6550i_3inNrvGEFwJKEzrxTzBGA037JR2xBWg0ZmdleLwqyWfM59gh2Nz0AxVFbKDyMzAFa5JxF3TQoculjACXt5AiUGgNYI/4x1/7jXFQE-UTJCDE0ZSBjSFzw/h10/h001.Dd73yuICKLCznAMyjT0Wc7mLjwYbRmKygZvddTqF2K8"
+          },
+          {
+            "label": "Anthropic's terms prohibiting use of Claude answers for competing models",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.CQ9fulephgR4eBDwcda_Skl_mfxVNytqrWh24QvBDrcBoxEsdRkCnPAcL6XjgmBwuIw_qYRlhfdOYSl6OkA78nM1-zLy75GXoox-jhjCtQL5acnjYOeA9Lrr5xbNy6w_OubTr-u6jzQjG56hRckPh-GDjwnSwfl6jWOlP-1srM5ykj1xSyo5Gmn6HWCKtuiyn-UF85gOopVgTVkeYN1ZcxZZ6KZMyJNSyyFu__DKxZnFLoXLl6m55PceW3bpeZjTB4oFi6AYE7saZ3KstptAmVmOU20pomDx4ZEYOrGIcWIBD7K9KJEh_0SPDUbqwkvK5O2kpjQQzH_rvFY2hvqBg_wUYOk-Dlziuprn0ArqAGg/4x1/7jXFQE-UTJCDE0ZSBjSFzw/h13/h001.tqrgoHgV2X-se2e12Obih1yDMJGXF8QzIy2k0OKvaEg"
+          },
+          {
+            "label": "Unsloth Creative Studio for creating videos on your computer",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.26HABC69RFxgG0sCL9wUtTANx1WZ6WxDDjcCLD5JS4Pbwzw2-_CyNMsFS_9Nf3oNZrlY96MggTfeAepQ7nBriqqwXiyhILdbaf1LM5JB5B-sHgxpnw6ddOaK1oE2C4MeaYRV4RAoCd-g81ceeS6z5JX_rtzdvhTRQtmZBW6a9H6eFchU5Gc5lkXhb33AVCUWRzwzm6SbcGw78vvG6Ukms0MXDnRPzw-gzMvUzs2JacrM0SGCKI9BzZEzCYqfa3UNSoMv-20U2klvuHH43q7czg/4x1/7jXFQE-UTJCDE0ZSBjSFzw/h29/h001.h8H_I4FonSGD92k-Ejsr7N5Q3a7VToKJfbZg3POKd4M"
+          },
+          {
+            "label": "Fieldnote for real-time transcription with GPT-6.3 Astra",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.mO1vJr_3MzyzolZFeFVczjmS40LNQ6WWqG5mZ4CtQXTtd2fzkiA0qX4JsdogZUMNWaaYh4H-gUTp7q-JSyZTT6q1lyDDHjNO-Ph4qlygNgnDD0y94EnPr0dp1Qg6-Y_WbqRVylo4QZJG3ChSgAGqRbfJBRT-L4v09mrLetbtJ4PBkkbmxY555H2qjBNUJ9tTuVLr2Tc1srfs43deobpEoql8C_80bZCdxQCrdEY85Fy0OIkEZ1mjbpr8iEezOg326uOuIblyK43SZJlB0xRRQvfOhF-qUns1pBKm2JpwTWFg/4x1/7jXFQE-UTJCDE0ZSBjSFzw/h32/h001.jns51C5TnJLRMgMq34VxR9QX_lDkqty00_FBZa7lcbA"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "The Rundown AI",
+      "subject": "Are you still reading?",
+      "date": "2026-12-31T11:43:23+00:00",
+      "summary": {
+        "headlines": [
+          "The Rundown AI is checking in with inactive subscribers and asking them to confirm they still want to receive daily AI news updates"
+        ],
+        "sections": [],
+        "links": [
+          {
+            "label": "Yes, keep me updated on the latest in AI",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.KT4rQsO6sHS_v2VASG2xupywTByilB7vBf1gbeXMnd-JTetbODDbOsKwkpr87gkJg3CJbV_Qpuk3JxdlcSkGlw1eeBNg7PArj7jTlr4b4Hw7gyhrPSW8kWQ6aF5ZGuy7ny8C5cVZ2bWNEugZpoAsVz4AWtHdrzv9-lqmixjbqvSzpI8Cw4lX1-fBbU9qK_TrvLrwGp1csLE6xyl01tzAcNrkQypNP0TQeb0EseX52KHpa0_jJYEd9ttKLqHdmFBtEjuZiSlSKy0bO3U6Pj-nkyw3-pkSMHBbBxGwxppQexFuj1RtJVh_JYNdLV8Lt1vmqmhIaZUDqKZBWgCv63QCS36B7WC8duuAjfPdCjQsSbbUp9xrA0nZ2JPt3GqhpSTmQyOo3cbK-039yzzyC991b8psv5i-PdP2X0muhbIdFPajwSXgNZ8lZu1C5NXAc7RCrgOcTiWnnVR5XYkSEfmAPT8jyq2FbTaPT2SJ9IDzijzALu2RLRW9rg5EYEltYQ-DyT1zR9dglFGfHThlrBmKG87sMh_AO3N7VVSJSVK_i6L2D2fkPb-cXbah8fAcEe6Xj6CJ5iU5rZ9P7MCpf0iC1AlMa_MdVz9bq-0OqrUMsWGmVLxOP2STcxrYVzurBXLgWF70iaFJS0bTRUJeKPhOsOcrE9qF3c49PNYo_b-DKktS73_yYwCajSNYfTtWFM-ocX02h6WnO8ZOe1JRSQZ69YlgWpH6ybAGE-Ulu1FZ28przhvN7IX1sYdXzzl7KYC6zK8o8Cy-afDNCfNi_YPRHAvS7Nr5Hs5N_vfDBs-c5vgQPiKntqgfl9EBqc10ahEJfcSxLlaJdGJ6v25BkJjyY76jBCZCh5Z5inqoFT42cFvtmr0OOT8XYQlthq3OFdLkAFwsRN7sDQSYi-bFI0TusGCwXd6DmG5y173vmqX9XUyVoKP9Z9-NL1eE23gNZJtwp7m6oFsycIAVDK_40opBV4-SEmEJPIrO-vtfLWC8LWI4ZxH0A6fCsiHA3lUXKPp_FWfwUwrYO_-d2Gmun2fw3A/4x1/pp_T6_4CTr2xcrnDlY0L2w/h0/h001.c1D7bgiNdTkDH0FVIy35N0ChYNWWsWnd1HsKjYSArcY"
+          },
+          {
+            "label": "Support contact",
+            "url": "support@therundown.ai"
+          }
+        ]
+      }
+    },
+    {
+      "newsletter": "Superhuman (Zain Kahn)",
+      "subject": "👀 Anthropic PR crisis deepens",
+      "date": "2026-12-31T14:11:10+00:00",
+      "summary": {
+        "headlines": [
+          "Anthropic's crisis escalates with allegations of fraudulent tracking and model sabotage, as a critical video garners 50,000+ likes amid SpaceX training dispute",
+          "FBI investigates Google's Gemini breach involving stolen code from advanced AI models, raising concerns about whether attackers obtained model weights",
+          "Alibaba launches Qwen-Image-3.5, an image generation model that preserves details across 500+ consecutive edits and combines multiple reference images",
+          "Silicon Valley to spend $1.4 trillion on AI capital investments in 2027 (up from $800B), but only 2% of S&P 500 companies quantified AI's impact on earnings",
+          "OpenAI races to IPO in H1 2027 as stalling revenue pressures the company, while Anthropic's record IPO and Nvidia face new competitive threats from customer-built AI chips"
+        ],
+        "sections": [
+          {
+            "title": "Anthropic's Cascading PR Disaster",
+            "points": [
+              "Multiple users now report critical failures: one claims a $100k payment got trapped after policy changes with no refund option, while others describe third-party fraud trackers silently installed by Claude and Opus 5.6 sabotaging projects",
+              "A viral video (50k+ likes) documents the 'spyware' controversy, alongside fresh allegations that Anthropic suspended Claude access to Musk's SpaceX companies after a year of them allegedly using Claude to train Grok models",
+              "Elon Musk countered the New York Times report, claiming he ordered the suspension himself; the conflict puts both companies in awkward position given SpaceX's $120B computing agreement with Anthropic"
+            ]
+          },
+          {
+            "title": "Google's AI Model Theft Now Federal Investigation",
+            "points": [
+              "FBI formally investigating breach where hackers stole code from Gemini 4 Hydrogen and Carbon, two of Google's most advanced models",
+              "Critical unknown: whether attackers obtained model weights (the full set of numerical parameters that define how the model processes information), which would pose serious security implications beyond code theft",
+              "Timing coincides with Anthropic disclosing similar attack attempts it successfully fended off, highlighting growing pattern of espionage targeting AI companies"
+            ]
+          },
+          {
+            "title": "2027 AI Spending Boom vs. Proof Problem",
+            "points": [
+              "Silicon Valley expected to invest $1.4 trillion in AI capital in 2027, up 75% from roughly $800B in 2026, driven by competition for model superiority and infrastructure",
+              "Corporate ROI challenge: only 2% of S&P 500 companies have publicly quantified AI's actual impact on earnings, creating pressure to demonstrate that massive investments yield business results",
+              "Nvidia faces unprecedented competitive threat as its largest customers—including Google—scale internal chip production to match Nvidia's volumes, potentially ending chip supplier dominance"
+            ]
+          },
+          {
+            "title": "OpenAI's IPO Path Blocked by Revenue Stagnation",
+            "points": [
+              "OpenAI pursuing public listing in H1 2027 to follow Anthropic's record-breaking IPO, but stalling revenue growth has become a major obstacle with investors",
+              "Investors now pressuring Sam Altman to find ways to monetize ChatGPT's massive user base, suggesting current business model insufficient for public market valuation expectations",
+              "Congress scheduled AI CEO testimony in February signals incoming Democratic administration intends aggressive industry regulation, adding uncertainty to IPO timing and valuations"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Critical video on Anthropic controversy",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.Nip_UK5BFIEP7ebSvurEeUXqxPikqxD8-GgBDv-58tCWmsFRo1_-llJp7eDCYLTMeI_0uhKrsSTBrz1TaigyCSQFmIgH5lItJq_1OYJ6UazV_tPd77MIM_PL_nwE6rnSxCSleFUh_v5OOFhHK2PT6-NwD-F8h2b7rWvV0P1zyI3hGc_ABqbqcM8W-IPTLBKGxxaWfcKbOK2yCWUMXS_JLSd-v2mPu5NAdd5g7NgwZrIoLbkPs3v8NRiQWnELFdw6ZdRXwY-q7SVKdOdZ22zRAA/4x1/E8cRVcf1RfWc7YjK9egk-g/h2/h001.Kq5swtTEF8lZWJJ4ugvUVjn0_nP7hiAlIEZfKuPYjkc"
+          },
+          {
+            "label": "Fresh allegations of model sabotage",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.LDkxbMa7NCxUGG7E2Yh3AEPqwLLL-hNPCNZZkpYmgQ2Iu0WBNOWiz4styeCYsd-bIZkAAGCcWS5ewd4g9x4NFL9R4vul043YUdmHajuIWuK_gjznS5AdP0Snj71XtnfL-wCT2vSlqzzbFDnJY4cXzwhvAQSFWxzPZjD6syTHdYLdKhG_pWLPeszyq38tANbmXEBLzDORElqoe-ycDOhM0eloFnwgFVj8NxEL390b_ui_4CYC1qOeZikQV8Te5iTowdFshbOtbWp4r47L6Gk4UQ/4x1/E8cRVcf1RfWc7YjK9egk-g/h3/h001.2ZBwANRHx3z7hKoaxeAxo4zoRPUeV7V5R20FWfGkU90"
+          },
+          {
+            "label": "FBI investigates Google Gemini breach",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.QR8PDET7GVRZS9oWC_jpgPoZ6Aux8YMx7lEWao6em7m9BLD4qKPXnUlERnLbfPHwgkTDlwhEBnbppRjfsBeBYUIRkHSKJdztwRPXRW3vnmhqT2uLfj2uWwIZD3Pld6DCgI7NLdYiffOmC1E9OaparGgbgPBsPQpVlm60fdyAXi13EOUOSU-VCcIKUd8A6Jnoj_ehRSL4VeRwbcDbDPUSWzJO7Je2em21o0n0nDCwpQxJ5Fr_j1FyFgXKC5_a9943GKWJpG_dsTEeSq3GWe41uHV12e9gXhSpk5_qOh57yjw9_9-3l7FcaN2PMaMpy3bl/4x1/E8cRVcf1RfWc7YjK9egk-g/h7/h001.cQtFPEXfmTckkO8iDEYqdsh4LJb5RUVRpdCKHZGaBsI"
+          },
+          {
+            "label": "Qwen-Image-3.5 model demo",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.h-kyy65arRVIYKVuZF4lqiIHUj3s82CKRJbHsPu8-7j02V4ZKzcejRlsJsWkRRC_-UeYZatyC-yX1-qoYrRxvVywm7oRLDf9jmvtJVRP3er2eFZtJnkZ0YlBE0FXizjxiWFEA7tiFmPlQVbxMpwivMR85WgrjdrgpFBDNLl3cTulOSbgaidAvmKvoO226qOFT2yt9vVcn28sMuWeKLJbBVbjW9GV1VdAZ8z_MBcn39F-KhSXvzXIpgxXnGvnlzid/4x1/E8cRVcf1RfWc7YjK9egk-g/h5/h001.9ZLqUJjjTE4cLJwSmM5_6Qm1vPZJZ0RL0iA_mWlz7e0"
+          },
+          {
+            "label": "OpenAI revenue stalling amid IPO push",
+            "url": "https://link.mail.beehiiv.com/ss/c/u001.QR8PDET7GVRZS9oWC_jpgP9s0Ka8bgObD16O0p4c3FfTZlTH0GStrjmdHqZWFRGaA6rhBRKx6S7lhIkrXldXJM07PhQAJeCI4UeUzI-If8MNcJnZY5glpmROennGZHxtBPqeewR3LG4o3gb8AY0ZdyP8ucVdnsA4bjwgkvOfQ6UofzOvjGaYoM4juh3gIpfScEbVymnnUTNN-xouCl627SULrAv4tzSkTMXm9uDTzuQ4JekKTuzuSAX43FDQZXk_1dNV9aL6sHOedzleVqi_eUzXCxAwQACpcmqCMmNE4GU/4x1/E8cRVcf1RfWc7YjK9egk-g/h14/h001.aiPiuOnXJO3KSxKCl0Csezxw3tr1zdvUPS_OBgBU1OQ"
+          }
+        ]
+      }
+    }
+  ]
+}
